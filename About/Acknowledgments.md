@@ -29,4 +29,4 @@
 * **Christian Haitian** - *for letting us steal a bunch of his wiki*
 * **Razole** - *for his awesome work managing themes*
 * *Our incredible theme creators!*
-* *All our amazing testers: Andrez, cardsaysmoops, Deletable_Man, dimdeep, jeltron, kalamer, TadMSTER, TheDewd, HYJINX187, Jutleys, jmaroeder, JDewitz, Tshroom, Sezuko, therecanonlybeoneandrew, NexLevel and so many more!*
+* *All our amazing testers: Andrez, cardsaysmoops, Deletable_Man, diimdeep, jeltron, kalamer, TadMSTER, TheDewd, HYJINX187, Jutleys, jmaroeder, JDewitz, Tshroom, Sezuko, therecanonlybeoneandrew, NexLevel and so many more!*
