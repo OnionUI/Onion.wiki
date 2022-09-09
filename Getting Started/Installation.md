@@ -32,7 +32,7 @@ like installing an older version of Onion or MiniUI.
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Unzip the `Onion-v4.x.x.zip` file to your SD card.
 - The installation will begin when you boot up your Miyoo Mini.
-- When done you will be asked to "press any button", and the device will turn off.
+- When the installation is done, press any button and the device will turn off.
 
 ### Step 3: Copy over your bios and rom files
 - Make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
@@ -66,7 +66,7 @@ delete any non-working save states after upgrading.
   - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
   - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
 - *Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
-- When the installation is done you will be asked to "press any button", and the device will turn off.
+- When the installation is done, press any button and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
 - If they're not already in place, make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
@@ -79,7 +79,7 @@ delete any non-working save states after upgrading.
 </td><td>
 
 If you experience any issues during the install, try copying over the installation  
-files again and use another update option.
+files again and use another upgrade option.
 
 If you still have issues after trying the reinstall option, you may have to reformat  
 your SD card (remember to backup your `Roms` and `Saves` folders).
