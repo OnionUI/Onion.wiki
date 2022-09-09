@@ -11,7 +11,7 @@
 ***
 **Main Onion contributors**
 * **jimgray** - *the original creator of Onion, without him the Onion community wouldn't have existed!*
-* **eggs** - *His retroarch port is incredible. We are so gifted to have him working on this handheld.*
+* **eggs** - *His retroarch port and tools are incredible. We are so gifted to have him working on this handheld.*
 * **[Shaun Inman](http://shauninman.com/)** - *Inspiration and Commander port*
 * **DJM** - *for his awesome work and insights on the emulators settings ans cores.*
 * **[PixelShift](https://discord.com/users/725161245048832003)** - *Endless aesthetic and invaluable input (and wiki teamwork)*
@@ -19,6 +19,7 @@
 * **e1000** - *Newly compiled cores for most systems*
 * **TheDewd** - *For his awesome Html Onion theme viewer*
 * **MirruTatep** - *For his amazing onion pixel art used in the installer*
+* **TechDevangelist** - *For the excellent 'GMU' Music Player port*
 * **Gaspacho** - *High Noon RTC App*
 * **Triforce Team** - *Translated instructions and english update ([link to guide](https://github.com/TriForceX/MiyooCFW/wiki/Miyoo-Mini#firmware-update-guide))*
 * **Boiler** - *Port of Powder (Licensed under a deprecated [CC license](https://creativecommons.org/licenses/sampling+/1.0/))*
@@ -28,4 +29,4 @@
 * **Christian Haitian** - *for letting us steal a bunch of his wiki*
 * **Razole** - *for his awesome work managing themes*
 * *Our incredible theme creators!*
-* *All our amazing testers: HYJINX187, Jutleys, jmaroeder, JDewitz, Tshroom, Sezuko, therecanonlybeoneandrew, NexLevel and so many more!*
+* *All our amazing testers: Andrez, cardsaysmoops, Deletable_Man, dimdeep, jeltron, kalamer, TadMSTER, TheDewd, HYJINX187, Jutleys, jmaroeder, JDewitz, Tshroom, Sezuko, therecanonlybeoneandrew, NexLevel and so many more!*
