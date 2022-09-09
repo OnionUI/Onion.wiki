@@ -46,6 +46,9 @@ like installing an older version of Onion or MiniUI.
 <img src="https://user-images.githubusercontent.com/44569252/189432421-c3dba93b-c8c3-4456-b244-c252563ae829.png" width="40">
 </td><td>
 
+**When upgrading, your save states, in-game saves, roms, bios files, and  
+configs will carry over to the updated system.**
+
 For some systems, i.e. *gpSP*, save states won't always work after upgrading,  
 please **make sure to create in-game saves** before upgrading, then you can  
 delete any non-working save states after upgrading.
