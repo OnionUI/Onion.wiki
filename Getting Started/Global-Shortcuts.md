@@ -26,6 +26,15 @@
 <td>Resume last game <sub>[by default]</sub></td>
 <td><em>From MainUI</em></td>
 </tr>
+</tbody>
+<tr><td colspan=3><hr/></td></tr>
+<thead>
+<tr>
+<th>Button combination</th>
+<th>Action</th>
+<th><em>Active...</em></th>
+</tr>
+</thead>
 <tr>
 <td><kbd>MENU</kbd></td>
 <td>Save and exit to GameSwitcher <sub>[by default]</sub></td>
@@ -43,7 +52,7 @@
 </tr>
 <tr>
 <td><kbd>MENU</kbd> + <kbd>SELECT</kbd></td>
-<td>RetroArch menu</td>
+<td>RetroArch quick menu</td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
@@ -76,6 +85,15 @@
 <td>Toggle FPS display</td>
 <td><em>In-game</em></td>
 </tr>
+</tbody>
+<tr><td colspan=3><hr/></td></tr>
+<thead>
+<tr>
+<th>Button combination</th>
+<th>Action</th>
+<th><em>Active...</em></th>
+</tr>
+</thead>
 <tr>
 <td><kbd>MENU</kbd> + <kbd>POWER</kbd></td>
 <td>Take screenshot</td>
@@ -116,6 +134,15 @@
 <td>Force turn off</td>
 <td><em>Always</em></td>
 </tr>
+</tbody>
+<tr><td colspan=3><hr/></td></tr>
+<thead>
+<tr>
+<th>Button combination</th>
+<th>Action</th>
+<th><em>Active...</em></th>
+</tr>
+</thead>
 <tr>
 <td><kbd>L2</kbd> / <kbd>R2</kbd></td>
 <td>Change color palette</td>
