@@ -1,24 +1,15 @@
 ![Apps](https://user-images.githubusercontent.com/98862735/178884500-8188e34c-b140-4c8e-83d1-44ec4c3b5112.png)
 
-
-Here is a space aiming in the future to describe most the Miyoo mini compatible binaries, including the Onion ones.
-
-***
-### Set time (Credit: Eggs)  
-
-[<img title="Boot logo changer" width="280px" src="https://user-images.githubusercontent.com/16885275/167724013-d9762727-73d0-41bb-9aee-fc5c2935032a.png" />](https://github.com/OnionUI/Onion/files/9378395/clock_sdl_app.zip) &nbsp;
-
-The Miyoo mini resets to January 1, 1970 with every restart.
-Onion tries to mitigate this by adding 4 hours to each boot.
-This utility will allow you to check and fine-tune your current time/date.
+Here you will find a selection of third party applications and tools compatible with Onion.
 
 ***
-### Boot logo changer (Credit: Eggs)
+### Easy Logotweak By Schmurtz
+An app for easily updating the Miyoo Mini boot logo.  
 
-[<img title="Boot logo changer" width="280px" src="https://user-images.githubusercontent.com/16885275/167723235-c306e4d8-f2e4-4701-b3ef-d70b27ad944f.jpg" />](https://github.com/OnionUI/Onion/files/9378397/logotweak.zip) &nbsp;
+[<img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189457073-af333741-9ce2-4582-b3f0-53b39ccc4760.png" />](https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak) &nbsp;
 
-Please read carefully the included text file. This utility will modify your firmware and can brick your device. 
-Included an alternative Miyoo bootscreen that looks great in hand. (Credit: DiMo)
+Many built in logos to chose from and the ability to add your own.  
+Please read and follow the instructions carefully. This utility will modify your firmware and there is a (very low) risk of bricking your device. 
 
 ***
 ### Music player - GMU (Port: TechDevangelist)
