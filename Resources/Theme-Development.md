@@ -2,10 +2,6 @@
 
 <p>&nbsp;</p>
 
-
-***
-
-
 ## Theme Repository
 
 The Onion Theme Repository has moved to its own *repository*.
@@ -14,15 +10,12 @@ The Onion Theme Repository has moved to its own *repository*.
 
 <p>&nbsp;</p>
 
-***
-
 ## Contributing
 
 Do you want to share your own custom themes with the community? <sup><sub>❤️</sub></sup> [Click here !](https://github.com/OnionUI/Themes/blob/main/CONTRIBUTING.md)
 
 <p>&nbsp;</p>
 
-***
 ## Template 
 
 ### Blueprint Theme <sub><sup>(Credit: Aemiii91)</sup></sub>
@@ -101,7 +94,7 @@ It is no longer necessary to include the following fonts in your theme, just poi
 <sup><a href="https://github.com/adobe-fonts/adobe-blank">Download Adobe Blank</a> • <a href="https://github.com/adobe-fonts/adobe-blank/blob/master/LICENSE.txt">OFL License</a></sup>
 </details>
 
-***
+<p>&nbsp;</p>
 
 ## Theme Override
 
@@ -109,8 +102,7 @@ Since Onion v4 you can override some aspects of the theme. It allows to have ele
 
 For example : to apply your own charging animation whatever the chosen theme, just put files `chargingState0` -> `chargingState23` in this folder : `Saves/CurrentProfile/theme/skin/extra`
 
-
-***
+<p>&nbsp;</p>
 
 ## Theme Development Tools
 
@@ -122,8 +114,6 @@ A theme viewer desktop application, available for both Mac and Windows.
 <p align="center"><a href="https://github.com/syphen/onion-theme-viewer/releases"><img title="Theme Viewer" width="280px" src="https://user-images.githubusercontent.com/98862735/179321252-235d31ba-579a-46dd-a266-8cca32b8f4fd.png?raw=true" /><br/>
 Get Onion Theme Viewer</a></p>
 
-
-
 ### HTML Preview page
 <sup>(Credit: Weston Campbell)</sup>
 
@@ -131,36 +121,3 @@ Drop the html file in the theme folder and launch it.
 
 <p align="center"><a href="https://github.com/OnionUI/Onion/files/9037560/Theme_Preview_2022MAY07.1.zip"><img title="Theme preview" width="280px" src="https://user-images.githubusercontent.com/16885275/167720395-196d8fd3-9cdc-4295-b49d-6d617feee8d0.png?raw=true" /><br/>
 Download the Preview page</a></p>
-
-***
-
-
-<!-- from: Jan 27, 2022 (ARCHIVED)
-## Featured Theme - *Birdshot* by *Historymaker118*
-
-<table align="center"><tr>
-
-<td align="center" valign="top" width="33%">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/>
-<a href="https://github.com/OnionUI/Onion/files/9037584/BirdShot.zip">
-<img title="Birdshot by Historymaker118" width="280px" src="https://user-images.githubusercontent.com/16885275/177110398-06f34b4b-cefc-4961-9d05-ed57ce7e7a85.png?raw=true" /><br/>
-<b>Birdshot</b></a><br/>
-<sup><i>Historymaker118</i></sup>
-</td>
-<td>
-
-**Here is a short interview with Historymaker118**
-
-1. **What got you into making themes for the miyoo?**  
-     *I really love the aesthetic of the device, and was inspired by the incredible work being done by the onion team. Having seen the themes already available, I felt they were missing something, and so inspired by the look and feel of the super smash bros 3ds ui, I created 'wavedash', colourful gaming mascots in a minimalist retro style. Having had so much fun in the process of making the theme, I then was inspired by the OnionBoy theme to try something in pixel art. Duck Hunt was my very first video game, and it just felt right for the mini, as a fun novelty theme to help mix things up.*
-2. **Do you have any other projects relating to the miyoo?**  
-     *Not yet, but I'd love to contribute more to the development side of the community, as well as continue making themes.*
-3. **What's your most played system on this device?**  
-     *I'll be mainly investing my time into gameboy and gameboy colour as well as some ps1, though I'm keen to explore more of the sega systems with this device as well as some nes.*
-
-**Thanks again Historymaker118!**
-</td>
-</tr></table>
-
-<p>&nbsp;</p>
-END OF FEATURED THEME -->
