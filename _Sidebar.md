@@ -7,7 +7,7 @@
 # Resources
 - [[Emulators]]
 - [[Ports collection]]
-- [[Third-Party apps]]
+- [[Third-party apps]]
 - [[Theme design]]
 
 # For Developers
