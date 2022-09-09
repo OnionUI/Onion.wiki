@@ -22,26 +22,26 @@ Also be sure to check out the [ports overview video](https://www.youtube.com/wat
 
 - Emulator: lr-cannonball
 - Rom Folder: CANNONBALL
-- Instructions: Add the *OutRun Revision B* ROMs into `Emu/PORTS/Binaries/CannonBall.port/FILES_HERE` gamedata folder.
+- Instructions: Add the *OutRun Revision B* ROMs into `Roms/PORTS/Binaries/CannonBall.port/FILES_HERE` gamedata folder.
 
 > **Notes**  
 > Thanks to djyt for creating the engine for this OutRun arcade game and thanks to Libretro for adding this as a retroarch core.
 
 ### **Doom1** ✔
-- Copy the `doom1.wad` file in `/Emu/PORTS/Binaries/Doom.port/FILE_HERE`  
+- Copy the `doom1.wad` file in `/Roms/PORTS/Binaries/Doom.port/FILE_HERE`  
 rename your `.wad` file in necessary, caps are important.  
 
 ### **Doom2** ✔
-- Copy the `doom2.wad` file in `/Emu/PORTS/Binaries/Doom2.port/FILE_HERE`  
+- Copy the `doom2.wad` file in `/Roms/PORTS/Binaries/Doom2.port/FILE_HERE`  
 
 ### **Duke Nukem 3d** (Port: Stupid Horoscope) ✔
-- Copy the `duke3d.grp` file in `/Emu/PORTS/Binaries/Duke nukem 3D.port/FILE_HERE`
+- Copy the `duke3d.grp` file in `/Roms/PORTS/Binaries/Duke nukem 3D.port/FILE_HERE`
 
 ### **VVVVVV** (Port: Eggs) ✔
 
 <img src="https://user-images.githubusercontent.com/44569252/188293127-bf5d9c7f-c8ce-4b40-aff2-a4fcead67f35.png" align="right" width="240">
 
-- Copy the `data.zip` zip in `/Emu/PORTS/Binaries/vvvvvv.port/`  
+- Copy the `data.zip` zip in `/Roms/PORTS/Binaries/vvvvvv.port/`  
 - Find the file here: https://thelettervsixtim.es/makeandplay/  
 
 ### **Wolfenstein** ✔
