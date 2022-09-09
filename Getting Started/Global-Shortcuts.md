@@ -1,4 +1,4 @@
-<p align="center"><img src="https://user-images.githubusercontent.com/16885275/178003377-10332587-c44e-46f6-b3cc-315df906a00b.png" width="500"></p>
+![menu_button_shortcuts](https://user-images.githubusercontent.com/44569252/189380780-def830de-a36a-4c3b-a79b-7a78470705b4.png)
 
 <p>&nbsp;</p>
 
@@ -13,7 +13,7 @@
 <tbody>
 <tr>
 <td><kbd>MENU</kbd></td>
-<td>Save and exit to Game Switcher</td>
+<td>Save and exit to GameSwitcher</td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
@@ -59,6 +59,16 @@
 <tr>
 <td><kbd>SELECT</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd></td>
 <td>Adjust brightness</td>
+<td><em>Always</em></td>
+</tr>
+<tr>
+<td><kbd>START</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd></td>
+<td>Adjust volume boost</td>
+<td><em>Always</em></td>
+</tr>
+<tr>
+<td><kbd>START</kbd> + <kbd>L2</kbd> + <kbd>R2</kbd></td>
+<td>Reset volume boost</td>
 <td><em>Always</em></td>
 </tr>
 <tr>
