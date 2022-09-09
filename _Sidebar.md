@@ -1,9 +1,9 @@
 # Getting Started
 
 - [[Installation]]
-- [[Global-shortcuts]]
+- [[Global shortcuts]]
 
 # About
 
 - [[Acknowledgments]]
-- [[For-developers]]
+- [[For developers]]
