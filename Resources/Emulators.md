@@ -2,22 +2,21 @@
 
 ![All Systems](https://user-images.githubusercontent.com/98862735/177056342-dbdd3c7f-30de-4669-945a-d5e5d330b7ab.png)
 
-- [Arcade Systems](#arcade-systems)  
-- [Consoles and PC Systems](#consoles-and-pc-systems)  
-- [Handheld Systems](#handheld-systems)  
-- [Add-ons and Peripherals](#add-ons-and-peripherals)
-- [Miscellaneous](#miscellaneous)  
-- [Rom Folders - Quick Reference](#rom-folders---quick-reference)  
+*This page describes the supported emulators and rom formats for each system.*
 
 <p>&nbsp;</p>
-
-<h1 align="center">Essential Information (ALL SYSTEMS)</h1>
 
 **Fully supported cores** are marked with ✔  
 > These will be installed in the `Games` tab.
 
 **Experimental cores** are marked with ⚠  
 > These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation. These are installed by going to `Apps` ➜ `Package Manager` ➜ `Experimental` and will be found in the hidden `Expert` tab. The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` ➜ `Tweaks` ➜ `User interface` ➜ `Show expert mode`.
+
+<p>&nbsp;</p>
+
+---
+
+<p>&nbsp;</p>
 
 * Bios files are essential for some systems, should be named exactly as stated and placed in `/BIOS` unless otherwise stated in the systems notes. Bios file names and extensions are case sensitive!
 * The roms on the included Miyoo Mini SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
@@ -27,9 +26,22 @@
 * If you add new roms to a system, highlight the system in the Games tab and press <kbd>SELECT</kbd> ➜ `Refresh all roms`. 
 * To add a game to your Favorites list, highlight the game in the game list and press <kbd>SELECT</kbd> ➜ `Add to favorites`.
 
-The details provided below are for guidance and not every emulator included in Onion has been documented.
+> The details provided below are for guidance and not every emulator included in Onion has been documented.
 
-<p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
+<p>&nbsp;</p>
+
+---
+
+<p>&nbsp;</p>
+
+- [Arcade Systems](#arcade-systems)  
+- [Consoles and PC Systems](#consoles-and-pc-systems)  
+- [Handheld Systems](#handheld-systems)  
+- [Add-ons and Peripherals](#add-ons-and-peripherals)
+- [Miscellaneous](#miscellaneous)  
+- [Rom Folders - Quick Reference](#rom-folders---quick-reference)
+
+<p>&nbsp;</p>
 
 <h1 align="center">Arcade Systems</h1>
 
