@@ -10,7 +10,7 @@
 - [[Third-Party Apps]]
 - [[Theme Design]]
 
-[![themes_banner](https://user-images.githubusercontent.com/44569252/189374832-776e6f99-c543-45c9-b065-f6c7ca033d4b.png)](https://github.com/OnionUI/Themes/blob/main/README.md)
+[![themes_banner](https://user-images.githubusercontent.com/44569252/189388402-f16881f5-9934-4771-9c5a-460aa10dce27.png)](https://github.com/OnionUI/Themes/blob/main/README.md)
 
 # About
 - [[Acknowledgments]]
