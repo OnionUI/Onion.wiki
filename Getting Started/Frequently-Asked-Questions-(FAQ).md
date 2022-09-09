@@ -53,11 +53,13 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 ---
 
-### I just installed Onion, why do some system's games no longer launch?
+### I just installed Onion, why do some games no longer launch?
 <details>
 <summary><i>See answer</i></summary><br/>
 
-From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
+You made need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
+
+Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
 
 </details>
 
