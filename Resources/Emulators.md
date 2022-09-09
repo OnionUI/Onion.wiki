@@ -7,7 +7,6 @@
 - [Handheld Systems](#handheld-systems)  
 - [Add-ons and Peripherals](#add-ons-and-peripherals)
 - [Miscellaneous](#miscellaneous)  
-- [Ports Collection](#ports-collection)  
 - [Rom Folders - Quick Reference](#rom-folders---quick-reference)  
 
 <p>&nbsp;</p>
