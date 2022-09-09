@@ -1,3 +1,5 @@
+![development](https://user-images.githubusercontent.com/7110113/184558441-dc2783c1-0447-489d-9bde-b99d63b6d4b7.png)
+
 ## First install
 
 Then you have to copy the files from `dist/full` or `dist/core` to your SD card, you can overwrite existing files, no need to clean some folders anymore.
