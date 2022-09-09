@@ -14,29 +14,36 @@ You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Fresh install
 
-### Preparing the SD card (only necessary for first use)
+### Step 1: Preparing the SD card (only necessary for first use)
 - Format your SD card as `FAT32` (we recommended using a tool like [rufus](https://rufus.ie/)).
 - Stick to using SD cards from reputable brands.
 - The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
 
-### Copy the installation files
+### Step 2: Copy the installation files and boot up your device
 - Unzip the `Onion-v4.x.x.zip` file to your SD card.
 - The installation will begin when you boot up your Miyoo Mini.
 - When done you will be asked to "press any button", and the device will turn off.
-- Despite its name, the `.tmp_update` folder must stay on your SD card.
+
+### Step 3: Copy over your bios and rom files
 - Make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
+- Despite its name, the `.tmp_update` folder must stay on your SD card.
 
 <p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179321292-8198613d-380c-4022-8ce6-ea020cc9b347.png" width="54"></sup>Upgrading
 
+### Step 1: Copy the installation files
 - Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite.
   - You can skip copying the `BIOS`, `Icons`, and `Themes` folders if you don't need them.
+
+### Step 2: Boot up your device
 - The installation will begin when you boot up your Miyoo Mini.
 - If you've already got Onion installed, you'll get prompted with 3 choices:
   - **Update:** This will only update Onion system files and RetroArch.
   - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
   - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
 - When the installation is done you will be asked to "press any button", and the device will turn off.
-- Despite its name, the `.tmp_update` folder must stay on your SD card.
+
+### Step 3: Check that your files are in the correct folders
 - If they're not already in place, make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
+- Despite its name, the `.tmp_update` folder must stay on your SD card.
