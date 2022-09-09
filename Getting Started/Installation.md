@@ -25,7 +25,7 @@ like installing an older version of Onion or MiniUI.
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Install (using an empty SD card)
 
 ### Step 1: Preparing the SD card (only necessary for first use)
-- Format your SD card as `FAT32` (we recommended using a tool like [rufus](https://rufus.ie/)).
+- Format your SD card as `FAT32` - not the same as `exFAT`! We recommended using a tool like [rufus](https://rufus.ie/).
 - Stick to using SD cards from reputable brands.
 - The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
 
@@ -54,12 +54,12 @@ delete any non-working save states after upgrading.
 
 ### Step 1: Copy the installation files
 - Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite.
-  - You can skip copying the `BIOS`, `Icons`, and `Themes` folders if you don't need them.
+  - If you are retrying an installation you can skip copying the `BIOS`, `Icons`, and `Themes` folders.
 
 ### Step 2: Boot up your device to begin the installation
 - The installation will begin when you boot up your Miyoo Mini.
 - If you've already got Onion installed, you'll get prompted with 3 choices:
-  - **Update:** This will only update Onion system files and RetroArch.
+  - **Update:** This will only update Onion system files and RetroArch (you will **keep all your emulators, apps, and configs**).
   - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
   - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
 - When the installation is done you will be asked to "press any button", and the device will turn off.
