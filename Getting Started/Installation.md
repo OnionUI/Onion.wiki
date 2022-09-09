@@ -30,7 +30,6 @@ You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179321292-8198613d-380c-4022-8ce6-ea020cc9b347.png" width="54"></sup>Upgrading
 
-- If you want a total update, delete the folders: `Emu`, `App`, and `RApp`.
 - Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite.
   - You can skip copying the `BIOS`, `Icons`, and `Themes` folders if you don't need them.
 - The installation will begin when you boot up your Miyoo Mini.
