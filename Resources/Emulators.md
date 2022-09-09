@@ -11,8 +11,6 @@
 
 *This page describes the supported emulators and rom formats for each system.*
 
-<p>&nbsp;</p>
-
 <details>
 <summary>Table of Contents</summary>
 
@@ -97,13 +95,13 @@
 
 <p>&nbsp;</p>
 
+<h2>Important Information</h2>
+
 **Fully supported cores** are marked with ✔  
 > These will be installed in the `Games` tab.
 
 **Experimental cores** are marked with ⚠  
 > These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation. These are installed by going to `Apps` ➜ `Package Manager` ➜ `Experimental` and will be found in the hidden `Expert` tab. The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` ➜ `Tweaks` ➜ `User interface` ➜ `Show expert mode`.
-
-<p>&nbsp;</p>
 
 * Bios files are essential for some systems, should be named exactly as stated and placed in `/BIOS` unless otherwise stated in the systems notes. Bios file names and extensions are case sensitive!
 * The roms on the included Miyoo Mini SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
