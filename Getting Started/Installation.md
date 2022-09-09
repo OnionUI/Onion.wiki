@@ -15,7 +15,7 @@ You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Fresh install
 
 ### Preparing the SD card (only necessary for first use)
-- Format your SD card as FAT32.
+- Format your SD card as `FAT32` (we recommended using a tool like [rufus](https://rufus.ie/)).
 - Stick to using SD cards from reputable brands.
 - The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
 
