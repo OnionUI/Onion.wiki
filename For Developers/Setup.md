@@ -10,7 +10,7 @@ You can find pre-installed Linux images on [linuxvmimages.com](https://www.linux
 
 <p>&nbsp;</p>
 
-## How to build
+## Building
 
 Docker must be installed and running. 
 
@@ -24,9 +24,10 @@ Open a Terminal and type :
 
 `make git-submodules`
 
-`sudo make clean with-toolchain` (optionally add `CMD=dev` to enable debug logging) 
+`make with-toolchain` or  
+`make with-toolchain CMD=dev` (to enable debug logging )
 
-Done !
+Done!
 
 <p>&nbsp;</p>
 

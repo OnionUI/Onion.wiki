@@ -14,6 +14,6 @@
 - [[Acknowledgments]]
 
 # For Developers
-- [[Environment and first build]]
-- [[Installing a build]]
+- [[Setup]]
+- [[Installing]]
 - [[Contributing]]
