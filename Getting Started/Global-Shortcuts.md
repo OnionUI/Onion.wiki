@@ -13,22 +13,37 @@
 <tbody>
 <tr>
 <td><kbd>MENU</kbd></td>
-<td>Save and exit to GameSwitcher</td>
+<td>Launch GameSwitcher <sub>[by default]</sub></td>
+<td><em>From MainUI</em></td>
+</tr>
+<tr>
+<td><kbd>MENU</kbd> <sup>hold</sup></td>
+<td>Open context menu <sub>[by default]</sub></td>
+<td><em>From MainUI</em></td>
+</tr>
+<tr>
+<td><kbd>MENU</kbd> <kbd>MENU</kbd></td>
+<td>Resume last game <sub>[by default]</sub></td>
+<td><em>From MainUI</em></td>
+</tr>
+<tr>
+<td><kbd>MENU</kbd></td>
+<td>Save and exit to GameSwitcher <sub>[by default]</sub></td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
 <td><kbd>MENU</kbd> <sup>hold</sup></td>
-<td>Save and exit to menu</td>
+<td>Save and exit to menu <sub>[by default]</sub></td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
-<td><kbd>MENU</kbd> + <kbd>L2</kbd></td>
-<td>Load state</td>
+<td><kbd>MENU</kbd> <kbd>MENU</kbd></td>
+<td>Launch second-most recent game <sub>[by default]</sub></td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
-<td><kbd>MENU</kbd> + <kbd>R2</kbd></td>
-<td>Save state</td>
+<td><kbd>MENU</kbd> + <kbd>SELECT</kbd></td>
+<td>RetroArch menu</td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
@@ -42,8 +57,18 @@
 <td><em>In-game</em></td>
 </tr>
 <tr>
-<td><kbd>MENU</kbd> + <kbd>SELECT</kbd></td>
-<td>RetroArch menu</td>
+<td><kbd>MENU</kbd> + <kbd>L2</kbd></td>
+<td>Load state</td>
+<td><em>In-game</em></td>
+</tr>
+<tr>
+<td><kbd>MENU</kbd> + <kbd>R2</kbd></td>
+<td>Save state</td>
+<td><em>In-game</em></td>
+</tr>
+<tr>
+<td><kbd>MENU</kbd> + <kbd>◀</kbd> / <kbd>▶</kbd></td>
+<td>Select save slot</td>
 <td><em>In-game</em></td>
 </tr>
 <tr>
