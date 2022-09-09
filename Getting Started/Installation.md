@@ -1,34 +1,43 @@
 ![Onions5](https://user-images.githubusercontent.com/98862735/179318051-39abe99e-79eb-43da-9778-aa9b4f6d1b28.png)
 
+<img src="https://user-images.githubusercontent.com/44569252/189366749-d12ef112-d146-4795-9c05-b254788beeda.png" width="40">
+
 **Attention:** Firmware version `20220419****` is needed for Onion v3.10 and above.    
 You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`. 
 
-> If you can't or don't want to update, there are other solutions like older Onion versions and MiniUI.
-> We can't take responsibility if your device is bricked in the process of upgrading the firmware version.
-> Read the *firmware upgrade guide* <a href="https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png" target="_blank">here</a>.
+> Most devices sold after July 2022 will already have the newest firmware.  
+> If you can't or don't want to update the firmware, there are other alternatives like installing an older version of Onion or MiniUI.  
+> We can't take responsibility if your device is bricked in the process of upgrading the firmware version.  
+> Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png).
 
 <p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Fresh install
 
-- Format your SD card as FAT32. (Use a fast, trusted brand. The SD card sent with your Miyoo Mini is slow, and will likely ruin your experience and data.)
-- Unzip the `.tmp_update` folder and its contents to the root of your SD.
-- If on Mac: This OS will add .-* files everywhere in your SD, you need to remove them before continuing.
-- Boot up your Miyoo Mini and follow the on-screen instructions to get started.
-- When installation is complete, press <kbd>A</kbd> and wait for the device to turn off.
-- Keep the .tmp_update folder, it is now part of the Onion installation.
-- Copy your Bios files into the `BIOS` folder.
-- Go to the console page, and refresh your rom lists by pressing the menu button.
+### Preparing the SD card (only necessary for first use)
+- Format your SD card as FAT32.
+- Stick to using SD cards from reputable brands.
+- The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
+
+### Copy the installation files
+- Unzip the `Onion-v4.x.x.zip` file to your SD card.
+- The installation will begin when you boot up your Miyoo Mini.
+- When done you will be asked to "press any button", and the device will turn off.
+- Despite its name, the `.tmp_update` folder must stay on your SD card.
+- Make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
 
 <p>&nbsp;</p>
 
-## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179321292-8198613d-380c-4022-8ce6-ea020cc9b347.png" width="54"></sup>Upgrading from any Onion version
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179321292-8198613d-380c-4022-8ce6-ea020cc9b347.png" width="54"></sup>Upgrading
 
-> *Note: in older versions up to V3.9, your saves and states were located here: `RetroArch/.retroarch/saves` | `states`.*
-
-- Delete all folders from your SD except `BIOS`, `Roms`, `Saves` and `Themes` (Save your ports if you used some in `Emu/PORTS`)
-- *Note:* Save your `Saves` folder to copy it back if you want to keep your custom emulator settings.
-- Unzip the `.tmp_update` folder to the root of your SD.
-- Boot up your Miyoo Mini and follow the on-screen instructions to get started.
-- When installation is complete, press <kbd>A</kbd> and wait for the device to turn off.
-- Remember to keep the `.tmp_update` folder, it is now part of the Onion installation.
+- If you want a total update, delete the folders: `Emu`, `App`, and `RApp`.
+- Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite.
+  - You can skip copying the `BIOS`, `Icons`, and `Themes` folders if you don't need them.
+- The installation will begin when you boot up your Miyoo Mini.
+- If you've already got Onion installed, you'll get prompted with 3 choices:
+  - **Update:** This will only update Onion system files and RetroArch.
+  - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
+  - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
+- When the installation is done you will be asked to "press any button", and the device will turn off.
+- Despite its name, the `.tmp_update` folder must stay on your SD card.
+- If they're not already in place, make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
