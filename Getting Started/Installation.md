@@ -65,7 +65,7 @@ delete any non-working save states after upgrading.
   - **Update:** This will only update Onion system files and RetroArch (you will **keep all your emulators, apps, and configs**).
   - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
   - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
-  - Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".
+- *Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
 - When the installation is done you will be asked to "press any button", and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
