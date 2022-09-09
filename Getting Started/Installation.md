@@ -2,9 +2,8 @@
 
 <p>&nbsp;</p>
 
-## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Install (using an empty SD card)
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189428439-d70d00ac-3b1b-416f-a8fb-b47c8c6cead2.png" width="54"></sup>Check your firmware
 
-### Step 1: Check your firmware
 - **Attention:** Firmware version `20220419****` is needed for Onion v3.10 and above.
 - You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`.
 
@@ -22,17 +21,21 @@ upgrading the firmware version. Take a look at the [*firmware upgrade guide*](ht
 
 </td></tr></table>
 
-### Step 2: Preparing the SD card (only necessary for first use)
+<p>&nbsp;</p>
+
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Install (using an empty SD card)
+
+### Step 1: Preparing the SD card (only necessary for first use)
 - Format your SD card as `FAT32` (we recommended using a tool like [rufus](https://rufus.ie/)).
 - Stick to using SD cards from reputable brands.
 - The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
 
-### Step 3: Copy the installation files and boot up your device to begin the installation
+### Step 2: Copy the installation files and boot up your device to begin the installation
 - Unzip the `Onion-v4.x.x.zip` file to your SD card.
 - The installation will begin when you boot up your Miyoo Mini.
 - When done you will be asked to "press any button", and the device will turn off.
 
-### Step 4: Copy over your bios and rom files
+### Step 3: Copy over your bios and rom files
 - Make sure to put your bios files in the `BIOS` folder and roms in their respective folder in `Roms` (see the *[[Emulators]]* page for more information).
 - Despite its name, the `.tmp_update` folder must stay on your SD card.
 
