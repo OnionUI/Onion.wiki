@@ -102,7 +102,7 @@
 **Verified systems** are marked with ✔  
 > These are found in the "Verified" section of Package Manager, and will be installed in the `Games` tab.
 
-**Experimental cores** are marked with ⚠  
+**Experimental systems** are marked with ⚠  
 > These are found in the "Expert" section of Package Manager and will be installed in the `Expert` tab (hidden by default). The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` ➜ `Tweaks` ➜ `User interface` ➜ `Show expert mode`.
 >
 > **Note:** These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation.
@@ -135,7 +135,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <img src="https://user-images.githubusercontent.com/44569252/188292473-5ce7149e-2d90-441f-9c17-fc259c674387.png" align="right" width="240">
 
-> _Alternative emulators_ available in Experimental/Expert
+> _Alternative emulators_ available in Expert
 - Emulator: **lr-mame2003plus** 
 - Required rom set version: `MAME 2003-Plus Reference: Full Non-Merged Romsets`
 - Rom Folder: ARCADE 
@@ -853,7 +853,7 @@ For convenience, a list of Rom folder names for all *fully supported* cores is d
 **IMPORTANT**
 * If they do not already exist on your SD Card, Onion will create rom directories as required during first install. 
 * All names are case sensitive and may differ from the names on the stock Miyoo SD Card. 
-* This list does not include experimental/expert emulators. 
+* This list does not include expert emulators. 
 
 System | Rom Folder (Case Sensitive)
 -- | --
