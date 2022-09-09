@@ -11,8 +11,10 @@
 
 *This page describes the supported emulators and rom formats for each system.*
 
+<p>&nbsp;</p>
+
 <details>
-<summary>Table of Contents</summary>
+<summary><h3>Overview</h3></summary>
 
 - [Arcade Systems](#arcade-systems)
   - [**Arcade** (Default) ✔](#arcade-default-)
