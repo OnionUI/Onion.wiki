@@ -1,4 +1,4 @@
-![menu_button_shortcuts](https://user-images.githubusercontent.com/44569252/189380780-def830de-a36a-4c3b-a79b-7a78470705b4.png)
+![menu_button_shortcuts](https://user-images.githubusercontent.com/44569252/189388343-3fa73c5d-31ca-4931-b310-4e7ba43c536d.png)
 
 <p>&nbsp;</p>
 
