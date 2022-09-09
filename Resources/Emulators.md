@@ -2,7 +2,98 @@
 
 ![All Systems](https://user-images.githubusercontent.com/98862735/177056342-dbdd3c7f-30de-4669-945a-d5e5d330b7ab.png)
 
+[Arcade Systems](#arcade-systems)
+&nbsp;•&nbsp; [Consoles and PC Systems](#consoles-and-pc-systems)
+&nbsp;•&nbsp; [Handheld Systems](#handheld-systems)
+&nbsp;•&nbsp; [Add-ons and Peripherals](#add-ons-and-peripherals)
+&nbsp;•&nbsp; [Miscellaneous](#miscellaneous)
+&nbsp;•&nbsp; [Rom Folders - Quick Reference](#rom-folders---quick-reference)
+
 *This page describes the supported emulators and rom formats for each system.*
+
+<p>&nbsp;</p>
+
+<details>
+<summary>Table of Contents</summary>
+
+- [Arcade Systems](#arcade-systems)
+  - [**Arcade** (Default) ✔](#arcade-default-)
+  - [Arcade (Alternatives) ⚠](#arcade-alternatives-)
+  - [**Capcom - CP System** ✔](#capcom---cp-system-)
+  - [**Capcom - CP System II** ✔](#capcom---cp-system-ii-)
+  - [**Capcom - CP System III** ✔](#capcom---cp-system-iii-)
+  - [Daphne ⚠](#daphne-)
+- [Consoles and PC Systems](#consoles-and-pc-systems)
+  - [**Amstrad CPC** ✔](#amstrad-cpc-)
+  - [Atari 800 ⚠](#atari-800-)
+  - [**Atari 2600** ✔](#atari-2600-)
+  - [**Atari 5200** ✔](#atari-5200-)
+  - [**Atari 7800** ✔](#atari-7800-)
+  - [**Atari Jaguar** ✔](#atari-jaguar-)
+  - [Atari ST/STE/TT/Falcon ⚠](#atari-ststettfalcon-)
+  - [**Coleco - ColecoVision** ✔](#coleco---colecovision-)
+  - [Commodore 64/VIC-20/PET ⚠](#commodore-64vic-20pet-)
+  - [**Commodore - Amiga & Amiga CD32**  ✔](#commodore---amiga--amiga-cd32--)
+  - [Commodore - Amiga CD32 (uae4arm) ⚠](#commodore---amiga-cd32-uae4arm-)
+  - [**Fairchild Channel F** ✔](#fairchild-channel-f-)
+  - [**General Consumer Electronics - Vectrex** ✔](#general-consumer-electronics---vectrex-)
+  - [**Magnavox Odyssey 2** ✔](#magnavox-odyssey-2-)
+  - [**Mattel - Intellivision** ✔](#mattel---intellivision-)
+  - [**Microsoft - MS-DOS** ✔](#microsoft---ms-dos-)
+  - [**NEC - PC Engine SuperGrafx** ✔](#nec---pc-engine-supergrafx-)
+  - [NEC - PC-8000 & PC-8800 series ⚠](#nec---pc-8000--pc-8800-series-)
+  - [NEC - PC-98 ⚠](#nec---pc-98-)
+  - [NEC - PC-FX ⚠](#nec---pc-fx-)
+  - [**NEC - TurboGrafx-16** ✔](#nec---turbografx-16-)
+  - [**Nintendo Entertainment System (NES)** ✔](#nintendo-entertainment-system-nes-)
+  - [**Nintendo - Super Nintendo Entertainment System (SNES)** ✔](#nintendo---super-nintendo-entertainment-system-snes-)
+  - [**Nintendo - Virtual Boy** ✔](#nintendo---virtual-boy-)
+  - [Panasonic - 3DO Interactive Multiplayer ⚠](#panasonic---3do-interactive-multiplayer-)
+  - [**Philips Videopac+ G7400** ✔](#philips-videopac-g7400-)
+  - [**Sega Genesis** ✔](#sega-genesis-)
+  - [**Sega - Master System** ✔](#sega---master-system-)
+  - [Sega Saturn ⚠](#sega-saturn-)
+  - [**Sega - SG 1000** ✔](#sega---sg-1000-)
+  - [Sharp X1 ⚠](#sharp-x1-)
+  - [Sharp X68000 ⚠](#sharp-x68000-)
+  - [**Sinclair - ZX Spectrum** ✔](#sinclair---zx-spectrum-)
+  - [Sinclair - ZX-81 ⚠](#sinclair---zx-81-)
+  - [**SNK - Neo Geo** ✔](#snk---neo-geo-)
+  - [**SNK - Neo Geo CD** ✔](#snk---neo-geo-cd-)
+  - [**Sony - PlayStation** ✔](#sony---playstation-)
+  - [Uzebox ⚠](#uzebox-)
+- [Handheld Systems](#handheld-systems)
+  - [**Atari Lynx** ✔](#atari-lynx-)
+  - [**Bandai - WonderSwan / Color** ✔](#bandai---wonderswan--color-)
+  - [**Nintendo - Game & Watch** ✔](#nintendo---game--watch-)
+  - [**Nintendo - Game Boy** ✔](#nintendo---game-boy-)
+  - [**Nintendo - Game Boy Advance** ✔](#nintendo---game-boy-advance-)
+  - [**Nintendo - Game Boy Color** ✔](#nintendo---game-boy-color-)
+  - [**Nintendo - Pokemon Mini** ✔](#nintendo---pokemon-mini-)
+  - [**Sega - Game Gear** ✔](#sega---game-gear-)
+  - [**SNK - Neo Geo Pocket / Color** ✔](#snk---neo-geo-pocket--color-)
+  - [**Welback Holdings - Mega Duck WG-108** ✔](#welback-holdings---mega-duck-wg-108-)
+  - [**Watara Supervision** ✔](#watara-supervision-)
+- [Add-ons and Peripherals](#add-ons-and-peripherals)
+  - [**Bandai - SuFami Turbo** ✔](#bandai---sufami-turbo-)
+  - [Dreamcast - VMU ⚠](#dreamcast---vmu-)
+  - [**NEC - TurboGrafx CD** ✔](#nec---turbografx-cd-)
+  - [**Nintendo - Family Computer Disk System** ✔](#nintendo---family-computer-disk-system-)
+  - [**Nintendo - Satellaview** ✔](#nintendo---satellaview-)
+  - [**Nintendo - Super Game Boy** ✔](#nintendo---super-game-boy-)
+  - [**Sega - 32X** ✔](#sega---32x-)
+  - [**Sega CD** ✔](#sega-cd-)
+- [Miscellaneous](#miscellaneous)
+  - [**ASCII Corporation / Microsoft - MSX** ✔](#ascii-corporation--microsoft---msx-)
+  - [EasyRPG ⚠](#easyrpg-)
+  - [OpenBOR ⚠](#openbor-)
+  - [**Pico-8** ✔](#pico-8-)
+  - [**ScummVM** ✔](#scummvm-)
+  - [SquirrelJME ⚠](#squirreljme-)
+  - [**TIC-80** ✔](#tic-80-)
+- [Rom Folders - Quick Reference](#rom-folders---quick-reference)
+
+</details>
 
 <p>&nbsp;</p>
 
@@ -11,10 +102,6 @@
 
 **Experimental cores** are marked with ⚠  
 > These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation. These are installed by going to `Apps` ➜ `Package Manager` ➜ `Experimental` and will be found in the hidden `Expert` tab. The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` ➜ `Tweaks` ➜ `User interface` ➜ `Show expert mode`.
-
-<p>&nbsp;</p>
-
----
 
 <p>&nbsp;</p>
 
@@ -30,20 +117,7 @@
 
 <p>&nbsp;</p>
 
----
-
-<p>&nbsp;</p>
-
-- [Arcade Systems](#arcade-systems)  
-- [Consoles and PC Systems](#consoles-and-pc-systems)  
-- [Handheld Systems](#handheld-systems)  
-- [Add-ons and Peripherals](#add-ons-and-peripherals)
-- [Miscellaneous](#miscellaneous)  
-- [Rom Folders - Quick Reference](#rom-folders---quick-reference)
-
-<p>&nbsp;</p>
-
-<h1 align="center">Arcade Systems</h1>
+## Arcade Systems
 
 ![Arcade](https://user-images.githubusercontent.com/98862735/177056379-3680d239-5ee7-4db7-b15d-ea484dcbf93e.png)
 
@@ -132,7 +206,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
-<h1 align="center">Consoles and PC Systems</h1>
+## Consoles and PC Systems
 
 ![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
 
@@ -506,7 +580,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
-<h1 align="center">Handheld Systems</h1>
+## Handheld Systems
 
 ![Handhelds](https://user-images.githubusercontent.com/98862735/177056405-7ccd6fb5-0a49-4ec8-b8da-5dcb280c17f4.png)
 
@@ -603,7 +677,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
-<h1 align="center">Add-ons and Peripherals</h1>
+## Add-ons and Peripherals
 
 ![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
 
@@ -684,7 +758,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
-<h1 align="center">Miscellaneous</h1>
+## Miscellaneous
 
 ![Miscellaneous](https://user-images.githubusercontent.com/98862735/188297284-06920728-6a26-414f-832c-2a8f196576e4.png)
 
@@ -768,7 +842,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
-<h1 align="center">Rom Folders - Quick Reference</h1>
+## Rom Folders - Quick Reference
 
 ![Roms](https://user-images.githubusercontent.com/98862735/177056430-38a57b7d-2293-4ccd-916c-4a43a8809e70.png)
 
