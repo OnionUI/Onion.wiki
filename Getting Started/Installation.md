@@ -68,6 +68,6 @@ If you experience any issues during the install, try copying over the installati
 files again and use another update option.
 
 If you still have issues after trying the reinstall option, you may have to reformat  
-your SD card (remember to backup your `Saves` folder).
+your SD card (remember to backup your `Roms` and `Saves` folder).
 
 </td></tr></table>
