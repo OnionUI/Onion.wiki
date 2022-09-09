@@ -6,18 +6,17 @@
 
 - **Attention:** Firmware version `20220419****` is needed for Onion v3.10 and above.
 - You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`.
+- Most devices sold after July 2022 will already have the newest firmware.
 
 <table align="center"><tr><td>
 <img src="https://user-images.githubusercontent.com/44569252/189426364-9984efe1-08f1-4c85-94aa-d48546ca0c45.png" width="40">
 </td><td>
 
-Most devices sold after July 2022 will already have the newest firmware.
+We can't take responsibility if your device is bricked in the process of  
+upgrading the firmware version. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png).
 
 If you can't or don't want to update the firmware, there are other alternatives  
 like installing an older version of Onion or MiniUI.
-
-We can't take responsibility if your device is bricked in the process of  
-upgrading the firmware version. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png).
 
 </td></tr></table>
 
