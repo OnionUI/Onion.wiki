@@ -27,7 +27,7 @@ upgrading the firmware version. Take a look at the [*firmware upgrade guide*](ht
 - Stick to using SD cards from reputable brands.
 - The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
 
-### Step 3: Copy the installation files and boot up your device
+### Step 3: Copy the installation files and boot up your device to begin the installation
 - Unzip the `Onion-v4.x.x.zip` file to your SD card.
 - The installation will begin when you boot up your Miyoo Mini.
 - When done you will be asked to "press any button", and the device will turn off.
@@ -44,7 +44,7 @@ upgrading the firmware version. Take a look at the [*firmware upgrade guide*](ht
 - Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite.
   - You can skip copying the `BIOS`, `Icons`, and `Themes` folders if you don't need them.
 
-### Step 2: Boot up your device
+### Step 2: Boot up your device to begin the installation
 - The installation will begin when you boot up your Miyoo Mini.
 - If you've already got Onion installed, you'll get prompted with 3 choices:
   - **Update:** This will only update Onion system files and RetroArch.
