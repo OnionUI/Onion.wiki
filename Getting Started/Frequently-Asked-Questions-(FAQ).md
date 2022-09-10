@@ -154,29 +154,22 @@ It will not take much space in your SD. Even if your save slot number is high, R
 
 ---
 
-### How do I add game Cheats?
+### How can I change my games aspect ratio or make it full screen?
 <details>
 <summary><i>See answer</i></summary><br/>
 
-(Credit: Erazemk)
+To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
+Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings > Video > Scaling`  
+Here you can toggle Integer Scaling, Aspect Ration & Overscan.  
 
-This guide will teach you how to add cheats for your RetroArch emulators.
-
-Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
-
-1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
-1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
-1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
-1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
-1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
-1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
-1. Select one of them, then toggle the `Enabled` switch to enable it.
+> Notes:  
+> You will need to save overrides to commit this change, see ‘How do I save my RetroArch settings?’ below in this FAQ for instructions.
 
 </details>
 
 ---
 
-### Why are my changes to RetroArch settings not saved?
+### How do I save my RetroArch settings?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -206,6 +199,28 @@ To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go 
 > Notes:
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
 > For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
+
+</details>
+
+---
+
+### How do I add game Cheats?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+(Credit: Erazemk)
+
+This guide will teach you how to add cheats for your RetroArch emulators.
+
+Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
+
+1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
+1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
+1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
+1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
+1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
+1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
+1. Select one of them, then toggle the `Enabled` switch to enable it.
 
 </details>
 
