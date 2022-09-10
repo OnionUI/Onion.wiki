@@ -8,7 +8,7 @@ Here you will find a selection of third party applications and tools compatible 
 ### Easy Logotweak By Schmurtz
 An app for easily updating the Miyoo Mini boot logo.  
 
-[<img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189457073-af333741-9ce2-4582-b3f0-53b39ccc4760.png" />](https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak) &nbsp;
+[<img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189468731-c8ee3660-92e2-4cf4-aba6-32ff38a264c0.png" />](https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak) &nbsp;
 
 Many built in logos to choose from and the ability to add your own.  
 This utility will modify your firmware, there is a (very low) risk of bricking your device if you do something wrong so please take the time to read and follow the instructions carefully. 
