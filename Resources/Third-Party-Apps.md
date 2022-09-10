@@ -1,23 +1,25 @@
 ![Apps](https://user-images.githubusercontent.com/98862735/178884500-8188e34c-b140-4c8e-83d1-44ec4c3b5112.png)
 
+
 Here you will find a selection of third party applications and tools compatible with Onion.
 
-***
 ### Easy Logotweak By Schmurtz
 An app for easily updating the Miyoo Mini boot logo.  
 
 [<img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189457073-af333741-9ce2-4582-b3f0-53b39ccc4760.png" />](https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak) &nbsp;
 
-Many built in logos to chose from and the ability to add your own.  
-Please read and follow the instructions carefully. This utility will modify your firmware and there is a (very low) risk of bricking your device. 
+Many built in logos to choose from and the ability to add your own.  
+This utility will modify your firmware, There is a (very low) risk of bricking your device so please take the time to read and follow the instructions carefully. 
 
 ***
-### Music player - GMU (Port: TechDevangelist)
- [<img title="GMU" width="280px" src="https://user-images.githubusercontent.com/16885275/168287585-d7b928b2-eb67-4b10-a0dd-00bf0e9a9eea.png" />](https://github.com/TechDevangelist/gmu/releases) &nbsp;
-  
-A fully functional MP3 player included in v3.10  
-More informations here :  
-https://github.com/TechDevangelist/gmu/releases
+
+### ffplay (v1.1) by BoboTraX
+A fully featured video player for Onion.
+
+ [<img title="ffplay by BoboTraX" width="280px" src="https://user-images.githubusercontent.com/98862735/189464772-0a1ec06b-9b54-451f-8c69-b2ea4fb31b93.png" />](https://github.com/bobotrax/ffplay_Miyoo/releases) &nbsp;
+
+Improving on the initial release by Steward-fu, the dependency on Parasyte is now removed with necessary libraries already included.  
+Supports the `.mp4` video format. Videos should be placed inside `\Media\Videos`, subfolders are not supported.
 
 ***  
 ### Additional ports and standalones   
@@ -33,13 +35,4 @@ https://github.com/TechDevangelist/gmu/releases
 [vvvvvv_miyoomini.zip](https://github.com/jimgraygit/Onion/files/8837799/vvvvvv_miyoomini.zip)  
 [xRick (Rick Dangerous).zip](https://github.com/jimgraygit/Onion/files/8837800/xRick.Rick.Dangerous.zip)  
 
-***  
-### Sort favorites alphabetically (Credit : zebramonkeylizard / Olywa123)
 
-Copy the files to the following location and install it via the Onion Installer:
-/App/The_Onion_Installer/data/Layer2   
-
-[Fav.Sort.zip](https://github.com/OnionUI/Onion/files/9378393/Fav.Sort.zip)
-
-As a Bonus, if you add them as Favorites from Apps it will show up at the top or bottom of the list (Depends on how you have them sorted) and you can sort Favorites from the Favorites screen.
-  
