@@ -107,10 +107,11 @@ If this still does not work for you, you can disable the next auto-resume by ins
 
 You can copy game save files from another device or emulator for use in OnionOS. 
 * Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
-* To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
-* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
+* To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves\CurrentProfile\saves\[CORENAME]\`
+* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves\CurrentProfile\states\[CORENAME]\` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
-`[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to
+> `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to   
+> If copying saves from your Miyoo stock SD Card, you will find them in `\RetroArch\.retroarch\saves\[CORENAME]\`
 
 </details>
 
