@@ -56,7 +56,7 @@ delete any non-working save states after upgrading.
 </td></tr></table>
 
 ### Step 1: Copy the installation files
-- Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite.
+- Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
   - If you are retrying an installation you can skip copying the `BIOS`, `Icons`, and `Themes` folders.
 
 ### Step 2: Boot up your device to begin the installation
