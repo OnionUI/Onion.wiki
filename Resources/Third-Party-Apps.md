@@ -18,7 +18,7 @@ A fully featured video player for Onion.
 
  [<img title="ffplay by BoboTraX" width="280px" src="https://user-images.githubusercontent.com/98862735/189464772-0a1ec06b-9b54-451f-8c69-b2ea4fb31b93.png" />](https://github.com/bobotrax/ffplay_Miyoo/releases) &nbsp;
 
-Improving on the initial release by Steward-fu, the dependency on Parasyte is now removed with necessary libraries already included.  
+Improving on the release by Steward-fu, the dependency on Parasyte is now removed with necessary libraries already included.  
 Supports the `.mp4` video format. Videos should be placed inside `\Media\Videos`, subfolders are not supported.
 
 ***  
