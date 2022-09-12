@@ -215,6 +215,24 @@ Then, after making your changes, go to `Quick Menu > Overrides` and save either 
 
 ---
 
+### How do I remap the Fast Forward or Rewind hotkeys?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+
+Press <kbd>B</kbd> to go back one level (Main Menu) and choose `Settings>Input>Hotkeys`, make the hotkey changes you desire and then press <kbd>B</kbd> three times to return to the Main Menu. Now go to `Quick Menu>Overrides>Save Game Overrides` (for just this game) or `Save Core Overrides` (for everything the core plays) or `Save Content Overrides` (for everything in the same Rom folder).
+
+> Notes:  
+> It is strongly recommended to not adjust other hotkeys (beyond RW and FF) unless you are confident in what you are changing as this could have a negative impact on Onion functionality. Using FF or RW can have a performance impact with some of the more demanding systems & cores and so is suggested only for lightweight systems. 
+>  
+> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems.  
+> For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
+
+</details>
+
+---
+
 ### How can I remap my in-game controls?
 <details>
 <summary><i>See answer</i></summary><br/>
