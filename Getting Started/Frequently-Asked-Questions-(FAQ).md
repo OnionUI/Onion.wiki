@@ -101,6 +101,33 @@ If this still does not work for you, you can disable the next auto-resume by ins
 
 ---
 
+### Why is my battery percentage fluctuating inaccurate and how do I know if it is fully charged?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+**Charging Indicators**  
+The left most LED on the top of the Mini will turn blue when a full charge is reached.  
+
+![LED Indicators-500](https://user-images.githubusercontent.com/98862735/189775988-b6b4062d-f231-4351-9a79-6920498f1554.png)
+
+**Battery Percentage Fluctuations**  
+The Mini has no Battery Management System so Onion calculates the remaining battery percentage based on the voltage.  
+Environment changes and power draw will affect the determined percentage which can fluctuate by several percent.  
+> This may appear jarring but is normal. If you go from playing a resource hungry system (PS1), to playing something less intensive (GB) then you will likely see an increase in percentage. 
+> Depending on the health (and thus voltage output) of your battery, it may not reach 100% in Onion when fully charged.   
+>  
+> The Onion battery capacity estimation is constantly pooling in the background for more precise results over time. This is the best method that is possible on this device, improved over stock and the same method used by the RA build and in MiniUI. 
+
+**Reducing Battery Usage**  
+The display in the Mini is older technology and draws a lot of power. Lowering your display brightness will increase battery life.   
+The below testing output demonstrates GBA running at 50% display brightness for almost 8hrs of play time.  
+
+![battery-600](https://user-images.githubusercontent.com/98862735/189774379-33b77793-bc36-4563-acbe-357713b4964e.png)
+
+</details>
+
+---
+
 ### How do I add my game Saves?
 <details>
 <summary><i>See answer</i></summary><br/>
@@ -194,7 +221,7 @@ Then, after making your changes, go to `Quick Menu > Overrides` and save either 
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-`Choose Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
 
 > Notes:
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
