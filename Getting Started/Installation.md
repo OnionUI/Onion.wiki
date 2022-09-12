@@ -22,7 +22,7 @@ like installing an older version of Onion or MiniUI.
 
 <p>&nbsp;</p>
 
-## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Install (using an empty SD card)
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Installing (on an empty SD card)
 
 ### Step 1: Preparing the SD card (only necessary for first use)
 - Format your SD card as `FAT32` - not the same as `exFAT`! We recommended using a tool like [rufus](https://rufus.ie/).
