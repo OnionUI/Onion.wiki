@@ -240,6 +240,8 @@ Choose `Quick Menu > Controls > Port 1 Controls`, make the key changes you desir
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
 > For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
 
+</details>
+
 ---
 
 ### How can I remap my in-game controls?
