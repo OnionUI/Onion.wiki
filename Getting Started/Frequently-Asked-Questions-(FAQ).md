@@ -234,7 +234,7 @@ If you have broken your configuration you must avoid resetting in RA itself as t
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-Choose `Quick Menu > Controls > Port 1 Controls`, make the key changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list the various functions for assignment. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
 
 > Notes:
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
