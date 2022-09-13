@@ -287,7 +287,7 @@
     </details>
 
 
-17. ### How do I save RetroArch settings?
+1. ### How do I save RetroArch settings?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
@@ -305,7 +305,7 @@
    </details>
 
 
-18. ### I've broken my RetroArch settings, how do I reset to the Onion defaults?
+1. ### I've broken my RetroArch settings, how do I reset to the Onion defaults?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
@@ -317,7 +317,7 @@
    </details>
 
 
-19. ### How do I bind `Fast Forward` or `Rewind` to a single button?
+1. ### How do I bind `Fast Forward` or `Rewind` to a single button?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
@@ -336,7 +336,7 @@
    </details>
 
 
-20. ### How do I remap in-game controls?
+1. ### How do I remap in-game controls?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
