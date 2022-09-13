@@ -114,6 +114,9 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 
 </details>
 
+
+<p>&nbsp;</p>
+
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189905823-71a7f1bf-9eea-410f-b5e8-5b62d4dbc4fd.png" width="54"></sup>Troubleshooting
 
 
@@ -183,6 +186,9 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 
 </details>
 
+
+<p>&nbsp;</p>
+
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906120-248301c7-373e-482c-9c67-11f0faab9f39.png" width="54"></sup>Saves
 
 
@@ -229,6 +235,9 @@ So in case of manipulation error, file corruption or simply because you want to 
 It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
 
 </details>
+
+
+<p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906362-b76f72fe-b6a9-4843-bc8a-9d024fb235f4.png" width="54"></sup>Emulator settings
 
