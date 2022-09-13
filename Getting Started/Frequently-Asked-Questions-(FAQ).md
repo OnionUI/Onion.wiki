@@ -4,9 +4,8 @@
 
 ---
 
-### How can I add box art or screenshot images for my games?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How can I add box art or screenshot images for my games?</i></h3></summary><br/>
 
 The file format is PNG with a max size of 250x360. The images need to be placed into the `/ROMS/<gamesystem>/Imgs` folder. 
 
@@ -37,9 +36,8 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 
 ---
 
-### How can I use a `miyoogamelist.xml` to customise game names?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How can I use a `miyoogamelist.xml` to customise game names?</i></h3></summary><br/>
 
 Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
 To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
@@ -55,9 +53,8 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 ---
 
-### I have added new roms to my SD card, why are the games not showing up?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>I have added new roms to my SD card, why are the games not showing up?</i></h3></summary><br/>
 
 Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
@@ -65,9 +62,8 @@ Any time you add more roms you will need to refresh your roms. From the `Games` 
 
 ---
 
-### How do I add game cheats?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How do I add game cheats?</i></h3></summary><br/>
 
 (Credit: Erazemk)
 
@@ -87,9 +83,8 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 
 ---
 
-### What is the optimal way to organize multi-disk games?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>What is the optimal way to organize multi-disk games?</i></h3></summary><br/>
 
 (Credit: Dwmccoy)
 
@@ -113,9 +108,8 @@ You can store the files in whatever folder you want as long as the path to the c
 
 ---
 
-### How can I rename consoles or systems?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How can I rename consoles or systems?</i></h3></summary><br/>
 
 The name of each console or system is defined in `/Emu/<systemname>/config.json` 
 You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
@@ -131,9 +125,8 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 
 ---
 
-### I just installed Onion, why do some games no longer launch?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>I just installed Onion, why do some games no longer launch?</i></h3></summary><br/>
 
 You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 
@@ -143,9 +136,8 @@ Another reason for this issue can also be incompatible save states: Delete the `
 
 ---
 
-### I have upgraded to a newer version of Onion and some games are running more slowly or too fast? 
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>I have upgraded to a newer version of Onion and some games are running more slowly or too fast? </i></h3></summary><br/>
 
 If you experience slower (or faster) gameplay than usual for some games following an Onion upgrade, we recommend that you create an in-game Save and then delete your Save States. Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
@@ -155,9 +147,8 @@ If you experience slower (or faster) gameplay than usual for some games followin
 
 ---
 
-### I am stuck in a black screen boot-loop how can I get back into Onion?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>I am stuck in a black screen boot-loop how can I get back into Onion?</i></h3></summary><br/>
 
 If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onions auto-resume feature can mean you returning to this same black screen on each boot. 
 
@@ -169,10 +160,8 @@ If this still does not work for you, you can disable the next auto-resume by ins
 
 ---
 
-### Why is my battery percentage fluctuating and how do I know if it is fully charged?
-
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>Why is my battery percentage fluctuating and how do I know if it is fully charged?</i></h3></summary><br/>
 
 **Charging Indicators**  
 The left most LED on the top of the Mini will turn blue when a full charge is reached.  
@@ -197,9 +186,8 @@ The below testing output demonstrates GBA running at 50% display brightness for 
 
 ---
 
-### I just downloaded an app or a standalone emulator and the sound seems broken?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>I just downloaded an app or a standalone emulator and the sound seems broken?</i></h3></summary><br/>
 
 It is likely due to a lack of compatibility with the Miyoo audio server.
 To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
@@ -213,9 +201,8 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 
 ---
 
-### How do I add my game saves?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How do I add my game saves?</i></h3></summary><br/>
 
 You can copy game save files from another device or emulator for use in OnionOS. 
 * In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
@@ -229,9 +216,8 @@ You can copy game save files from another device or emulator for use in OnionOS.
 
 ---
 
-### How do I delete save states?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How do I delete save states?</i></h3></summary><br/>
 
 Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
@@ -242,9 +228,8 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
 ---
 
-### How do I disable auto-load save states?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How do I disable auto-load save states?</i></h3></summary><br/>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
@@ -254,9 +239,8 @@ Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load Sta
 
 ---
 
-### Why does my state slot number get so high? Does it take up a lot of space on my SD?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>Why does my state slot number get so high? Does it take up a lot of space on my SD?</i></h3></summary><br/>
 
 Onion enables a feature that retains your old save states.   
 So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
@@ -270,9 +254,8 @@ It will not take much space in your SD. Even if your save slot number is high, R
 
 ---
 
-### How can I change my games aspect ratio or make it full screen?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How can I change my games aspect ratio or make it full screen?</i></h3></summary><br/>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
 Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings > Video > Scaling`  
@@ -285,9 +268,8 @@ Here you can toggle Integer Scaling, Aspect Ration & Overscan.
 
 ---
 
-### How do I save my RetroArch settings?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How do I save my RetroArch settings?</i></h3></summary><br/>
 
 When you make changes in retroarch you must apply these using ‘Overrides’ for them to take effect. 
 
@@ -303,9 +285,8 @@ Then, after making your changes, go to `Quick Menu > Overrides` and save either 
 
 ---
 
-### I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?</i></h3></summary><br/>
 
 If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
 
@@ -315,9 +296,8 @@ If you have broken your global configuration you must avoid resetting in RA itse
 
 ---
 
-### How do I remap the Fast Forward or Rewind hotkeys?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How do I remap the Fast Forward or Rewind hotkeys?</i></h3></summary><br/>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
@@ -330,9 +310,8 @@ Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by
 
 ---
 
-### How can I remap my in-game controls?
 <details>
-<summary><i>See answer</i></summary><br/>
+<summary><h3><i>How can I remap my in-game controls?</i></h3></summary><br/>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
