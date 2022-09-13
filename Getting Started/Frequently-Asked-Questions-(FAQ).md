@@ -19,16 +19,16 @@
    You can scrape your box art or screenshots automatically by following the below process:
 
    - Use https://www.skraper.net/   
-   -  Log in & select "Recalbox"   
-   -  Check "Include non-Recalbox rom folders"   
-      > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the + symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
+   - Log in and select "Recalbox"   
+   - Check "Include non-Recalbox rom folders"   
+     > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the + symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
 [You can find a list of all Rom folder names here](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports)   
-   -  Go to the "media" tab -> Enable & set "Resize width to" to 250 and enable "Keep Image Ratio"    
-   -  Select the image type you don't want in the "Fetched Media List" and press the "minus" button, so there's only one picture.   
-      > You can change how the image mix looks with the two buttons under "Media type",  I recommend changing "4 IMAGES MIX" to "Screenscraper's Recalbox Mix V2", but use whatever you prefer.
-      > If you choose a picture that's taller than it's wide, like the boxart, set "Resize height to" to 360 and disable "Keep Image Ratio"
-   - Change "Output folder" to %ROMROOTFOLDER%\Imgs, with a big I.
-   - Under 'Gamelist Link' ensure that 'Link from node <image>' is ticked as well as 'Optimize media storage' (these are important if you wish to use the generated gamelist.xml to create a miyoogamelist.xml for use in Onion (more info on this below on this page).    
+   - Go to the "media" tab -> Enable & set "Resize width to" to 250 and enable "Keep Image Ratio"    
+   - Select the image type you don't want in the "Fetched Media List" and press the "minus" button, so there's only one picture.   
+     > You can change how the image mix looks with the two buttons under "Media type",  I recommend changing "4 IMAGES MIX" to "Screenscraper's Recalbox Mix V2", but use whatever you prefer.
+     > If you choose a picture that's taller than it's wide, like the boxart, set "Resize height to" to 360 and disable "Keep Image Ratio"
+   - Change "Output folder" to `%ROMROOTFOLDER%\Imgs`, with a capital `I`.
+   - Under 'Gamelist Link' ensure that "Link from node '&lt;thumbnail&gt;'" is ticked as well as 'Optimize media storage' (these are important if you wish to use the generated gamelist.xml to create a miyoogamelist.xml for use in Onion (more info on this below on this page).    
    - Now click the system you want to scrape for on the left side, or "all system", and press the play button in the bottom right corner.    
    
    This will automatically scrape images to the correct folders for Miyoo Mini.  
@@ -98,9 +98,9 @@
 
    **Example:** Driver 2
 
-   Copy the bin/cue files for the multi-disc game *Driver 2* into the following folder of `/Roms/PSX/Driver 2`
+   Copy the bin/cue files for the multi-disc game *Driver 2* into the following folder of `Roms/PSX/Driver 2`
 
-   I had two disc files to copy into the `/Roms/PSX/Driver 2` folder `Driver 2 (Disc 1) (v1.1)` and `Driver 2 (Disc 2) (v1.1)`
+   I had two disc files to copy into the `Roms/PSX/Driver 2` folder `Driver 2 (Disc 1) (v1.1)` and `Driver 2 (Disc 2) (v1.1)`
    I then created an m3u file named `Driver 2 (v1.1).m3u` with the following content and placed it into the /Roms/PS folder
 
    `../../Roms/PSX/Driver 2/Driver 2 (Disc 1) (v1.1).cue`  
@@ -113,12 +113,12 @@
    </details>
 
 
-1. ### How can I <u>rename consoles</u> or systems?
+2. ### How can I <u>rename consoles</u> or systems?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
 
-   The name of each console or system is defined in `/Emu/<systemname>/config.json` 
+   The name of each console or system is defined in `Emu/[systemname]/config.json` 
    You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
 
    To easily make bulk changes to your console or system names you can use the excellent python scripts below by Andrea922.
@@ -165,7 +165,7 @@
 
    You can hold down <kbd>POWER</kbd> for 10+ seconds to break out of this behaviour and return you to MainUI
 
-   If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and deleting the file `cmd_to_run.sh` inside the `/.tmp_update` folder
+   If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and deleting the file `cmd_to_run.sh` inside the `.tmp_update` folder
 
    </details>
 
@@ -221,11 +221,11 @@
 
     You can copy game save files from another device or emulator for use in OnionOS. 
     * In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
-    * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves\CurrentProfile\saves\[CORENAME]\`
-    * If you have already launched the game prior to adding your saves then you will also need to go to the `Saves\CurrentProfile\states\[CORENAME]\` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
+    * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
+    * If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
     > `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to   
-    > If copying saves from your Miyoo stock SD Card, you will find them in `\RetroArch\.retroarch\saves\[CORENAME]\`
+    > If copying saves from your Miyoo stock SD Card, you will find them in `RetroArch/.retroarch/saves/[CORENAME]`
 
     </details>
 
@@ -250,7 +250,7 @@
 
    To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-   Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+   Then press <kbd>B</kbd> to go back one level. Go to `Setting` ➜ `Saving` ➜ `Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
    </details>
 
@@ -278,25 +278,25 @@
     <summary><i>Click to see answer</i></summary><br/>
 
     To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
-    Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings > Video > Scaling`  
+    Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` ➜ `Video` ➜ `Scaling`  
     Here you can toggle Integer Scaling, Aspect Ration & Overscan.  
 
     > Notes:  
-    > You will need to save overrides to commit this change, see ‘How do I save my RetroArch settings?’ below in this FAQ for instructions.
+    > You will need to save overrides to commit this change, see 'How do I save RetroArch settings?' below for instructions.
 
     </details>
 
 
-1. ### How do I save my RetroArch settings?
+17. ### How do I save RetroArch settings?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
 
-   When you make changes in retroarch you must apply these using ‘Overrides’ for them to take effect. 
+   When you make changes in RetroArch you must apply these using "Overrides" for them to take effect. 
 
    To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu. 
 
-   Then, after making your changes, go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+   Then, after making your changes, go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
    > Notes:
    > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
@@ -305,43 +305,58 @@
    </details>
 
 
-1. ### I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?
+18. ### I've broken my RetroArch settings, how do I reset to the Onion defaults?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
 
-   If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
+   If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced` ➜ `Reset Settings...` ➜ `Reset RetroArch main configuration`
 
-   > You should always in the first instance, save your changes to Retroarch settings as ‘Overrides’ rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
-   > This will make it far easier to revert a change by deleting the Overrides from within the RA Overrides Menu.  
+   > You should always in the first instance, save your changes to Retroarch settings as "Overrides" rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
+   > This will make it far easier to revert a change by deleting the overrides from within the RA `Overrides` menu.  
    </details>
 
 
-1. ### How do I remap the Fast Forward or Rewind hotkeys?
+19. ### How do I bind `Fast Forward` or `Rewind` to a single button?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
 
-   To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+   To do this, launch a game from the system to want to change.
+   
+   - Press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch quick menu
+   - Choose `Controls` ➜ `Port 1 Controls`.
+   - Navigate to the key you wish to assign and press <kbd>A</kbd> to view a list of the various available functions (i.e. `Fast Forward`)
+   - Confirm your selection with `A`.
+   - The changes are saved automatically, just go back two levels and choose `Resume`.
 
-   Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list of the various available functions for assignment (i.e. Fast Forward), confirm your selection with `A`. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
-
-   > Notes:
-   > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
+   > Note:  
+   > This only works for certain systems (e.g. GB, GBC, GBA, etc.)
 
    </details>
 
 
-1. ### How can I remap my in-game controls?
+20. ### How do I remap in-game controls?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
 
-   To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+   To do this, launch a game from the system to want to change.
+   
+   - Press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch quick menu
+   - Choose `Controls` ➜ `Port 1 Controls`.
+   - Navigate to the key you wish to reassign and press <kbd>A</kbd> to view a list of the various in-game controls available.
+   - Confirm your selection with `A`.
+   - The changes are saved automatically when exiting the menu.
 
-   Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+   **Saving individual game, core, or content remaps**
+     - After making the changes as above, press <kbd>B</kbd> to go back one level.
+     - Then go to `Manage Remap Files` and choose one of the following:
+       - `Save Game Remap File` - for just this game.
+       - `Save Core Remap File` - for everything the core plays.
+       - `Save Content Remap File` - for everything in the same Rom folder.
 
-   > Notes:
+   > Note:
    > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
 
    </details>
