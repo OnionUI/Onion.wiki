@@ -219,9 +219,9 @@ Then, after making your changes, go to `Quick Menu > Overrides` and save either 
 <details>
 <summary><i>See answer</i></summary><br/>
 
-If you have broken your configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
+If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
 
-> You should always in the first instance, save your changes to Retroarch settings as ‘Overrides’ rather than saving changes to the main configuration (see other questions in this FAQ re saving RetroArch settings).
+> You should always in the first instance, save your changes to Retroarch settings as ‘Overrides’ rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
 > This will make it far easier to revert a change by deleting the Overrides from within the RA Overrides Menu.  
 </details>
 
@@ -233,7 +233,7 @@ If you have broken your configuration you must avoid resetting in RA itself as t
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list of the various functions for assignment, select the one you require with `A`. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list of the various available functions for assignment (i.e. Fast Forward), confirm your selection with `A`. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
 
 > Notes:
 > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
