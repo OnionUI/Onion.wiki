@@ -101,7 +101,8 @@ If this still does not work for you, you can disable the next auto-resume by ins
 
 ---
 
-### Why is my battery percentage fluctuating inaccurate and how do I know if it is fully charged?
+### Why is my battery percentage fluctuating and how do I know if it is fully charged?
+
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -112,8 +113,8 @@ The left most LED on the top of the Mini will turn blue when a full charge is re
 
 **Battery Percentage Fluctuations**  
 The Mini has no Battery Management System so Onion calculates the remaining battery percentage based on the voltage.  
-Environment changes and power draw will affect the determined percentage which can fluctuate by several percent.  
-> This may appear jarring but is normal. If you go from playing a resource hungry system (PS1), to playing something less intensive (GB) then you will likely see an increase in percentage. 
+Environment changes and power draw will affect the determined percentage which can fluctuate greatly.  
+> This may appear jarring but is perfectly normal. If you go from playing a resource hungry system (PS1), to playing something less intensive (GB) then you will likely see an increase in percentage. 
 > Depending on the health (and thus voltage output) of your battery, it may not reach 100% in Onion when fully charged.   
 >  
 > The Onion battery capacity estimation is constantly pooling in the background for more precise results over time. This is the best method that is possible on this device, improved over stock and the same method used by the RA build and in MiniUI. 
