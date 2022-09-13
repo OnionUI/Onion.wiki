@@ -319,7 +319,7 @@ If you have broken your global configuration you must avoid resetting in RA itse
 <p>&nbsp;</p></details>
 
 
-### How do I bind `Fast Forward` or `Rewind` to a single button?
+### How do I bind `Fast Forward` to a single button?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -333,7 +333,10 @@ To do this, launch a game from the system to want to change.
 - The changes are saved automatically, just go back two levels and choose `Resume`.
 
 > Note:  
-> This only works for certain systems (e.g. GB, GBC, GBA, etc.)
+> This only works for certain systems (e.g. GB, GBC, GBA, etc.), and you have to hold the button to fast forward, whereas the global shortcut <kbd>MENU</kbd>+<kbd>R</kbd> is "press to toggle".
+
+<p align="center"><img src="https://user-images.githubusercontent.com/44569252/189953701-265409db-d081-4c3b-bfc1-fb051af70f08.png" width="320px"></p>
+
 
 <p>&nbsp;</p></details>
 
