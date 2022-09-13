@@ -272,14 +272,16 @@ It will not take much space in your SD. Even if your save slot number is high, R
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906362-b76f72fe-b6a9-4843-bc8a-9d024fb235f4.png" width="54"></sup>Emulator settings
 
 
-### How can I change my games aspect ratio or make it full screen?
+### How can I change a game's scaling or make it fullscreen?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
 Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` ➜ `Video` ➜ `Scaling`  
-Here you can toggle Integer Scaling, Aspect Ration & Overscan.  
+Here you can toggle:
+- `Integer Scale` - show the game in its original resolution (scale only in whole pixels).
+- `Keep Aspect Ratio` - **enabled:** fit to screen, **disabled:** stretch.
 
 > Notes:  
 > You will need to save overrides to commit this change, see 'How do I save RetroArch settings?' below for instructions.
