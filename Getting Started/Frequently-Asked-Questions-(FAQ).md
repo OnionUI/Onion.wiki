@@ -5,7 +5,7 @@
 
 
 <details>
-<summary><h4><i>How can I add box art or screenshot images for my games?</i></h4></summary>
+<summary><h4>How can I add box art or screenshot images for my games?</h4></summary>
 
 The file format is PNG with a max size of 250x360. The images need to be placed into the `/ROMS/<gamesystem>/Imgs` folder. 
 
