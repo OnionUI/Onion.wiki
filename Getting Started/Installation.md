@@ -25,9 +25,11 @@ like installing an older version of Onion or MiniUI.
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Installing (on an empty SD card)
 
 ### Step 1: Preparing the SD card (only necessary for first use)
-- Format your SD card as `FAT32` - not the same as `exFAT`! We recommended using a tool like [rufus](https://rufus.ie/).
-- Stick to using SD cards from reputable brands.
-- The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.
+- Stick to using SD cards from reputable brands (e.g. SanDisk or Samsung).
+  - *The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.*
+- Format your SD card as `FAT32`
+  - **Note:** This is not the same format as `exFAT`.
+  - If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Unzip the `Onion-v4.x.x.zip` file to your SD card.
