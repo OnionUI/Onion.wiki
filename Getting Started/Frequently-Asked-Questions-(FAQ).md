@@ -37,7 +37,7 @@
    </details>
 
 
-2. ### How can I use a `miyoogamelist.xml` to <u>customise game names</u>?
+1. ### How can I use a `miyoogamelist.xml` to <u>customise game names</u>?
 
    <details>
    <summary><i>Click to see answer</i></summary><br/>
@@ -55,158 +55,158 @@
    </details>
 
 
-### I have added new roms to my SD card, why are the <u>games not showing up</u>?
+1. ### I have added new roms to my SD card, why are the <u>games not showing up</u>?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
+   Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
-</details>
-
-
-### How do I add game <u>cheats</u>?
-
-<details>
-<summary><i>Click to see answer</i></summary><br/>
-
-(Credit: Erazemk)
-
-This guide will teach you how to add cheats for your RetroArch emulators.
-
-Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
-
-1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
-2. Extract it and go into the `cht` directory (you will see cheats sorted by console),
-3. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
-4. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
-5. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
-6. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
-7. Select one of them, then toggle the `Enabled` switch to enable it.
-
-</details>
+   </details>
 
 
-### What is the optimal way to <u>organize multi-disk games</u>?
+1. ### How do I add game <u>cheats</u>?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-(Credit: Dwmccoy)
+   (Credit: Erazemk)
 
-My solution for multi-disc games was to store the Roms in a different folder. 
+   This guide will teach you how to add cheats for your RetroArch emulators.
 
-**Example:** Driver 2
+   Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
 
-Copy the bin/cue files for the multi-disc game *Driver 2* into the following folder of `/Roms/PSX/Driver 2`
+   1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
+   2. Extract it and go into the `cht` directory (you will see cheats sorted by console),
+   3. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
+   4. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
+   5. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
+   6. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
+   7. Select one of them, then toggle the `Enabled` switch to enable it.
 
-I had two disc files to copy into the `/Roms/PSX/Driver 2` folder `Driver 2 (Disc 1) (v1.1)` and `Driver 2 (Disc 2) (v1.1)`
-I then created an m3u file named `Driver 2 (v1.1).m3u` with the following content and placed it into the /Roms/PS folder
-
-`../../Roms/PSX/Driver 2/Driver 2 (Disc 1) (v1.1).cue`  
-`../../Roms/PSX/Driver 2/Driver 2 (Disc 2) (v1.1).cue`
-
-Launch the PlayStation Emulator and the only file you should see for the "Driver 2" game is the m3u file since the disc(s) for the game reside in a different folder.
-
-You can store the files in whatever folder you want as long as the path to the cue file is correct. I created the folder PSX to store the multi-disc images in for simplicity. It's a bit of a hassle but it does work.
-
-</details>
+   </details>
 
 
-### How can I <u>rename consoles</u> or systems?
+1. ### What is the optimal way to <u>organize multi-disk games</u>?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-The name of each console or system is defined in `/Emu/<systemname>/config.json` 
-You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
+   (Credit: Dwmccoy)
 
-To easily make bulk changes to your console or system names you can use the excellent python scripts below by Andrea922.
-Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-console-renamer) to download and follow the instructions detailed there.  
+   My solution for multi-disc games was to store the Roms in a different folder. 
 
-</details>
+   **Example:** Driver 2
+
+   Copy the bin/cue files for the multi-disc game *Driver 2* into the following folder of `/Roms/PSX/Driver 2`
+
+   I had two disc files to copy into the `/Roms/PSX/Driver 2` folder `Driver 2 (Disc 1) (v1.1)` and `Driver 2 (Disc 2) (v1.1)`
+   I then created an m3u file named `Driver 2 (v1.1).m3u` with the following content and placed it into the /Roms/PS folder
+
+   `../../Roms/PSX/Driver 2/Driver 2 (Disc 1) (v1.1).cue`  
+   `../../Roms/PSX/Driver 2/Driver 2 (Disc 2) (v1.1).cue`
+
+   Launch the PlayStation Emulator and the only file you should see for the "Driver 2" game is the m3u file since the disc(s) for the game reside in a different folder.
+
+   You can store the files in whatever folder you want as long as the path to the cue file is correct. I created the folder PSX to store the multi-disc images in for simplicity. It's a bit of a hassle but it does work.
+
+   </details>
 
 
-<p>&nbsp;</p>
+1. ### How can I <u>rename consoles</u> or systems?
+
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
+
+   The name of each console or system is defined in `/Emu/<systemname>/config.json` 
+   You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
+
+   To easily make bulk changes to your console or system names you can use the excellent python scripts below by Andrea922.
+   Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-console-renamer) to download and follow the instructions detailed there.  
+
+   </details>
+
+
+   <p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189905823-71a7f1bf-9eea-410f-b5e8-5b62d4dbc4fd.png" width="54"></sup>Troubleshooting
 
 
-### I just installed Onion, why do some games no longer launch?
+7. ### I just installed Onion, why do some games no longer launch?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
+   You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 
-Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
+   Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
 
-</details>
-
-
-### I have upgraded to a newer version of Onion and some games are running more slowly or too fast? 
-
-<details>
-<summary><i>Click to see answer</i></summary><br/>
-
-If you experience slower (or faster) gameplay than usual for some games following an Onion upgrade, we recommend that you create an in-game Save and then delete your Save States. Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
-
-> Please see other solutions here within this FAQ with regards to managing Save States and Saves.
-
-</details>
+   </details>
 
 
-### I am stuck in a black screen boot-loop how can I get back into Onion?
+1. ### I have upgraded to a newer version of Onion and some games are running more slowly or too fast? 
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onions auto-resume feature can mean you returning to this same black screen on each boot. 
+   If you experience slower (or faster) gameplay than usual for some games following an Onion upgrade, we recommend that you create an in-game Save and then delete your Save States. Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
-You can hold down <kbd>POWER</kbd> for 10+ seconds to break out of this behaviour and return you to MainUI
+   > Please see other solutions here within this FAQ with regards to managing Save States and Saves.
 
-If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and deleting the file `cmd_to_run.sh` inside the `/.tmp_update` folder
-
-</details>
+   </details>
 
 
-### Why is my battery percentage fluctuating and how do I know if it is fully charged?
+1. ### I am stuck in a black screen boot-loop how can I get back into Onion?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-**Charging Indicators**  
-The left most LED on the top of the Mini will turn blue when a full charge is reached.  
+   If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onions auto-resume feature can mean you returning to this same black screen on each boot. 
 
-![LED Indicators-500](https://user-images.githubusercontent.com/98862735/189775988-b6b4062d-f231-4351-9a79-6920498f1554.png)
+   You can hold down <kbd>POWER</kbd> for 10+ seconds to break out of this behaviour and return you to MainUI
 
-**Battery Percentage Fluctuations**  
-The Mini has no Battery Management System so Onion calculates the remaining battery percentage based on the voltage.  
-Environment changes and power draw will affect the determined percentage which can fluctuate greatly.  
-> This may appear jarring but is perfectly normal. If you go from playing a resource hungry system (PS1), to playing something less intensive (GB) then you will likely see an increase in percentage. 
-> Depending on the health (and thus voltage output) of your battery, it may not reach 100% in Onion when fully charged.   
->  
-> The Onion battery capacity estimation is constantly pooling in the background for more precise results over time. This is the best method that is possible on this device, improved over stock and the same method used by the RA build and in MiniUI. 
+   If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and deleting the file `cmd_to_run.sh` inside the `/.tmp_update` folder
 
-**Reducing Battery Usage**  
-The display in the Mini is old technology and draws a lot of power. Lowering display brightness will increase battery life.   
-The below testing output demonstrates GBA running at 50% display brightness for almost 8hrs of play time.  
-
-![battery-600](https://user-images.githubusercontent.com/98862735/189774379-33b77793-bc36-4563-acbe-357713b4964e.png)
-
-</details>
+   </details>
 
 
-### I just downloaded an app or a standalone emulator and the sound seems broken?
+1. ### Why is my battery percentage fluctuating and how do I know if it is fully charged?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-It is likely due to a lack of compatibility with the Miyoo audio server.
-To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
-[launch.zip](https://github.com/OnionUI/Onion/files/9041212/launch.zip)
+   **Charging Indicators**  
+   The left most LED on the top of the Mini will turn blue when a full charge is reached.  
 
-</details>
+   ![LED Indicators-500](https://user-images.githubusercontent.com/98862735/189775988-b6b4062d-f231-4351-9a79-6920498f1554.png)
+
+   **Battery Percentage Fluctuations**  
+   The Mini has no Battery Management System so Onion calculates the remaining battery percentage based on the voltage.  
+   Environment changes and power draw will affect the determined percentage which can fluctuate greatly.  
+   > This may appear jarring but is perfectly normal. If you go from playing a resource hungry system (PS1), to playing something less intensive (GB) then you will likely see an increase in percentage. 
+   > Depending on the health (and thus voltage output) of your battery, it may not reach 100% in Onion when fully charged.   
+   >  
+   > The Onion battery capacity estimation is constantly pooling in the background for more precise results over time. This is the best method that is possible on this device, improved over stock and the same method used by the RA build and in MiniUI. 
+
+   **Reducing Battery Usage**  
+   The display in the Mini is old technology and draws a lot of power. Lowering display brightness will increase battery life.   
+   The below testing output demonstrates GBA running at 50% display brightness for almost 8hrs of play time.  
+
+   ![battery-600](https://user-images.githubusercontent.com/98862735/189774379-33b77793-bc36-4563-acbe-357713b4964e.png)
+
+   </details>
+
+
+1. ### I just downloaded an app or a standalone emulator and the sound seems broken?
+
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
+
+   It is likely due to a lack of compatibility with the Miyoo audio server.
+   To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
+   [launch.zip](https://github.com/OnionUI/Onion/files/9041212/launch.zip)
+
+   </details>
 
 
 <p>&nbsp;</p>
