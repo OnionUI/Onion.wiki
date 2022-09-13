@@ -2,10 +2,9 @@
 
 ## Organizing games
 
----
 
 <details>
-<summary><h3><i>How can I add box art or screenshot images for my games?</i></h3></summary><br/>
+<summary><h3><i>How can I add box art or screenshot images for my games?</i></h3></summary>
 
 The file format is PNG with a max size of 250x360. The images need to be placed into the `/ROMS/<gamesystem>/Imgs` folder. 
 
@@ -34,10 +33,9 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How can I use a `miyoogamelist.xml` to customise game names?</i></h3></summary><br/>
+<summary><h3><i>How can I use a `miyoogamelist.xml` to customise game names?</i></h3></summary>
 
 Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
 To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
@@ -51,19 +49,17 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 </details>
 
----
 
 <details>
-<summary><h3><i>I have added new roms to my SD card, why are the games not showing up?</i></h3></summary><br/>
+<summary><h3><i>I have added new roms to my SD card, why are the games not showing up?</i></h3></summary>
 
 Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How do I add game cheats?</i></h3></summary><br/>
+<summary><h3><i>How do I add game cheats?</i></h3></summary>
 
 (Credit: Erazemk)
 
@@ -72,19 +68,18 @@ This guide will teach you how to add cheats for your RetroArch emulators.
 Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
 
 1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
-1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
-1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
-1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
-1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
-1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
-1. Select one of them, then toggle the `Enabled` switch to enable it.
+2. Extract it and go into the `cht` directory (you will see cheats sorted by console),
+3. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
+4. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
+5. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
+6. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
+7. Select one of them, then toggle the `Enabled` switch to enable it.
 
 </details>
 
----
 
 <details>
-<summary><h3><i>What is the optimal way to organize multi-disk games?</i></h3></summary><br/>
+<summary><h3><i>What is the optimal way to organize multi-disk games?</i></h3></summary>
 
 (Credit: Dwmccoy)
 
@@ -106,10 +101,9 @@ You can store the files in whatever folder you want as long as the path to the c
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How can I rename consoles or systems?</i></h3></summary><br/>
+<summary><h3><i>How can I rename consoles or systems?</i></h3></summary>
 
 The name of each console or system is defined in `/Emu/<systemname>/config.json` 
 You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
@@ -119,14 +113,12 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 
 </details>
 
----
 
 ## Troubleshooting
 
----
 
 <details>
-<summary><h3><i>I just installed Onion, why do some games no longer launch?</i></h3></summary><br/>
+<summary><h3><i>I just installed Onion, why do some games no longer launch?</i></h3></summary>
 
 You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 
@@ -134,10 +126,9 @@ Another reason for this issue can also be incompatible save states: Delete the `
 
 </details>
 
----
 
 <details>
-<summary><h3><i>I have upgraded to a newer version of Onion and some games are running more slowly or too fast? </i></h3></summary><br/>
+<summary><h3><i>I have upgraded to a newer version of Onion and some games are running more slowly or too fast? </i></h3></summary>
 
 If you experience slower (or faster) gameplay than usual for some games following an Onion upgrade, we recommend that you create an in-game Save and then delete your Save States. Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
@@ -145,10 +136,9 @@ If you experience slower (or faster) gameplay than usual for some games followin
 
 </details>
 
----
 
 <details>
-<summary><h3><i>I am stuck in a black screen boot-loop how can I get back into Onion?</i></h3></summary><br/>
+<summary><h3><i>I am stuck in a black screen boot-loop how can I get back into Onion?</i></h3></summary>
 
 If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onions auto-resume feature can mean you returning to this same black screen on each boot. 
 
@@ -158,10 +148,9 @@ If this still does not work for you, you can disable the next auto-resume by ins
 
 </details>
 
----
 
 <details>
-<summary><h3><i>Why is my battery percentage fluctuating and how do I know if it is fully charged?</i></h3></summary><br/>
+<summary><h3><i>Why is my battery percentage fluctuating and how do I know if it is fully charged?</i></h3></summary>
 
 **Charging Indicators**  
 The left most LED on the top of the Mini will turn blue when a full charge is reached.  
@@ -184,10 +173,9 @@ The below testing output demonstrates GBA running at 50% display brightness for 
 
 </details>
 
----
 
 <details>
-<summary><h3><i>I just downloaded an app or a standalone emulator and the sound seems broken?</i></h3></summary><br/>
+<summary><h3><i>I just downloaded an app or a standalone emulator and the sound seems broken?</i></h3></summary>
 
 It is likely due to a lack of compatibility with the Miyoo audio server.
 To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
@@ -195,14 +183,12 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 
 </details>
 
----
 
 ## Saves
 
----
 
 <details>
-<summary><h3><i>How do I add my game saves?</i></h3></summary><br/>
+<summary><h3><i>How do I add my game saves?</i></h3></summary>
 
 You can copy game save files from another device or emulator for use in OnionOS. 
 * In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
@@ -214,10 +200,9 @@ You can copy game save files from another device or emulator for use in OnionOS.
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How do I delete save states?</i></h3></summary><br/>
+<summary><h3><i>How do I delete save states?</i></h3></summary>
 
 Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
@@ -226,10 +211,9 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How do I disable auto-load save states?</i></h3></summary><br/>
+<summary><h3><i>How do I disable auto-load save states?</i></h3></summary>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
@@ -237,10 +221,9 @@ Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load Sta
 
 </details>
 
----
 
 <details>
-<summary><h3><i>Why does my state slot number get so high? Does it take up a lot of space on my SD?</i></h3></summary><br/>
+<summary><h3><i>Why does my state slot number get so high? Does it take up a lot of space on my SD?</i></h3></summary>
 
 Onion enables a feature that retains your old save states.   
 So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
@@ -248,14 +231,12 @@ It will not take much space in your SD. Even if your save slot number is high, R
 
 </details>
 
----
 
 ## Emulator settings
 
----
 
 <details>
-<summary><h3><i>How can I change my games aspect ratio or make it full screen?</i></h3></summary><br/>
+<summary><h3><i>How can I change my games aspect ratio or make it full screen?</i></h3></summary>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
 Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings > Video > Scaling`  
@@ -266,10 +247,9 @@ Here you can toggle Integer Scaling, Aspect Ration & Overscan.
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How do I save my RetroArch settings?</i></h3></summary><br/>
+<summary><h3><i>How do I save my RetroArch settings?</i></h3></summary>
 
 When you make changes in retroarch you must apply these using ‘Overrides’ for them to take effect. 
 
@@ -283,10 +263,9 @@ Then, after making your changes, go to `Quick Menu > Overrides` and save either 
 
 </details>
 
----
 
 <details>
-<summary><h3><i>I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?</i></h3></summary><br/>
+<summary><h3><i>I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?</i></h3></summary>
 
 If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
 
@@ -294,10 +273,9 @@ If you have broken your global configuration you must avoid resetting in RA itse
 > This will make it far easier to revert a change by deleting the Overrides from within the RA Overrides Menu.  
 </details>
 
----
 
 <details>
-<summary><h3><i>How do I remap the Fast Forward or Rewind hotkeys?</i></h3></summary><br/>
+<summary><h3><i>How do I remap the Fast Forward or Rewind hotkeys?</i></h3></summary>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
@@ -308,10 +286,9 @@ Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by
 
 </details>
 
----
 
 <details>
-<summary><h3><i>How can I remap my in-game controls?</i></h3></summary><br/>
+<summary><h3><i>How can I remap my in-game controls?</i></h3></summary>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
@@ -322,4 +299,3 @@ Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you d
 
 </details>
 
----
