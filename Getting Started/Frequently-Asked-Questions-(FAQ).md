@@ -127,7 +127,7 @@
    </details>
 
 
-   <p>&nbsp;</p>
+<p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189905823-71a7f1bf-9eea-410f-b5e8-5b62d4dbc4fd.png" width="54"></sup>Troubleshooting
 
@@ -214,57 +214,57 @@
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906120-248301c7-373e-482c-9c67-11f0faab9f39.png" width="54"></sup>Saves
 
 
-### How do I add my game saves?
+12. ### How do I add my game saves?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+    <details>
+    <summary><i>Click to see answer</i></summary><br/>
 
-You can copy game save files from another device or emulator for use in OnionOS. 
-* In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
-* To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves\CurrentProfile\saves\[CORENAME]\`
-* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves\CurrentProfile\states\[CORENAME]\` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
+    You can copy game save files from another device or emulator for use in OnionOS. 
+    * In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
+    * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves\CurrentProfile\saves\[CORENAME]\`
+    * If you have already launched the game prior to adding your saves then you will also need to go to the `Saves\CurrentProfile\states\[CORENAME]\` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
-> `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to   
-> If copying saves from your Miyoo stock SD Card, you will find them in `\RetroArch\.retroarch\saves\[CORENAME]\`
+    > `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to   
+    > If copying saves from your Miyoo stock SD Card, you will find them in `\RetroArch\.retroarch\saves\[CORENAME]\`
 
-</details>
-
-
-### How do I delete save states?
-
-<details>
-<summary><i>Click to see answer</i></summary><br/>
-
-Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
-
-> Notes:
-> `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save state file(s) relates to
-
-</details>
+    </details>
 
 
-### How do I disable auto-load save states?
+1. ### How do I delete save states?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+   Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
-Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+   > Notes:
+   > `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save state file(s) relates to
 
-</details>
+   </details>
 
 
-### Why does my state slot number get so high? Does it take up a lot of space on my SD?
+1. ### How do I disable auto-load save states?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-Onion enables a feature that retains your old save states.   
-So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
-It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
+   To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-</details>
+   Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+
+   </details>
+
+
+1. ### Why does my state slot number get so high? Does it take up a lot of space on my SD?
+
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
+
+   Onion enables a feature that retains your old save states.   
+   So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
+   It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
+
+   </details>
 
 
 <p>&nbsp;</p>
@@ -272,77 +272,77 @@ It will not take much space in your SD. Even if your save slot number is high, R
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906362-b76f72fe-b6a9-4843-bc8a-9d024fb235f4.png" width="54"></sup>Emulator settings
 
 
-### How can I change my games aspect ratio or make it full screen?
+16. ### How can I change my games aspect ratio or make it full screen?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+    <details>
+    <summary><i>Click to see answer</i></summary><br/>
 
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
-Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings > Video > Scaling`  
-Here you can toggle Integer Scaling, Aspect Ration & Overscan.  
+    To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
+    Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings > Video > Scaling`  
+    Here you can toggle Integer Scaling, Aspect Ration & Overscan.  
 
-> Notes:  
-> You will need to save overrides to commit this change, see ‘How do I save my RetroArch settings?’ below in this FAQ for instructions.
+    > Notes:  
+    > You will need to save overrides to commit this change, see ‘How do I save my RetroArch settings?’ below in this FAQ for instructions.
 
-</details>
-
-
-### How do I save my RetroArch settings?
-
-<details>
-<summary><i>Click to see answer</i></summary><br/>
-
-When you make changes in retroarch you must apply these using ‘Overrides’ for them to take effect. 
-
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu. 
-
-Then, after making your changes, go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
-
-> Notes:
-> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
-> For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
-
-</details>
+    </details>
 
 
-### I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?
+1. ### How do I save my RetroArch settings?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
+   When you make changes in retroarch you must apply these using ‘Overrides’ for them to take effect. 
 
-> You should always in the first instance, save your changes to Retroarch settings as ‘Overrides’ rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
-> This will make it far easier to revert a change by deleting the Overrides from within the RA Overrides Menu.  
-</details>
+   To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu. 
 
+   Then, after making your changes, go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
-### How do I remap the Fast Forward or Rewind hotkeys?
+   > Notes:
+   > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
+   > For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
-
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
-
-Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list of the various available functions for assignment (i.e. Fast Forward), confirm your selection with `A`. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
-
-> Notes:
-> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
-
-</details>
+   </details>
 
 
-### How can I remap my in-game controls?
+1. ### I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+   If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
 
-Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+   > You should always in the first instance, save your changes to Retroarch settings as ‘Overrides’ rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
+   > This will make it far easier to revert a change by deleting the Overrides from within the RA Overrides Menu.  
+   </details>
 
-> Notes:
-> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
 
-</details>
+1. ### How do I remap the Fast Forward or Rewind hotkeys?
+
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
+
+   To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+
+   Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list of the various available functions for assignment (i.e. Fast Forward), confirm your selection with `A`. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+
+   > Notes:
+   > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
+
+   </details>
+
+
+1. ### How can I remap my in-game controls?
+
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
+
+   To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+
+   Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+
+   > Notes:
+   > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
+
+   </details>
 
