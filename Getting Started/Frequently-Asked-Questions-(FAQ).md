@@ -234,15 +234,11 @@ If you have broken your configuration you must avoid resetting in RA itself as t
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-Press <kbd>B</kbd> to go back one level (Main Menu) and choose `Settings > Input > Hotkeys`, make the hotkey changes you desire and then press <kbd>B</kbd> three times to return to the Main Menu. Now go to `Quick Menu > Overrides > Save Game Overrides` (for just this game) or `Save Core Overrides` (for everything the core plays) or `Save Content Overrides` (for everything in the same Rom folder).
+Choose `Quick Menu > Controls > Port 1 Controls`, make the key changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
 
-> Notes:  
-> It is strongly recommended to not adjust other hotkeys (beyond RW and FF) unless you are confident in what you are changing as this could have a negative impact on Onion functionality. Using FF or RW can have a performance impact with some of the more demanding systems & cores and so is suggested only for lightweight systems. 
->  
-> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems.  
+> Notes:
+> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
 > For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
-
-</details>
 
 ---
 
