@@ -10,6 +10,8 @@
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
+<sup>(Credit: Julian)</sup>
+
 The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
 
 The `Imgs` folder name is case sensitive (must have a capital `I`). Examples would be like the following:    
@@ -32,8 +34,7 @@ You can scrape your box art or screenshots automatically by following the below 
 - Under 'Gamelist Link' ensure that "Link from node '&lt;thumbnail&gt;'" is ticked as well as 'Optimize media storage' (these are important if you wish to use the generated gamelist.xml to create a miyoogamelist.xml for use in Onion (more info on this below on this page).    
 - Now click the system you want to scrape for on the left side, or "all system", and press the play button in the bottom right corner.    
 
-This will automatically scrape images to the correct folders for Miyoo Mini.  
-(Credit: Julian) 
+This will automatically scrape images to the correct folders for Miyoo Mini. 
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -83,7 +84,7 @@ Any time you add more roms you will need to refresh your roms. From the `Games` 
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-(Credit: Erazemk)
+<sup>(Credit: Erazemk)</sup>
 
 This guide will teach you how to add cheats for your RetroArch emulators.
 
@@ -109,7 +110,7 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-(Credit: Dwmccoy)
+<sup>(Credit: Dwmccoy)</sup>
 
 My solution for multi-disc games was to store the Roms in a different folder. 
 
