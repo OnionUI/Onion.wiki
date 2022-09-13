@@ -1,5 +1,7 @@
 ![FAQ](https://user-images.githubusercontent.com/98862735/178853267-a5d384f8-ad62-4ffa-a8e7-45abf38e742d.png)
 
+## Organizing games
+
 ---
 
 ### How can I add box art or screenshot images for my games?
@@ -53,6 +55,82 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 ---
 
+### I have added new roms to my SD card, why are the games not showing up?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
+
+</details>
+
+---
+
+### How do I add game cheats?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+(Credit: Erazemk)
+
+This guide will teach you how to add cheats for your RetroArch emulators.
+
+Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
+
+1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
+1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
+1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
+1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
+1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
+1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
+1. Select one of them, then toggle the `Enabled` switch to enable it.
+
+</details>
+
+---
+
+### What is the optimal way to organize multi-disk games?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+(Credit: Dwmccoy)
+
+My solution for multi-disc games was to store the Roms in a different folder. 
+
+**Example:** Driver 2
+
+Copy the bin/cue files for the multi-disc game *Driver 2* into the following folder of `/Roms/PSX/Driver 2`
+
+I had two disc files to copy into the `/Roms/PSX/Driver 2` folder `Driver 2 (Disc 1) (v1.1)` and `Driver 2 (Disc 2) (v1.1)`
+I then created an m3u file named `Driver 2 (v1.1).m3u` with the following content and placed it into the /Roms/PS folder
+
+`../../Roms/PSX/Driver 2/Driver 2 (Disc 1) (v1.1).cue`  
+`../../Roms/PSX/Driver 2/Driver 2 (Disc 2) (v1.1).cue`
+
+Launch the PlayStation Emulator and the only file you should see for the "Driver 2" game is the m3u file since the disc(s) for the game reside in a different folder.
+
+You can store the files in whatever folder you want as long as the path to the cue file is correct. I created the folder PSX to store the multi-disc images in for simplicity. It's a bit of a hassle but it does work.
+
+</details>
+
+---
+
+### How can I rename consoles or systems?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+The name of each console or system is defined in `/Emu/<systemname>/config.json` 
+You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
+
+To easily make bulk changes to your console or system names you can use the excellent python scripts below by Andrea922.
+Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-console-renamer) to download and follow the instructions detailed there.  
+
+</details>
+
+---
+
+## Troubleshooting
+
+---
+
 ### I just installed Onion, why do some games no longer launch?
 <details>
 <summary><i>See answer</i></summary><br/>
@@ -60,16 +138,6 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 
 Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
-
-</details>
-
----
-
-### I have added new roms to my SD card, why are the games not showing up?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
 </details>
 
@@ -129,7 +197,23 @@ The below testing output demonstrates GBA running at 50% display brightness for 
 
 ---
 
-### How do I add my game Saves?
+### I just downloaded an app or a standalone emulator and the sound seems broken?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+It is likely due to a lack of compatibility with the Miyoo audio server.
+To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
+[launch.zip](https://github.com/OnionUI/Onion/files/9041212/launch.zip)
+
+</details>
+
+---
+
+## Saves
+
+---
+
+### How do I add my game saves?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -145,7 +229,7 @@ You can copy game save files from another device or emulator for use in OnionOS.
 
 ---
 
-### How can I delete Save States?
+### How do I delete save states?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -158,7 +242,7 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
 ---
 
-### How can I disable auto Save States?
+### How do I disable auto-load save states?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -170,7 +254,7 @@ Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load Sta
 
 ---
 
-### Why does my Save State slot number get so high? Does it take up a lot of space on my SD?
+### Why does my state slot number get so high? Does it take up a lot of space on my SD?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -179,6 +263,10 @@ So in case of manipulation error, file corruption or simply because you want to 
 It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
 
 </details>
+
+---
+
+## Emulator settings
 
 ---
 
@@ -256,100 +344,3 @@ Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you d
 </details>
 
 ---
-
-### How do I add game Cheats?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-(Credit: Erazemk)
-
-This guide will teach you how to add cheats for your RetroArch emulators.
-
-Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
-
-1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
-1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
-1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
-1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
-1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
-1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
-1. Select one of them, then toggle the `Enabled` switch to enable it.
-
-</details>
-
----
-
-### What is the optimal way to organize multi-disk games?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-(Credit: Dwmccoy)
-
-My solution for multi-disc games was to store the Roms in a different folder. 
-
-**Example:** Driver 2
-
-Copy the bin/cue files for the multi-disc game *Driver 2* into the following folder of `/Roms/PSX/Driver 2`
-
-I had two disc files to copy into the `/Roms/PSX/Driver 2` folder `Driver 2 (Disc 1) (v1.1)` and `Driver 2 (Disc 2) (v1.1)`
-I then created an m3u file named `Driver 2 (v1.1).m3u` with the following content and placed it into the /Roms/PS folder
-
-`../../Roms/PSX/Driver 2/Driver 2 (Disc 1) (v1.1).cue`  
-`../../Roms/PSX/Driver 2/Driver 2 (Disc 2) (v1.1).cue`
-
-Launch the PlayStation Emulator and the only file you should see for the "Driver 2" game is the m3u file since the disc(s) for the game reside in a different folder.
-
-You can store the files in whatever folder you want as long as the path to the cue file is correct. I created the folder PSX to store the multi-disc images in for simplicity. It's a bit of a hassle but it does work.
-
-</details>
-
----
-
-### How can I rename my Consoles or Systems?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-The name of each console or system is defined in `/Emu/<systemname>/config.json` 
-You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
-
-To easily make bulk changes to your console or system names you can use the excellent python scripts below by Andrea922.
-Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-console-renamer) to download and follow the instructions detailed there.  
-
-</details>
-
----
-
-### How do I adjust the fast forward speed?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-(Credit: JitteryCore)
-
-- Open RetroArch via `App` ➜ `RetroArch`
-- Go to `Settings` ➜ `User Interface` ➜ `Menu Item Visibility` ➜ `Settings`
-- Toggle on `Show 'Frame Throttle'`
-- Go back to RetroArch settings (press <kbd>B</kbd> three times)
-- Choose the (now available) `Frame Throttle` setting
-- Adjust the `Fast-Forward Rate` to your needs
-- Remember to save the configuration:
-  - Go back to RetroArch main menu
-  - Go to `Configuration File` and choose `Save Current Configuration`
-
-</details>
-
----
-
-### I just downloaded an app or a standalone emulator and the sound seems broken?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-It is likely due to a lack of compatibility with the Miyoo audio server.
-To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
-[launch.zip](https://github.com/OnionUI/Onion/files/9041212/launch.zip)
-
-</details>
-
----
-
-
-
