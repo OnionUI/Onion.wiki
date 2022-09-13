@@ -8,6 +8,7 @@
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
+<table><td>
 
 The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
 
@@ -34,7 +35,10 @@ You can scrape your box art or screenshots automatically by following the below 
 This will automatically scrape images to the correct folders for Miyoo Mini.  
 (Credit: Julian) 
 
-<p>&nbsp;</p></details>
+</td></table>
+
+<p>&nbsp;</p>
+</details>
 
 
 ### How can I use a `miyoogamelist.xml` to <u>customise game names</u>?
