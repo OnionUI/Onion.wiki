@@ -119,7 +119,7 @@ Environment changes and power draw will affect the determined percentage which c
 > The Onion battery capacity estimation is constantly pooling in the background for more precise results over time. This is the best method that is possible on this device, improved over stock and the same method used by the RA build and in MiniUI. 
 
 **Reducing Battery Usage**  
-The display in the Mini is older technology and draws a lot of power. Lowering your display brightness will increase battery life.   
+The display in the Mini is old technology and draws a lot of power. Lowering display brightness will increase battery life.   
 The below testing output demonstrates GBA running at 50% display brightness for almost 8hrs of play time.  
 
 ![battery-600](https://user-images.githubusercontent.com/98862735/189774379-33b77793-bc36-4563-acbe-357713b4964e.png)
