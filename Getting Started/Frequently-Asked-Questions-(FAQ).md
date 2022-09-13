@@ -5,7 +5,7 @@
 
 
 <details>
-<summary><h4>How can I add box art or screenshot images for my games?</h4></summary>
+<summary><h4>How can I <u>add box art</u> or screenshot images for my games?</h4></summary>
 
 The file format is PNG with a max size of 250x360. The images need to be placed into the `/ROMS/<gamesystem>/Imgs` folder. 
 
@@ -36,7 +36,7 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 
 
 <details>
-<summary><h4>How can I use a <code>miyoogamelist.xml</code> to customise game names?</h4></summary>
+<summary><h4>How can I use a <code>miyoogamelist.xml</code> to <u>customise game names</u>?</h4></summary>
 
 Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
 To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
@@ -52,7 +52,7 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 
 <details>
-<summary><h4>I have added new roms to my SD card, why are the games not showing up?</h4></summary>
+<summary><h4>I have added new roms to my SD card, why are the <u>games not showing up</u>?</h4></summary>
 
 Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
@@ -60,7 +60,7 @@ Any time you add more roms you will need to refresh your roms. From the `Games` 
 
 
 <details>
-<summary><h4>How do I add game cheats?</h4></summary>
+<summary><h4>How do I add game <u>cheats</u>?</h4></summary>
 
 (Credit: Erazemk)
 
@@ -80,7 +80,7 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 
 
 <details>
-<summary><h4>What is the optimal way to organize multi-disk games?</h4></summary>
+<summary><h4>What is the optimal way to <u>organize multi-disk games</u>?</h4></summary>
 
 (Credit: Dwmccoy)
 
@@ -104,7 +104,7 @@ You can store the files in whatever folder you want as long as the path to the c
 
 
 <details>
-<summary><h4>How can I rename consoles or systems?</h4></summary>
+<summary><h4>How can I <u>rename consoles</u> or systems?</h4></summary>
 
 The name of each console or system is defined in `/Emu/<systemname>/config.json` 
 You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
