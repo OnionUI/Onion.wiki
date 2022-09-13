@@ -11,7 +11,7 @@
 
 The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
 
-The Imgs folder name is case sensitive (must have a capital '`I`'). Examples would be like the following:    
+The `Imgs` folder name is case sensitive (must have a capital `I`). Examples would be like the following:    
 `Roms/FC/Imgs`  
 `Roms/SFC/Imgs`  
 `Roms/GB/Imgs`  
@@ -21,7 +21,7 @@ You can scrape your box art or screenshots automatically by following the below 
 - Use https://www.skraper.net/   
 - Log in and select "Recalbox"   
 - Check "Include non-Recalbox rom folders"   
-   > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the + symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
+   > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the `+` symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
 [You can find a list of all Rom folder names here](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports)   
 - Go to the "media" tab -> Enable & set "Resize width to" to 250 and enable "Keep Image Ratio"    
 - Select the image type you don't want in the "Fetched Media List" and press the "minus" button, so there's only one picture.   
@@ -248,7 +248,7 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
 
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.
 
 Then press <kbd>B</kbd> to go back one level. Go to `Setting` ➜ `Saving` ➜ `Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
@@ -277,7 +277,7 @@ It will not take much space in your SD. Even if your save slot number is high, R
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
 
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.  
+To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.  
 Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` ➜ `Video` ➜ `Scaling`  
 Here you can toggle:
 - `Integer Scale` - show the game in its original resolution (scale only in whole pixels).
@@ -296,7 +296,7 @@ Here you can toggle:
 
 When you make changes in RetroArch you must apply these using "Overrides" for them to take effect. 
 
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu. 
+To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu. 
 
 Then, after making your changes, go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
@@ -326,10 +326,10 @@ If you have broken your global configuration you must avoid resetting in RA itse
 
 To do this, launch a game from the system to want to change.
 
-- Press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch quick menu
+- Press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch quick menu
 - Choose `Controls` ➜ `Port 1 Controls`.
 - Navigate to the key you wish to assign and press <kbd>A</kbd> to view a list of the various available functions (i.e. `Fast Forward`)
-- Confirm your selection with `A`.
+- Confirm your selection with <kbd>A</kbd>.
 - The changes are saved automatically, just go back two levels and choose `Resume`.
 
 > Note:  
@@ -348,10 +348,10 @@ To do this, launch a game from the system to want to change.
 
 To do this, launch a game from the system to want to change.
 
-- Press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch quick menu
+- Press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch quick menu
 - Choose `Controls` ➜ `Port 1 Controls`.
 - Navigate to the key you wish to reassign and press <kbd>A</kbd> to view a list of the various in-game controls available.
-- Confirm your selection with `A`.
+- Confirm your selection with <kbd>A</kbd>.
 - The changes are saved automatically when exiting the menu.
 
 **Saving individual game, core, or content remaps**
