@@ -7,7 +7,7 @@
 ### How can I <u>add box art</u> or screenshot images for my games?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
 The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
@@ -36,7 +36,6 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 (Credit: Julian) 
 
 </td></table>
-
 <p>&nbsp;</p>
 </details>
 
@@ -44,7 +43,8 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 ### How can I use a `miyoogamelist.xml` to <u>customise game names</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
 To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
@@ -56,23 +56,29 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 > Important: 
 > The guide includes a "cleanup" script for use with [xmlstarlet](http://xmlstar.sourceforge.net/) but an issue with viewing PDF files in a browser means the script does not copy well. Either open the PDF in a reader application (i.e. Adobe Acrobat) or use [this batch file](https://github.com/OnionUI/Onion/files/9050636/gamelist.xml-to-miyoogamelist.xml-Clean-Up-Script.zip) to run the script
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### I have added new roms to my SD card, why are the <u>games not showing up</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I add game <u>cheats</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 (Credit: Erazemk)
 
@@ -88,13 +94,16 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 6. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
 7. Select one of them, then toggle the `Enabled` switch to enable it.
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### What is the optimal way to <u>organize multi-disk games</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 (Credit: Dwmccoy)
 
@@ -114,13 +123,16 @@ Launch the PlayStation Emulator and the only file you should see for the "Driver
 
 You can store the files in whatever folder you want as long as the path to the cue file is correct. I created the folder PSX to store the multi-disc images in for simplicity. It's a bit of a hassle but it does work.
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How can I <u>rename consoles</u> or systems?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 The name of each console or system is defined in `Emu/[systemname]/config.json` 
 You can edit this file with a text editor on your PC and apply a new name by updating the 'label' field.
@@ -128,7 +140,9 @@ You can edit this file with a text editor on your PC and apply a new name by upd
 To easily make bulk changes to your console or system names you can use the excellent python scripts below by Andrea922.
 Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-console-renamer) to download and follow the instructions detailed there.  
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 <p>&nbsp;</p>
@@ -139,31 +153,38 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 ### I just installed Onion, why do some <u>games no longer launch</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 
 Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### I have upgraded to a newer version of Onion and some <u>games are running slower or too fast</u>? 
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 If you experience slower (or faster) gameplay than usual for some games following an Onion upgrade, we recommend that you create an in-game Save and then delete your Save States. Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
 > Please see other solutions here within this FAQ with regards to managing Save States and Saves.
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### I am stuck in a <u>black screen boot-loop</u>, how can I get back into Onion?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onions auto-resume feature can mean you returning to this same black screen on each boot. 
 
@@ -171,13 +192,16 @@ You can hold down <kbd>POWER</kbd> for 10+ seconds to break out of this behaviou
 
 If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and deleting the file `cmd_to_run.sh` inside the `.tmp_update` folder
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### Why is my <u>battery percentage fluctuating</u> and how do I know if the device is fully charged?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 **Charging Indicators**  
 The left most LED on the top of the Mini will turn blue when a full charge is reached.  
@@ -198,19 +222,24 @@ The below testing output demonstrates GBA running at 50% display brightness for 
 
 ![battery-600](https://user-images.githubusercontent.com/98862735/189774379-33b77793-bc36-4563-acbe-357713b4964e.png)
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### I just downloaded an app or a standalone emulator and <u>the sound seems broken</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 It is likely due to a lack of compatibility with the Miyoo audio server.
 To cope with this, just rename the `launch.sh` file in your app folder to `launch2.sh`, then extract this file to the app folder: 
 [launch.zip](https://github.com/OnionUI/Onion/files/9041212/launch.zip)
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 <p>&nbsp;</p>
@@ -221,7 +250,8 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 ### How do I <u>add game saves</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 You can copy game save files from another device or emulator for use in OnionOS. 
 * In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
@@ -231,44 +261,55 @@ You can copy game save files from another device or emulator for use in OnionOS.
 > `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to   
 > If copying saves from your Miyoo stock SD Card, you will find them in `RetroArch/.retroarch/saves/[CORENAME]`
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I <u>delete save states</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
 > Notes:
 > `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save state file(s) relates to
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I <u>disable auto-load</u> save states?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.
 
 Then press <kbd>B</kbd> to go back one level. Go to `Setting` ➜ `Saving` ➜ `Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### Why does my <u>state slot number</u> get so high? Does it take up a lot of space on my SD?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 Onion enables a feature that retains your old save states.   
 So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
 It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 <p>&nbsp;</p>
@@ -279,7 +320,8 @@ It will not take much space in your SD. Even if your save slot number is high, R
 ### How can I change a game's <u>scaling or make it fullscreen</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.  
 Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` ➜ `Video` ➜ `Scaling`  
@@ -290,13 +332,16 @@ Here you can toggle:
 > Notes:  
 > You will need to save overrides to commit this change, see 'How do I save RetroArch settings?' below for instructions.
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I <u>save RetroArch settings</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 When you make changes in RetroArch you must apply these using "Overrides" for them to take effect. 
 
@@ -308,25 +353,31 @@ Then, after making your changes, go to `Quick Menu` ➜ `Overrides` and save eit
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
 > For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I <u>reset RetroArch settings</u> to the Onion defaults?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced` ➜ `Reset Settings...` ➜ `Reset RetroArch main configuration`
 
 > You should always in the first instance, save your changes to Retroarch settings as "Overrides" rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
 > This will make it far easier to revert a change by deleting the overrides from within the RA `Overrides` menu.  
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I <u>bind `Fast Forward`</u> to a single button?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 To do this, launch a game from the system to want to change.
 
@@ -342,13 +393,16 @@ To do this, launch a game from the system to want to change.
 <p align="center"><img src="https://user-images.githubusercontent.com/44569252/189953701-265409db-d081-4c3b-bfc1-fb051af70f08.png" width="320px"></p>
 
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 
 ### How do I <u>remap in-game controls</u>?
 
 <details>
-<summary align="right"><i>Click to see answer</i></summary><br/>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
 
 To do this, launch a game from the system to want to change.
 
@@ -368,5 +422,7 @@ To do this, launch a game from the system to want to change.
 > Note:
 > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
 
-<p>&nbsp;</p></details>
+</td></table>
+<p>&nbsp;</p>
+</details>
 
