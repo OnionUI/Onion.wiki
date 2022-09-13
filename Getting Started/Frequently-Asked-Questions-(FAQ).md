@@ -132,7 +132,7 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189905823-71a7f1bf-9eea-410f-b5e8-5b62d4dbc4fd.png" width="54"></sup>Troubleshooting
 
 
-### I just installed Onion, why do some games no longer launch?
+### I just installed Onion, why do some <u>games no longer launch</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -144,7 +144,7 @@ Another reason for this issue can also be incompatible save states: Delete the `
 <p>&nbsp;</p></details>
 
 
-### I have upgraded to a newer version of Onion and some games are running more slowly or too fast? 
+### I have upgraded to a newer version of Onion and some <u>games are running slower or too fast</u>? 
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -156,7 +156,7 @@ If you experience slower (or faster) gameplay than usual for some games followin
 <p>&nbsp;</p></details>
 
 
-### I am stuck in a black screen boot-loop how can I get back into Onion?
+### I am stuck in a <u>black screen boot-loop</u>, how can I get back into Onion?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -170,7 +170,7 @@ If this still does not work for you, you can disable the next auto-resume by ins
 <p>&nbsp;</p></details>
 
 
-### Why is my battery percentage fluctuating and how do I know if it is fully charged?
+### Why is my <u>battery percentage fluctuating</u> and how do I know if the device is fully charged?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -197,7 +197,7 @@ The below testing output demonstrates GBA running at 50% display brightness for 
 <p>&nbsp;</p></details>
 
 
-### I just downloaded an app or a standalone emulator and the sound seems broken?
+### I just downloaded an app or a standalone emulator and <u>the sound seems broken</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -214,7 +214,7 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906120-248301c7-373e-482c-9c67-11f0faab9f39.png" width="54"></sup>Saves
 
 
-### How do I add my game saves?
+### How do I <u>add game saves</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -230,7 +230,7 @@ You can copy game save files from another device or emulator for use in OnionOS.
 <p>&nbsp;</p></details>
 
 
-### How do I delete save states?
+### How do I <u>delete save states</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -243,7 +243,7 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 <p>&nbsp;</p></details>
 
 
-### How do I disable auto-load save states?
+### How do I <u>disable auto-load</u> save states?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -255,7 +255,7 @@ Then press <kbd>B</kbd> to go back one level. Go to `Setting` ➜ `Saving` ➜ `
 <p>&nbsp;</p></details>
 
 
-### Why does my state slot number get so high? Does it take up a lot of space on my SD?
+### Why does my <u>state slot number</u> get so high? Does it take up a lot of space on my SD?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -272,7 +272,7 @@ It will not take much space in your SD. Even if your save slot number is high, R
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906362-b76f72fe-b6a9-4843-bc8a-9d024fb235f4.png" width="54"></sup>Emulator settings
 
 
-### How can I change a game's scaling or make it fullscreen?
+### How can I change a game's <u>scaling or make it fullscreen</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -289,7 +289,7 @@ Here you can toggle:
 <p>&nbsp;</p></details>
 
 
-### How do I save RetroArch settings?
+### How do I <u>save RetroArch settings</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -307,7 +307,7 @@ Then, after making your changes, go to `Quick Menu` ➜ `Overrides` and save eit
 <p>&nbsp;</p></details>
 
 
-### I've broken my RetroArch settings, how do I reset to the Onion defaults?
+### How do I <u>reset RetroArch settings</u> to the Onion defaults?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -319,7 +319,7 @@ If you have broken your global configuration you must avoid resetting in RA itse
 <p>&nbsp;</p></details>
 
 
-### How do I bind `Fast Forward` to a single button?
+### How do I <u>bind `Fast Forward`</u> to a single button?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
@@ -341,7 +341,7 @@ To do this, launch a game from the system to want to change.
 <p>&nbsp;</p></details>
 
 
-### How do I remap in-game controls?
+### How do I <u>remap in-game controls</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary><br/>
