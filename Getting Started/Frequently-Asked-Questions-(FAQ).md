@@ -215,13 +215,25 @@ Then, after making your changes, go to `Quick Menu > Overrides` and save either 
 
 ---
 
+### I’ve broken my RetroArch settings, how do I reset RA to the Onion defaults?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+If you have broken your configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced > Reset Settings… > Reset RetroArch main configuration`
+
+> You should always in the first instance, save your changes to Retroarch settings as ‘Overrides’ rather than saving changes to the main configuration (see other questions in this FAQ re saving RetroArch settings).
+> This will make it far easier to revert a change by deleting the Overrides from within the RA Overrides Menu.  
+</details>
+
+---
+
 ### How do I remap the Fast Forward or Rewind hotkeys?
 <details>
 <summary><i>See answer</i></summary><br/>
 
 To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
 
-Press <kbd>B</kbd> to go back one level (Main Menu) and choose `Settings>Input>Hotkeys`, make the hotkey changes you desire and then press <kbd>B</kbd> three times to return to the Main Menu. Now go to `Quick Menu>Overrides>Save Game Overrides` (for just this game) or `Save Core Overrides` (for everything the core plays) or `Save Content Overrides` (for everything in the same Rom folder).
+Press <kbd>B</kbd> to go back one level (Main Menu) and choose `Settings > Input > Hotkeys`, make the hotkey changes you desire and then press <kbd>B</kbd> three times to return to the Main Menu. Now go to `Quick Menu > Overrides > Save Game Overrides` (for just this game) or `Save Core Overrides` (for everything the core plays) or `Save Content Overrides` (for everything in the same Rom folder).
 
 > Notes:  
 > It is strongly recommended to not adjust other hotkeys (beyond RW and FF) unless you are confident in what you are changing as this could have a negative impact on Onion functionality. Using FF or RW can have a performance impact with some of the more demanding systems & cores and so is suggested only for lightweight systems. 
