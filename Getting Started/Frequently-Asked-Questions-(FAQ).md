@@ -7,12 +7,12 @@
 <details>
 <summary><h4>How can I <u>add box art</u> or screenshot images for my games?</h4></summary>
 
-The file format is PNG with a max size of 250x360. The images need to be placed into the `/ROMS/<gamesystem>/Imgs` folder. 
+The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
 
-The Imgs folder name is case sensitive (must have a capital 'I'). Examples would be like the following:    
-`/Roms/FC/Imgs`  
-`/Roms/SFC/Imgs`  
-`/Roms/GB/Imgs`  
+The Imgs folder name is case sensitive (must have a capital '`I`'). Examples would be like the following:    
+`Roms/FC/Imgs`  
+`Roms/SFC/Imgs`  
+`Roms/GB/Imgs`  
 
 You can scrape your box art or screenshots automatically by following the below process:
 
