@@ -207,7 +207,6 @@ To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go 
 
 Then, after making your changes, go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
-
 > Notes:
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
 > For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
@@ -237,8 +236,7 @@ To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go 
 Choose `Quick Menu > Controls > Port 1 Controls`, make the changes you desire by navigating down to the key for which you wish to assign a new function and press `A` to view a list the various functions for assignment. Now press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
 
 > Notes:
-> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
-> For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
+> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
 
 </details>
 
@@ -253,8 +251,7 @@ To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go 
 Choose `Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
 
 > Notes:
-> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
-> For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
+> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems. 
 
 </details>
 
