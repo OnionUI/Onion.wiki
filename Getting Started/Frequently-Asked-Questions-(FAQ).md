@@ -442,6 +442,7 @@ To do this, launch a game from the system to want to change.
 > `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems.
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
 <p>&nbsp;</p>
 </details>
 
