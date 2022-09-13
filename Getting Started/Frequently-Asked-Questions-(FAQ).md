@@ -1,6 +1,7 @@
 ![FAQ](https://user-images.githubusercontent.com/98862735/178853267-a5d384f8-ad62-4ffa-a8e7-45abf38e742d.png)
 
-## Organizing games
+
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906668-cf6a57d5-075a-4894-8af0-906282bd8ae2.png" width="54"></sup>Organizing games
 
 
 <details>
@@ -113,8 +114,7 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 
 </details>
 
-
-## Troubleshooting
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189905823-71a7f1bf-9eea-410f-b5e8-5b62d4dbc4fd.png" width="54"></sup>Troubleshooting
 
 
 <details>
@@ -183,8 +183,7 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 
 </details>
 
-
-## Saves
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906120-248301c7-373e-482c-9c67-11f0faab9f39.png" width="54"></sup>Saves
 
 
 <details>
@@ -231,8 +230,7 @@ It will not take much space in your SD. Even if your save slot number is high, R
 
 </details>
 
-
-## Emulator settings
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906362-b76f72fe-b6a9-4843-bc8a-9d024fb235f4.png" width="54"></sup>Emulator settings
 
 
 <details>
