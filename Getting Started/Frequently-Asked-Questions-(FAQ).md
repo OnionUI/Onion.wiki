@@ -4,55 +4,55 @@
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906668-cf6a57d5-075a-4894-8af0-906282bd8ae2.png" width="54"></sup>Organizing games
 
 
-### How can I <u>add box art</u> or screenshot images for my games?
+1. ### How can I <u>add box art</u> or screenshot images for my games?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
+   The file format is PNG with a max size of 250×360. The images need to be placed into the `Roms/<gamesystem>/Imgs` folder. 
 
-The Imgs folder name is case sensitive (must have a capital '`I`'). Examples would be like the following:    
-`Roms/FC/Imgs`  
-`Roms/SFC/Imgs`  
-`Roms/GB/Imgs`  
+   The Imgs folder name is case sensitive (must have a capital '`I`'). Examples would be like the following:    
+   `Roms/FC/Imgs`  
+   `Roms/SFC/Imgs`  
+   `Roms/GB/Imgs`  
 
-You can scrape your box art or screenshots automatically by following the below process:
+   You can scrape your box art or screenshots automatically by following the below process:
 
-- Use https://www.skraper.net/   
--  Log in & select "Recalbox"   
--  Check "Include non-Recalbox rom folders"   
-   > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the + symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
+   - Use https://www.skraper.net/   
+   -  Log in & select "Recalbox"   
+   -  Check "Include non-Recalbox rom folders"   
+      > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the + symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
 [You can find a list of all Rom folder names here](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports)   
--  Go to the "media" tab -> Enable & set "Resize width to" to 250 and enable "Keep Image Ratio"    
--  Select the image type you don't want in the "Fetched Media List" and press the "minus" button, so there's only one picture.   
-   > You can change how the image mix looks with the two buttons under "Media type",  I recommend changing "4 IMAGES MIX" to "Screenscraper's Recalbox Mix V2", but use whatever you prefer.
-   > If you choose a picture that's taller than it's wide, like the boxart, set "Resize height to" to 360 and disable "Keep Image Ratio"
-- Change "Output folder" to %ROMROOTFOLDER%\Imgs, with a big I.
-- Under 'Gamelist Link' ensure that 'Link from node <image>' is ticked as well as 'Optimize media storage' (these are important if you wish to use the generated gamelist.xml to create a miyoogamelist.xml for use in Onion (more info on this below on this page).    
-- Now click the system you want to scrape for on the left side, or "all system", and press the play button in the bottom right corner.    
+   -  Go to the "media" tab -> Enable & set "Resize width to" to 250 and enable "Keep Image Ratio"    
+   -  Select the image type you don't want in the "Fetched Media List" and press the "minus" button, so there's only one picture.   
+      > You can change how the image mix looks with the two buttons under "Media type",  I recommend changing "4 IMAGES MIX" to "Screenscraper's Recalbox Mix V2", but use whatever you prefer.
+      > If you choose a picture that's taller than it's wide, like the boxart, set "Resize height to" to 360 and disable "Keep Image Ratio"
+   - Change "Output folder" to %ROMROOTFOLDER%\Imgs, with a big I.
+   - Under 'Gamelist Link' ensure that 'Link from node <image>' is ticked as well as 'Optimize media storage' (these are important if you wish to use the generated gamelist.xml to create a miyoogamelist.xml for use in Onion (more info on this below on this page).    
+   - Now click the system you want to scrape for on the left side, or "all system", and press the play button in the bottom right corner.    
    
-This will automatically scrape images to the correct folders for Miyoo Mini.  
-(Credit: Julian) 
+   This will automatically scrape images to the correct folders for Miyoo Mini.  
+   (Credit: Julian) 
 
-</details>
+   </details>
 
 
-### How can I use a `miyoogamelist.xml` to <u>customise game names</u>?
+2. ### How can I use a `miyoogamelist.xml` to <u>customise game names</u>?
 
-<details>
-<summary><i>Click to see answer</i></summary><br/>
+   <details>
+   <summary><i>Click to see answer</i></summary><br/>
 
-Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
-To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
+   Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
+   To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
 
-> Troubleshooting: 
-> After adding the miyoogamelist.xml to your rom folder you will need to `Refresh all roms` from the Games tab (press <kbd>SELECT</kbd> to open the context menu). 
-> If the list is still not being loaded, ensure that the `extlist` in the `Emu/<systemname>/config.json` is populated with all appropriate rom extensions for your games (i.e. `"extlist":"zip|ZIP"`)
+   > Troubleshooting: 
+   > After adding the miyoogamelist.xml to your rom folder you will need to `Refresh all roms` from the Games tab (press <kbd>SELECT</kbd> to open the context menu). 
+   > If the list is still not being loaded, ensure that the `extlist` in the `Emu/<systemname>/config.json` is populated with all appropriate rom extensions for your games (i.e. `"extlist":"zip|ZIP"`)
 
-> Important: 
-> The guide includes a "cleanup" script for use with [xmlstarlet](http://xmlstar.sourceforge.net/) but an issue with viewing PDF files in a browser means the script does not copy well. Either open the PDF in a reader application (i.e. Adobe Acrobat) or use [this batch file](https://github.com/OnionUI/Onion/files/9050636/gamelist.xml-to-miyoogamelist.xml-Clean-Up-Script.zip) to run the script
+   > Important: 
+   > The guide includes a "cleanup" script for use with [xmlstarlet](http://xmlstar.sourceforge.net/) but an issue with viewing PDF files in a browser means the script does not copy well. Either open the PDF in a reader application (i.e. Adobe Acrobat) or use [this batch file](https://github.com/OnionUI/Onion/files/9050636/gamelist.xml-to-miyoogamelist.xml-Clean-Up-Script.zip) to run the script
 
-</details>
+   </details>
 
 
 ### I have added new roms to my SD card, why are the <u>games not showing up</u>?
