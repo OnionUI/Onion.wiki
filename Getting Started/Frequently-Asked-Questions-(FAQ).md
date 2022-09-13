@@ -57,7 +57,7 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 <details>
 <summary><i>See answer</i></summary><br/>
 
-You made need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
+You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 
 Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
 
@@ -69,7 +69,7 @@ Another reason for this issue can also be incompatible save states: Delete the `
 <details>
 <summary><i>See answer</i></summary><br/>
 
-Any time you add more roms you will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
+Any time you add more roms you will need to refresh your roms. From the `Games` tab, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
 </details>
 
@@ -133,7 +133,7 @@ The below testing output demonstrates GBA running at 50% display brightness for 
 <summary><i>See answer</i></summary><br/>
 
 You can copy game save files from another device or emulator for use in OnionOS. 
-* Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
+* In most cases, Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
 * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves\CurrentProfile\saves\[CORENAME]\`
 * If you have already launched the game prior to adding your saves then you will also need to go to the `Saves\CurrentProfile\states\[CORENAME]\` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
