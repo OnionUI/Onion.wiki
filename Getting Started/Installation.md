@@ -64,7 +64,7 @@ delete any non-working save states after upgrading.
 ### Step 2: Boot up your device to begin the installation
 - The installation will begin when you boot up your Miyoo Mini.
 - If you've already got Onion installed, you'll get prompted with 3 choices:
-  - **Update:** This will only update Onion system files and RetroArch (you will **keep all your emulators, apps, and configs**).
+  - **Update:** This will only update Onion system files and RetroArch (you will **keep all your old emulators, apps, and configs**).
   - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
   - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
 - *Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
