@@ -68,6 +68,7 @@ delete any non-working save states after upgrading.
   - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
   - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
 - *Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
+- *Note: If you're upgrading from v3.12.3 or below, we recommend you choose "Repair".*
 - When the installation is done, press any button and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
