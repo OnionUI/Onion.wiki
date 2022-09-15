@@ -2,6 +2,36 @@
 
 <p>&nbsp;</p>
 
+<p align="center">
+<a href="#global-shortcuts"><img title="Global Shortcuts" src="https://user-images.githubusercontent.com/44569252/189434056-b1148ff9-393b-43d1-b362-20d97b64b393.png" width="48"></a>
+<a href="#gameswitcher"><img title="GameSwitcher" src="https://user-images.githubusercontent.com/44569252/179301923-635b60fa-22de-4cf3-894a-2f3c34702d64.png" width="48"></a>
+<a href="#package-manager"><img title="Package Manager" src="https://user-images.githubusercontent.com/44569252/179315622-e29e0971-87c8-4855-85e6-fc8de4ccd940.png" width="48"></a>
+<a href="#tweaks"><img title="Tweaks" src="https://user-images.githubusercontent.com/44569252/189439761-e03a9684-ade4-4dcc-8fdd-c006a1663c05.png" width="48"></a>
+<a href="#search"><img title="Search" src="https://user-images.githubusercontent.com/44569252/189498482-2590f31f-cca2-46e9-a316-3af98828446a.png" width="48"></a>
+<a href="#themes"><img title="Themes" src="https://user-images.githubusercontent.com/44569252/179304061-647e63ff-5113-4a8a-aaa9-4dfda248d54e.png" width="48"></a>
+<a href="#activity-tracker"><img title="Activity Tracker" src="https://user-images.githubusercontent.com/44569252/179302722-7fa82e4d-d72d-4b1e-bb4d-96a2a52aaa62.png" width="48"></a>
+<a href="#retroarch"><img title="RetroArch" src="https://user-images.githubusercontent.com/44569252/179318731-7e262588-cb92-4ea3-9001-2991c4f8ccbe.png" width="48"></a>
+<a href="#guest-mode"><img title="Guest Mode" src="https://user-images.githubusercontent.com/44569252/179304290-8c7e5140-5fb4-4ae1-bd90-faa416f9a37c.png" width="48"></a>
+<a href="#personal-files-gathered-in-one-place"><img title="Personal files gathered in one place" src="https://user-images.githubusercontent.com/44569252/179305837-59922e34-e18f-45d1-b5fb-89593ee08152.png" width="48"></a>
+<a href="#mainui-improvements"><img title="MainUI improvements" src="https://user-images.githubusercontent.com/44569252/179305495-2ae1f522-6918-469f-a2eb-63dd30262e17.png" width="48"></a>
+</p>
+
+<p>&nbsp;</p>
+
+- [Global Shortcuts](#global-shortcuts)
+- [GameSwitcher](#gameswitcher)
+- [Package Manager](#package-manager)
+- [Tweaks](#tweaks)
+- [Search](#search)
+- [Themes](#themes)
+- [Activity Tracker](#activity-tracker)
+- [RetroArch](#retroarch)
+- [Guest Mode](#guest-mode)
+- [Personal files gathered in one place](#personal-files-gathered-in-one-place)
+- [MainUI improvements](#mainui-improvements)
+
+<p>&nbsp;</p>
+
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189434056-b1148ff9-393b-43d1-b362-20d97b64b393.png" width="54"></sup>Global Shortcuts
 
 <p align="center"><a href="https://github.com/OnionUI/Onion/wiki/Global-Shortcuts"><img src="https://user-images.githubusercontent.com/44569252/189388343-3fa73c5d-31ca-4931-b310-4e7ba43c536d.png" width="640"></a></p>
