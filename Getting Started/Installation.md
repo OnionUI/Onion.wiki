@@ -94,3 +94,5 @@ If you still have issues after trying the reinstall option, you may have to refo
 your SD card (remember to backup your `Roms` and `Saves` folders).
 
 </td></tr></table>
+
+<p align="right">&nbsp;<br/>Next up: [[Features]]<br/>&nbsp;</p>
