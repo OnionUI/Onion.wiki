@@ -19,7 +19,8 @@
 <p>&nbsp;</p>
 
 <details>
-<summary>Table of Contents</summary>
+<summary>Table of Contents</summary><br/>
+<table><td>
 
 - [Global Shortcuts](#global-shortcuts)
 - [GameSwitcher](#gameswitcher)
@@ -33,6 +34,7 @@
 - [Personal files gathered in one place](#personal-files-gathered-in-one-place)
 - [MainUI improvements](#mainui-improvements)
 
+</td></table>
 </details>
 
 <p>&nbsp;</p>
