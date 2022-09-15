@@ -158,7 +158,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Rom Folder: `FBA2012`, `FBNEO`, `MAME2000`, `ARCADE` (mame2003-extreme) 
 - FBA2012 Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - FBNEO Required ROM Version: FinalBurn Neo is compatible with FinalBurn Neo latest ROM sets.
-- Extensions: `.zip` `.7z` `.cue`
+- Extensions: `.zip` `.7z` `.bin/.cue`
 
 > **Notes**  
 > The FB cores are a good alternative to MAME, they may not run as many games but you may find _some_ games are more accurate in FB. 
@@ -175,7 +175,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Emulator: **fbalpha2012_cps1_libretro**
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - Rom Folder: `CPS1`
-- Extensions: `.zip` `.7z` `.cue`
+- Extensions: `.zip` `.7z` `.bin/.cue`
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
@@ -185,7 +185,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Emulator: **fbalpha2012_cps2_libretro**
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - Rom Folder: `CPS2`
-- Extensions: `.zip` `.7z` `.cue`
+- Extensions: `.zip` `.7z` `.bin/.cue`
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
@@ -195,7 +195,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Emulator: **fbalpha2012_cps3_libretro**
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - Rom Folder: `CPS3`
-- Extensions: `.zip` `.7z` `.cue`
+- Extensions: `.zip` `.7z` `.bin/.cue`
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
@@ -306,7 +306,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: Amiga CD32
 - Emulator: **lr-puae**, lr-uae4arm
 - Rom Folder: `AMIGA`
-- Extensions: `.adf` `.hdf` `.lha` `.zip` (For CD32: `.bin` `.cue` `.iso`)
+- Extensions: `.adf` `.hdf` `.lha` `.zip` (For CD32: `.bin/.cue` `.iso`)
 - Bios: `kick33180.A500`, `kick34005.A500`, `kick34005.CDTV`, `kick37175.A500`, `kick37350.A600`, `kick39106.A1200`, `kick39106.A4000`, `kick40060.CD32`, `kick40060.CD32.ext`, `kick40063.A600`, `kick40068.A1200`, and `kick40068.A4000`
 > **Notes**  
 > For maximum compatibility add ALL above ‘kickstart roms’ to the `/BIOS` folder and ensure they are named exactly as detailed (lowercase).
@@ -319,7 +319,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 - Emulator: lr-uae4arm
 - Rom Folder: `AMIGACD`
-- Extensions: `.cue` `.ccd` `.lha` `.nrg` `.mds` `.iso` `.m3u` `.chd`
+- Extensions: `.bin/.cue` `.ccd` `.lha` `.nrg` `.mds` `.iso` `.m3u` `.chd`
 - Bios: `kick33180.A500` and `kick34005.A500` and `kick40068.A1200`  
   See [this link](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) for more details.
 
@@ -366,7 +366,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *Microsoft DOS*
 - Emulator: **lr-dosbox\_pure**
 - Rom Folder: `DOS`
-- Extensions: `.zip` `.dosz` `.exe` `.com` `.bat` `.iso` `.cue` `.ins` `.img` `.ima` `.vhd` `.jrc` `.tc` `.m3u` `.m3u8` `.conf`
+- Extensions: `.zip` `.dosz` `.exe` `.com` `.bat` `.iso` `.bin/.cue` `.ins` `.img` `.ima` `.vhd` `.jrc` `.tc` `.m3u` `.m3u8` `.conf`
 - Bios: None
 
 ### **NEC - PC Engine SuperGrafx** ✔
@@ -376,7 +376,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *SuperGrafx*
 - Emulator: **lr-mednafen-supergrafx**
 - Rom Folder: `SGFX`
-- Extensions: `.pce` `.sgx` `.cue` `.ccd` `.chd` `.zip` `.7z`
+- Extensions: `.pce` `.sgx` `.bin/.cue` `.ccd` `.chd` `.zip` `.7z`
 - Bios: `syscard3.pce`
 
 ### NEC - PC-8000 & PC-8800 series ⚠
@@ -399,7 +399,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 - Emulator: lr-mednafen-pcfx
 - Rom Folder: `PCFX`
-- Extensions: `.chd` `.zip` `.cue` `.ccd` `.toc`
+- Extensions: `.chd` `.zip` `.bin/.cue` `.ccd` `.toc`
 - Bios: `pcfx.rom`
 
 ### **NEC - TurboGrafx-16** ✔
@@ -409,7 +409,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *PC Engine*
 - Emulator: **lr-mednafen-pce-fast**
 - Rom Folder: `PCE`
-- Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.cue`
+- Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.bin/.cue`
 - Bios: None
 
 ### **Nintendo Entertainment System (NES)** ✔
@@ -446,7 +446,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *3DO System*, *3DO*
 - Emulator: **lr-opera**
 - Rom Folder: `PANASONIC`
-- Extensions: `.iso` `.bin` `.chd` `.cue`
+- Extensions: `.iso` `.chd` `.bin/.cue`
 - Bios: `panafz1.bin` or `panafz10.bin` or `panafz10-norsa.bin` or `panafz10e-anvil.bin` or `panafz10e-anvil-norsa.bin` or `panafz1j.bin` or `panafz1j-norsa.bin` or `goldstar.bin` or `sanyotry.bin` or `3do_arcade_saot.bin`  
   See [this link](https://docs.libretro.com/library/opera/#bios) for more details.
 > **Notes**  
@@ -484,7 +484,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 - Emulator: lr-mednafen-saturn
 - Rom Folder: `SATURN`
-- Extensions: `.img` `.cue` `.chd` `.iso` `.m3u`
+- Extensions: `.img` `.bin/.cue` `.chd` `.iso` `.m3u`
 - Bios: `saturn_bios.bin` (Optional)
 > **Notes**  
 > This will never run full speed!
@@ -551,7 +551,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 - Emulator: **lr-neocd**
 - Rom Folder: `NEOCD`
-- Extensions: `.cue` `.chd` `.m3u`
+- Extensions: `.bin/.cue` `.chd` `.m3u`
 - Bios: (`000-lo.lo` or `ng-lo.rom`) and (`neocd_f.rom` or `neocd.bin` or `uni-bioscd.rom`) placed in a folder named neocd within the bios folder
 
 > **Notes**
@@ -565,7 +565,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *PS*, *PS1*, *PSX*
 - Emulator: **lr-pcsx-rearmed**
 - Rom Folder: `PS`
-- Extensions: `.bin` `.cue` `.chd` `.img` `.mdf` `.pbp` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
+- Extensions: `.bin` `.chd` `.img` `.mdf` `.pbp` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
 - Bios: `psxonpsp660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
 
 > **Notes**  
@@ -709,7 +709,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *PC Engine CD*
 - Emulator: **lr-mednafen-pce-fast**
 - Rom Folder: `PCECD`
-- Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.cue`
+- Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.bin/.cue`
 - Bios: `syscard3.pce`
 
 ### **Nintendo - Family Computer Disk System** ✔
@@ -755,7 +755,7 @@ Arcade roms in general do not play well with save states (some will work but the
 - Alias: *Mega-CD*
 - Emulator: **lr-picodrive**, lr-genesis\_plus\_gx
 - Rom Folder: `SEGACD`
-- Extensions: `.bin` `.chd` `.cue` `.iso`
+- Extensions: `.chd` `.bin/.cue` `.iso`
 - Bios: `bios_CD_U.bin`, `bios_CD_E.bin`, `bios_CD_J.bin`
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
