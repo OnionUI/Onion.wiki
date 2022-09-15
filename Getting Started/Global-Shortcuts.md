@@ -76,7 +76,7 @@
 <td><em>In-game</em></td>
 </tr>
 <tr>
-<td><kbd>MENU</kbd> + <kbd>◀</kbd> / <kbd>▶</kbd></td>
+<td><kbd>MENU</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></td>
 <td>Select save slot</td>
 <td><em>In-game</em></td>
 </tr>
