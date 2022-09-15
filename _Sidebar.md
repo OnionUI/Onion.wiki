@@ -1,7 +1,7 @@
 # Getting Started
 - [[Installation]]
 - [[Features]]
-- [[Global shortcuts]]
+  - [[Global shortcuts]]
 - [[Frequently Asked Questions (FAQ)]]
 - [[Advanced]]
 
