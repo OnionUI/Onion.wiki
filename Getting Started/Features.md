@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/OnionUI/Onion/wiki/Global-Shortcuts"><img src="https://user-images.githubusercontent.com/44569252/189388343-3fa73c5d-31ca-4931-b310-4e7ba43c536d.png" width="640"></a></p>
 
-<p align="center"><a href="https://github.com/OnionUI/Onion/wiki/Global-Shortcuts">Click here</a> to see all the shortcuts.</p>
+<p align="center"><a href="https://github.com/OnionUI/Onion/wiki/Global-Shortcuts">Click here</a> to see an overview of all global shortcuts.</p>
 
 <p>&nbsp;</p>
 
