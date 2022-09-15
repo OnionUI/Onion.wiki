@@ -304,7 +304,7 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 
 To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.
 
-Then press <kbd>B</kbd> to go back one level. Go to `Setting` ➜ `Saving` ➜ `Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+Then press <kbd>B</kbd> to go back one level. Go to `Setting` › `Saving` › `Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu` › `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -340,7 +340,7 @@ It will not take much space in your SD. Even if your save slot number is high, R
 <table><td>
 
 To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.  
-Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` ➜ `Video` ➜ `Scaling`  
+Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` › `Video` › `Scaling`  
 Here you can toggle:
 - `Integer Scale` - show the game in its original resolution (scale only in whole pixels).
 - `Keep Aspect Ratio` - **enabled:** fit to screen, **disabled:** stretch.
@@ -364,7 +364,7 @@ When you make changes in RetroArch you must apply these using "Overrides" for th
 
 To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu. 
 
-Then, after making your changes, go to `Quick Menu` ➜ `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+Then, after making your changes, go to `Quick Menu` › `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
 
 > Notes:
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
@@ -382,7 +382,7 @@ Then, after making your changes, go to `Quick Menu` ➜ `Overrides` and save eit
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced` ➜ `Reset Settings...` ➜ `Reset RetroArch main configuration`
+If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced` › `Reset Settings...` › `Reset RetroArch main configuration`
 
 > You should always in the first instance, save your changes to Retroarch settings as "Overrides" rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
 > This will make it far easier to revert a change by deleting the overrides from within the RA `Overrides` menu.  
@@ -401,7 +401,7 @@ If you have broken your global configuration you must avoid resetting in RA itse
 To do this, launch a game from the system to want to change.
 
 - Press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch quick menu
-- Choose `Controls` ➜ `Port 1 Controls`.
+- Choose `Controls` › `Port 1 Controls`.
 - Navigate to the key you wish to assign and press <kbd>A</kbd> to view a list of the various available functions (i.e. `Fast Forward`)
 - Confirm your selection with <kbd>A</kbd>.
 - The changes are saved automatically, just go back two levels and choose `Resume`.
@@ -427,7 +427,7 @@ To do this, launch a game from the system to want to change.
 To do this, launch a game from the system to want to change.
 
 - Press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch quick menu
-- Choose `Controls` ➜ `Port 1 Controls`.
+- Choose `Controls` › `Port 1 Controls`.
 - Navigate to the key you wish to reassign and press <kbd>A</kbd> to view a list of the various in-game controls available.
 - Confirm your selection with <kbd>A</kbd>.
 - The changes are saved automatically when exiting the menu.

@@ -65,7 +65,7 @@ It also allows you to quickly change games and many other features:
 - The *Search* app lets you search all your games.
   - *Note: For now only verified systems are supported (the ones that are in the `Games` tab).*
 - You'll find Search under `Apps` - and it's a popular choice for mapping to <kbd>X</kbd> or <kbd>Y</kbd> (via Tweaks).
-- When a search is active, the results will be shown under `Games` ➜ `Search`, you can remove the search again by choosing "Clear search".
+- When a search is active, the results will be shown under `Games` › `Search`, you can remove the search again by choosing "Clear search".
 - "Missing caches" lists all systems which haven't been cached yet, and thereby haven't been included in the search.
   - *Reason:* All game caches are cleared everytime you "Refresh all roms".
   - *Solution:* Go into each system you want included in the search.

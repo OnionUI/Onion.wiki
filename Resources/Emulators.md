@@ -104,7 +104,7 @@
 > These are found in the "Verified" section of Package Manager, and will be installed in the `Games` tab.
 
 **Experimental systems** are marked with ⚠  
-> These are found in the "Expert" section of Package Manager and will be installed in the `Expert` tab (hidden by default). The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` ➜ `Tweaks` ➜ `User interface` ➜ `Show expert mode`.
+> These are found in the "Expert" section of Package Manager and will be installed in the `Expert` tab (hidden by default). The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` › `Tweaks` › `User interface` › `Show expert mode`.
 >
 > **Note:** These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation.
 
@@ -113,8 +113,8 @@
 * Rom folder names are case sensitive and differ in Onion vs the Stock Miyoo SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the Miyoo SD card will not work).
 * Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). Subfolders are not compatible with miyoogamelist.xml. Folders with apostrophe (`'`) in the name are not recognised.
 * Roms with a dollar sign (`$`) i.e. 'WarioWare, Inc. Mega Micro Game$' are not recognised, rename them.
-* If you add new roms to a system, highlight the system in the Games tab and press <kbd>SELECT</kbd> ➜ `Refresh all roms`. 
-* To add a game to your Favorites list, highlight the game in the game list and press <kbd>SELECT</kbd> ➜ `Add to favorites`.
+* If you add new roms to a system, highlight the system in the Games tab and press <kbd>SELECT</kbd> › `Refresh all roms`. 
+* To add a game to your Favorites list, highlight the game in the game list and press <kbd>SELECT</kbd> › `Add to favorites`.
 
 > The details provided below are for guidance and not every emulator included in Onion has been documented.
 
