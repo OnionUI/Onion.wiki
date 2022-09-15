@@ -274,6 +274,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
+<img src="https://user-images.githubusercontent.com/44569252/190528025-3a04027b-dc7f-4cea-acbb-602002ed4099.png" align="right" width="180">
+
 - Emulator: **lr-crocods**
 - Rom Folder: `CPC`
 - Extensions: `.sna` `.dsk` `.kcr`
