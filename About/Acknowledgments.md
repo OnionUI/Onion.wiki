@@ -2,7 +2,7 @@
 
 ## Credits & Acknowledgements
 
-### OnionUI core team
+### Core team
 
 - **Totofaki**/**Sichroteph** - *Previous Lead Developer - Responsible for the Onion binaries and the general Onion structure build up until V3. Because of a lack of free time, he had to step back from the project, with great peace in mind considering the amazing and talented people working on it.*
 - **Aemiii91** - *Lead Developer (since V4) - tremendous work reorganizing the github, automations and workflow. Actively working to improve the binaries, build structure and implement amazing new features such as Tweaks, Search/Filter and a simplified installation process.*
@@ -10,7 +10,7 @@
 - **Olywa123** - *Documentation Management & Support - Amazing help to hundreds of Onion users, he made a lot of contributions like various documents/wiki/tutorials that eased the user experience tremendously.*
 - **DiMo** - *UI/UX Design - A lot of contributions, he made the default Onion theme and helped to improve theme capabilities, charging animations.*
 
-### Main Onion contributors
+### Contributors
 - **jimgray** - *the original creator of Onion, without him the Onion community wouldn't have existed!*
 - **eggs** - *His retroarch port and tools are incredible. We are so gifted to have him working on this handheld.*
 - **[Shaun Inman](http://shauninman.com/)** - *Inspiration and Commander port*
