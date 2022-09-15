@@ -95,4 +95,4 @@ your SD card (remember to backup the `Roms` and `Saves` folders).
 
 </td></tr></table>
 
-<p align="right">&nbsp;<br/>Next up: [[Features]]<br/>&nbsp;</p>
+<p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: [[Features]]<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
