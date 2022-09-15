@@ -121,7 +121,12 @@ These are found in the "Expert" section of Package Manager and will be installed
 <img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
 </td></table>
 
+### Bios files
+
 * Bios files are essential for some systems, should be named exactly as stated and placed in `/BIOS` unless otherwise stated in the systems notes. Bios file names and extensions are case sensitive!
+
+### Rom files
+
 * The roms on the included Miyoo Mini SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
 * Rom folder names are case sensitive and differ in Onion vs the Stock Miyoo SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the Miyoo SD card will not work).
 * Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). Subfolders are not compatible with miyoogamelist.xml. Folders with apostrophe (`'`) in the name are not recognised.
