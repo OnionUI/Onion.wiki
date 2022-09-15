@@ -22,6 +22,12 @@ like installing an older version of Onion or MiniUI.
 
 <p>&nbsp;</p>
 
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179302769-4169e57a-860f-4c0e-8792-007e7557ba48.png" width="54"></sup>Download the installation files
+
+- Download the [latest version of Onion](https://github.com/OnionUI/Onion/releases/latest) from the release page.
+
+<p>&nbsp;</p>
+
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179306127-e8a2c99c-a078-46b0-9561-47abf5c16208.png" width="54"></sup>Installing (on an empty SD card)
 
 ### Step 1: Preparing the SD card (only necessary for first use)
@@ -32,7 +38,7 @@ like installing an older version of Onion or MiniUI.
   - If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
-- Unzip the `Onion-v4.x.x.zip` file to your SD card.
+- Extract the contents of the `Onion-v4.x.x.zip` file and copy everything to your SD card.
 - The installation will begin when you boot up your Miyoo Mini.
 - When the installation is done, press any button and the device will turn off.
 
@@ -58,17 +64,17 @@ delete any non-working save states after upgrading.
 </td></tr></table>
 
 ### Step 1: Copy the installation files
-- Unzip the `Onion-v4.x.x.zip` file to your SD card and click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
-  - If you are retrying an installation you can skip copying the `BIOS`, `Icons`, and `Themes` folders.
+- Extract the contents of the `Onion-v4.x.x.zip` file and copy everything to your SD card.
+  - Click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
+  - *Note: If you are retrying an installation you can skip copying the `BIOS`, `Icons`, and `Themes` folders.*
 
 ### Step 2: Boot up your device to begin the installation
 - The installation will begin when you boot up your Miyoo Mini.
 - If you've already got Onion installed, you'll get prompted with 3 choices:
-  - **Update:** This will only update Onion system files and RetroArch (you will **keep all your old emulators, apps, and configs**).
-  - **Repair (keep settings):** Same as update, but will additionally let you reinstall all emulators and apps.
-  - **Reinstall (reset settings):** Same as repair, but will additionally reset all settings.
+  - **Update (keep settings):** This will update Onion, RetroArch, emulators, and apps.
+  - **Reinstall (reset settings):** Will install everything as above, but will additionally reset all settings.
+  - **Update OS/RetroArch only:** Only update Onion system files and RetroArch (**keeping all old emulators, apps, and configs untouched**).
 - *Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
-- *Note: If you're upgrading from v3.12.3 or below, we recommend you choose "Repair".*
 - When the installation is done, press any button and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
