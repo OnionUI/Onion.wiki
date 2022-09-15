@@ -14,8 +14,8 @@
 <p>&nbsp;</p>
 
 <details>
-<summary><sup><img align="left" src="https://user-images.githubusercontent.com/44569252/190494921-bc5786b4-dada-4e0d-b1aa-3e6a9c556e13.png"></sup></summary>
-<p>&nbsp;</p>
+<summary><sup><img align="left" src="https://user-images.githubusercontent.com/44569252/190494921-bc5786b4-dada-4e0d-b1aa-3e6a9c556e13.png"></sup></summary><br/>
+<table><td>
 
 - [Arcade Systems](#arcade-systems)
   - [**Arcade** (Default) ✔](#arcade-default-)
@@ -94,6 +94,7 @@
   - [**TIC-80** ✔](#tic-80-)
 - [Rom Folders - Quick Reference](#rom-folders---quick-reference)
 
+</td></table>
 </details>
 
 <p>&nbsp;</p>
@@ -134,6 +135,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Arcade** (Default) ✔
 
+<table><td>
+
 <img src="https://user-images.githubusercontent.com/44569252/188292473-5ce7149e-2d90-441f-9c17-fc259c674387.png" align="right" width="240">
 
 > _Alternative emulators_ available in Expert
@@ -144,7 +147,8 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: `pgm.zip` (for PGM games only like *Knights of Valour* and *DoDonPachi*)
 - Samples: Audio Samples for Mame2003Plus should be placed in the `/BIOS/mame2003-plus/samples` folder
 
-> **Notes**  
+<details><summary><b>Notes</b></summary>
+
 > MAME does not play well with save states this is a core issue and cannot be fixed. It is recommended to disable 'auto-loading of save states' in the Retroarch menu (and save core overrides).
 >
 > An onscreen message saying ‘This Game Will Not Work’ is MAME letting you know that the game is not emulated in the MAME version and you will not find a compatible/playable rom for that game.
@@ -153,7 +157,13 @@ Arcade roms in general do not play well with save states (some will work but the
 >
 > Check out the [MAME overview video](https://www.youtube.com/watch?v=-0riylHkJis) by *RetroBreeze*.
 
+</details>
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
 ### Arcade (Alternatives) ⚠
+
+<table><td>
 
 - Emulator: lr-fbalpha2012, lr-fbneo, lr-mame2000, lr-mame2003-extreme
 - Rom Folder: `FBA2012`, `FBNEO`, `MAME2000`, `ARCADE` (mame2003-extreme) 
@@ -161,12 +171,17 @@ Arcade roms in general do not play well with save states (some will work but the
 - FBNEO Required ROM Version: FinalBurn Neo is compatible with FinalBurn Neo latest ROM sets.
 - Extensions: `.zip` `.7z` `.bin/.cue`
 
-> **Notes**  
+<details><summary><b>Notes</b></summary>
+
 > The FB cores are a good alternative to MAME, they may not run as many games but you may find _some_ games are more accurate in FB. 
 >
 > FBNEO is the latest FB core and as such it has higher hardware expectations (beyond the mini for some games). While many games will run fine in FBNEO, you may see better performance (at the cost of accuracy) in FBA2012 which performs better on lower powered devices.  
 >
 > For best game compatibility, seek out the recommended romsets above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
+
+</details>
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
 
 ### **Capcom - CP System** ✔
 
