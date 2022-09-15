@@ -1,5 +1,7 @@
 ![development](https://user-images.githubusercontent.com/7110113/184558441-dc2783c1-0447-489d-9bde-b99d63b6d4b7.png)
 
+<p>&nbsp;</p>
+
 ## Environment
 
 The build environment is based on [Shaun Inman's docker image](https://github.com/shauninman/union-miyoomini-toolchain).
@@ -34,3 +36,5 @@ Done!
 ## Toolchain
 
 You can also use the command `make toolchain` to get access to the toolchain docker image, here to can run any commands, like `make dev`.
+
+<p>&nbsp;</p>
