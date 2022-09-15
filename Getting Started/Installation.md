@@ -5,7 +5,7 @@
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189428439-d70d00ac-3b1b-416f-a8fb-b47c8c6cead2.png" width="54"></sup>Check your firmware
 
 - **Attention:** Firmware version `20220419****` is needed for Onion v3.10 and above.
-- You can check your current version in `Settings` ➜ `Device Info` ➜ `Version`.
+- You can check your current version in `Settings` › `Device Info` › `Version`.
   - *Most devices sold after July 2022 will already have the newest firmware.*
 
 <table align="center"><tr><td>
