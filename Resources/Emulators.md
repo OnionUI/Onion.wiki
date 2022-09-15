@@ -274,9 +274,6 @@ Arcade roms in general do not play well with save states (some will work but the
 - Rom Folder: `EIGHTHUNDRED`
 - Extensions: `.atr` `.zip` `.7z`
 - Bios: `ATARIOSA.ROM` and `ATARIOSB.ROM` and `ATARIBAS.ROM`
-> **Notes** (Credit: Elwood89)  
-> If you have updated from an older version of Onion and games are not launching, you may need to delete the file `/RetoArch/.atari800.cfg` (a new one will be automatically created when you next launch the system).
-> The colours may appear shifted/offset. To resolve this, open the newly generated `/RetoArch/.atari800.cfg` and change the lines that read `COLOURS_NTSC_HUE=0` and `COLOURS_PAL_HUE=0`, setting the HUE for both to = `0.23`.
 
 <img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
 </td></table>
