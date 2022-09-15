@@ -12,7 +12,7 @@ Here you will find a selection of third party applications and tools compatible 
 
 An app for easily updating the Miyoo Mini boot logo.  
 
-[<img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189468731-c8ee3660-92e2-4cf4-aba6-32ff38a264c0.png" />](https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak) &nbsp;
+[<img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189468731-c8ee3660-92e2-4cf4-aba6-32ff38a264c0.png" /><br/>Get it here](https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak) &nbsp;
 
 Many built in logos to choose from and the ability to add your own.  
 This utility will modify your firmware, there is a (very low) risk of bricking your device if you do something wrong so please take the time to read and follow the instructions carefully. 
@@ -25,7 +25,7 @@ This utility will modify your firmware, there is a (very low) risk of bricking y
 
 A fully featured video player for Onion.
 
-[<img title="ffplay by BoboTraX" width="280px" src="https://user-images.githubusercontent.com/98862735/189464772-0a1ec06b-9b54-451f-8c69-b2ea4fb31b93.png" />](https://github.com/bobotrax/ffplay_Miyoo/releases) &nbsp;
+[<img title="ffplay by BoboTraX" width="280px" src="https://user-images.githubusercontent.com/98862735/189464772-0a1ec06b-9b54-451f-8c69-b2ea4fb31b93.png" /><br/>Get it here](https://github.com/bobotrax/ffplay_Miyoo/releases) &nbsp;
 
 Improving on the Steward-fu release, the dependency on Parasyte is now removed with necessary libraries included.  
 Supports the `.mp4` video format. Videos should be placed inside `\Media\Videos`, subfolders are not supported.
