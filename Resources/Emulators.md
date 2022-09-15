@@ -15,7 +15,7 @@
 
 <details>
 <summary><sup><img align="left" src="https://user-images.githubusercontent.com/44569252/190494921-bc5786b4-dada-4e0d-b1aa-3e6a9c556e13.png"></sup></summary><br/>
-<table><td>
+<table><td><br/>
 
 - [Arcade Systems](#arcade-systems)
   - [**Arcade** (Default) ✔](#arcade-default-)
@@ -135,7 +135,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Arcade** (Default) ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292473-5ce7149e-2d90-441f-9c17-fc259c674387.png" align="right" width="240">
 
@@ -163,7 +163,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Arcade (Alternatives) ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-fbalpha2012, lr-fbneo, lr-mame2000, lr-mame2003-extreme
 - Rom Folder: `FBA2012`, `FBNEO`, `MAME2000`, `ARCADE` (mame2003-extreme) 
@@ -185,7 +185,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Capcom - CP System** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292449-37024b90-1ff6-4c52-8770-33ca7ba941b7.png" align="right" width="240">
 
@@ -203,7 +203,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Capcom - CP System II** ✔
 
-<table><td>
+<table><td><br/>
 
 - Alias: *CPS-2*
 - Emulator: **fbalpha2012_cps2_libretro**
@@ -219,7 +219,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Capcom - CP System III** ✔
 
-<table><td>
+<table><td><br/>
 
 - Alias: *CPS-3*
 - Emulator: **fbalpha2012_cps3_libretro**
@@ -235,7 +235,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Daphne ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **daphne_libretro.so**
 - Rom Folder: `DAPHNE`  
@@ -255,7 +255,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Amstrad CPC** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-crocods**
 - Rom Folder: `CPC`
@@ -268,7 +268,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Atari 800 ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-atari800**
 - Rom Folder: `EIGHTHUNDRED`
@@ -285,7 +285,7 @@ Arcade roms in general do not play well with save states (some will work but the
    
 ### **Atari 2600** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292524-bbaa61be-9e75-448a-9980-72468c45e64b.png" align="right" width="240">
 
@@ -301,7 +301,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Atari 5200** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292538-1aa6d1c9-f615-432b-93b2-c2fc6f5b6984.png" align="right" width="240">
 
@@ -317,7 +317,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Atari 7800** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292545-4f0b8e59-69be-4ea3-8079-00ff418fcaa2.png" align="right" width="240">
 
@@ -333,7 +333,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Atari Jaguar** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292553-6bc03fc5-d4de-4b8d-b546-df5852a9bfa7.png" align="right" width="240">
 
@@ -349,7 +349,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Atari ST/STE/TT/Falcon ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **hatari**
 - Rom Folder: `ATARIST`
@@ -363,7 +363,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Coleco - ColecoVision** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292566-4d493846-209b-4515-a1c9-3c440d27129e.png" align="right" width="240">
 
@@ -385,7 +385,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Commodore 64/VIC-20/PET ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-vice\_x64
 - Rom Folder: `COMMODORE`
@@ -398,7 +398,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Commodore - Amiga & Amiga CD32**  ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="240">
 
@@ -420,7 +420,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Commodore - Amiga CD32 (uae4arm) ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-uae4arm
 - Rom Folder: `AMIGACD`
@@ -434,7 +434,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Fairchild Channel F** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292604-695144e6-ed90-4b7e-a3a8-e29e59dfb714.png" align="right" width="240">
 
@@ -450,7 +450,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **General Consumer Electronics - Vectrex** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292611-667e2986-7349-41f0-97af-dee83e0e08ba.png" align="right" width="240">
 
@@ -465,7 +465,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Magnavox Odyssey 2** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292626-f4dc1a87-e631-4151-ad56-16dead2f38ca.png" align="right" width="240">
 
@@ -481,7 +481,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Mattel - Intellivision** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-freeintv**
 - Rom Folder: `INTELLIVISION`
@@ -494,7 +494,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Microsoft - MS-DOS** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292649-170f9e97-c656-4321-bbcb-e4a9a3bc9391.png" align="right" width="120">
 
@@ -510,7 +510,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **NEC - PC Engine SuperGrafx** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292668-4aa840eb-2005-45b7-bd0d-66265398ee61.png" align="right" width="180">
 
@@ -526,7 +526,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### NEC - PC-8000 & PC-8800 series ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: quasi88
 - Rom Folder: `PCEIGHTYEIGHT`
@@ -539,7 +539,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### NEC - PC-98 ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-nekop2
 - Rom Folder: `PCNINETYEIGHT`
@@ -554,7 +554,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### NEC - PC-FX ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-mednafen-pcfx
 - Rom Folder: `PCFX`
@@ -567,7 +567,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **NEC - TurboGrafx-16** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292695-08c9ac3c-b206-4ea5-aaba-c60683d4b4a0.png" align="right" width="90">
 
@@ -583,7 +583,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo Entertainment System (NES)** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292739-d197122a-65b4-4946-b5b2-0b28fde498fc.png" align="right" width="240">
 
@@ -599,7 +599,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Super Nintendo Entertainment System (SNES)** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292752-1876f4d6-62bb-40d2-afea-e7bdfd64f1f1.png" align="right" width="240">
 
@@ -615,7 +615,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Virtual Boy** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292767-6d3f308b-4c47-4582-b30f-7bb932ebfc85.png" align="right" width="240">
 
@@ -630,7 +630,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Panasonic - 3DO Interactive Multiplayer ⚠
 
-<table><td>
+<table><td><br/>
 
 - Alias: *3DO System*, *3DO*
 - Emulator: **lr-opera**
@@ -647,7 +647,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Philips Videopac+ G7400** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-o2em**
 - Rom Folder: `VIDEOPAC`
@@ -663,7 +663,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sega Genesis** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292779-d226f97d-0e91-4f55-b602-6d95144c7180.png" align="right" width="240">
 
@@ -679,7 +679,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sega - Master System** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292790-f4742672-c1b9-483d-8ae8-01ff9288c739.png" align="right" width="240">
 
@@ -694,7 +694,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Sega Saturn ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-mednafen-saturn
 - Rom Folder: `SATURN`
@@ -709,7 +709,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sega - SG 1000** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **Gearsystem**
 - Rom Folder: `SEGASGONE`
@@ -722,7 +722,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Sharp X1 ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-x1
 - Rom Folder: `XONE`
@@ -735,7 +735,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Sharp X68000 ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-px68k
 - Rom Folder: `X68000`
@@ -748,7 +748,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sinclair - ZX Spectrum** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292803-9a311ecd-c000-4bc9-9c1b-8770ef076a32.png" align="right" width="240">
 
@@ -780,7 +780,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **SNK - Neo Geo** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292808-3addb46b-9939-4461-bc17-c7323911900f.png" align="right" width="240">
 
@@ -804,7 +804,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **SNK - Neo Geo CD** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-neocd**
 - Rom Folder: `NEOCD`
@@ -821,7 +821,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sony - PlayStation** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292823-4d971dd0-9c8a-4c99-a132-db16416e352a.png" align="right" width="240">
 
@@ -843,7 +843,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Uzebox ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: lr-uzem
 - Rom Folder: `UZEBOX`
@@ -862,7 +862,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Atari Lynx** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292836-164db9f8-4685-4366-9f5c-b075cf913abf.png" align="right" width="240">
 
@@ -877,7 +877,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Bandai - WonderSwan / Color** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-mednafen-wswan**
 - Rom Folder: `WS`
@@ -890,7 +890,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Game & Watch** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-gw**
 - Rom Folder: `GW`
@@ -903,7 +903,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Game Boy** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292860-7a8d651b-77f7-4b91-bc63-528cdf8580e8.png" align="right" width="240">
 
@@ -918,7 +918,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Game Boy Advance** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292863-3858a9b9-b26b-418f-9256-7ed41d3dcee6.png" align="right" width="320">
 
@@ -933,7 +933,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Game Boy Color** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292875-63b0a423-1268-46c3-87ed-d5829fffe9df.png" align="right" width="320">
 
@@ -948,7 +948,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Pokemon Mini** ✔
 
-<table><td>
+<table><td><br/>
 
 - Emulator: **lr-pokemini**
 - Rom Folder: `POKE`
@@ -961,7 +961,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sega - Game Gear** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292895-f3f44133-c028-4bbf-804e-9c2a9383cb68.png" align="right" width="240">
 
@@ -976,7 +976,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **SNK - Neo Geo Pocket / Color** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292915-121919d6-665e-499c-a3e8-451e31d1f54d.png" align="right" width="240">
 
@@ -991,7 +991,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Welback Holdings - Mega Duck WG-108** ✔
 
-<table><td>
+<table><td><br/>
 
 - Alias: *Cougar Boy*
 - Emulator: **lr-sameduck**
@@ -1005,7 +1005,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Watara Supervision** ✔
 
-<table><td>
+<table><td><br/>
 
 - Alias: *QuickShot Supervision*
 - Emulator: **lr-potator**
@@ -1025,7 +1025,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Bandai - SuFami Turbo** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292933-ef785db5-487f-4a04-9f2a-2c411c080947.png" align="right" width="240">
 
@@ -1043,7 +1043,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Dreamcast - VMU ⚠
 
-<table><td>
+<table><td><br/>
 
 - Alias: *Visual Memory Unit*, *Visual Memory System* (VMS)
 - Emulator: lr-vemulator
@@ -1059,7 +1059,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **NEC - TurboGrafx CD** ✔
 
-<table><td>
+<table><td><br/>
 
 - Alias: *PC Engine CD*
 - Emulator: **lr-mednafen-pce-fast**
@@ -1073,7 +1073,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Family Computer Disk System** ✔
 
-<table><td>
+<table><td><br/>
 
 - Alias: *Famicom Disk System*
 - Emulator: **lr-fceumm**
@@ -1087,7 +1087,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Satellaview** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292961-e4237efb-a26b-45a9-9db0-ea663d86d7a3.png" align="right" width="240">
 
@@ -1102,7 +1102,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Nintendo - Super Game Boy** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292984-db24944a-ea67-45ab-a032-72a7dedd3f08.png" align="right" width="240">
 
@@ -1117,7 +1117,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sega - 32X** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292997-5f882455-f6b0-448d-9223-330149de4120.png" align="right" width="240">
 
@@ -1133,7 +1133,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Sega CD** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293014-3e96ba89-328f-4022-bd7e-31c09d613f90.png" align="right" width="240">
 
@@ -1155,7 +1155,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **ASCII Corporation / Microsoft - MSX** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293033-01d4c7e1-cf05-408a-8f2d-a29497c07064.png" align="right" width="240">
 
@@ -1173,7 +1173,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### EasyRPG ⚠
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/98862735/188295278-e935e370-b071-4620-aef2-ddc0c0c061f1.png" align="right" width="240">
 
@@ -1190,7 +1190,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### OpenBOR ⚠
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/98862735/188295257-e46fac49-aae5-4ccf-af6e-e3015ca15d05.png" align="right" width="240">
 
@@ -1205,7 +1205,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Pico-8** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293050-691f7376-544e-4275-a612-bb042576dbe3.png" align="right" width="240">
 
@@ -1224,7 +1224,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **ScummVM** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293068-a2814bb4-6c1a-4097-98a7-5a3a8e3af279.png" align="right" width="240">
 
@@ -1251,7 +1251,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### SquirrelJME ⚠
 
-<table><td>
+<table><td><br/>
 
 - Emulator: squirreljme_libretro
 - Note: This core is still under development and not yet capable of running games. You can follow the [developer on reddit](https://www.reddit.com/r/SquirrelJME/)
@@ -1262,7 +1262,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **TIC-80** ✔
 
-<table><td>
+<table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293085-b0a1c5a9-ee58-4334-ae39-dfc128d9a9da.png" align="right" width="90">
 
