@@ -66,7 +66,6 @@ delete any non-working save states after upgrading.
 ### Step 1: Copy the installation files
 - Extract the contents of the `Onion-v4.x.x.zip` file and copy everything to your SD card.
   - Click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
-  - *Note: If you are retrying an installation you can skip copying the `BIOS`, `Icons`, and `Themes` folders.*
 
 ### Step 2: Boot up your device to begin the installation
 - The installation will begin when you boot up your Miyoo Mini.
@@ -88,10 +87,11 @@ delete any non-working save states after upgrading.
 </td><td>
 
 If you experience any issues during the install, try copying over the installation  
-files again and use another upgrade option.
+files again and use another upgrade option (you can skip copying the `BIOS`,  
+`Icons`, and `Themes` folders).
 
 If you still have issues after trying the reinstall option, you may have to reformat  
-your SD card (remember to backup your `Roms` and `Saves` folders).
+your SD card (remember to backup the `Roms` and `Saves` folders).
 
 </td></tr></table>
 
