@@ -1,5 +1,6 @@
 # Getting Started
 - [[Installation]]
+- [[Features]]
 - [[Global shortcuts]]
 - [[Frequently Asked Questions (FAQ)]]
 - [[Advanced]]
