@@ -1,6 +1,8 @@
 ![development](https://user-images.githubusercontent.com/7110113/184558441-dc2783c1-0447-489d-9bde-b99d63b6d4b7.png)
 
-## How to get involved
+<p>&nbsp;</p>
+
+## How to Get Involved
 
 The Onion Dev Team are an open and friendly bunch that welcomes contributors and collaborators.
 
