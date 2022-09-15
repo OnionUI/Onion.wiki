@@ -12,7 +12,10 @@ The best way to get in touch is via the *Retro Game Handhelds* discord server.
 
    - <a href="https://discord.com/channels/529983248114122762/931367023588569180"><i>Takes a village to grow an onion</i></a>
 
+<p>&nbsp;</p>
+
 ## Reddit
 
 You'll probably also be able to find us in the comments on [r/MiyooMini](https://www.reddit.com/r/MiyooMini).
 
+<p>&nbsp;</p>
