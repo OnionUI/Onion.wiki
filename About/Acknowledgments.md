@@ -4,10 +4,10 @@
 ***
 **OnionUI core team**
 * **Totofaki**/**Sichroteph** - *The onion binaries and the general onion structure build up to V3. Because of lack of time, he had to step back of the project, with peace in mind considering the amazing and talented people working on it.*
-* **Aemiii91** - *Developer, tremendous work into reorganizing the github branches and its automations, our workflow, he also creates themes and actively work to improve the Onion binaries / general build structure.*
-* **Schmurtz** - *Developer, he contributes greatly to onion features like the favorite collection manager, the boot screen theme manager, new keymon features.*
+* **Aemiii91** - *Lead Developer from V4, tremendous work reorganizing the github, automations and workflow. Actively working to improve the binaries, build structure and implement amazing new features such as Tweaks, Search/Filter and a simplified installation process.*
+* **Schmurtz** - *Developer, he contributes greatly to onion features like the favorite collection manager, Ports, Easy Logotweak for bootlogos & new keymon features. He is also constantly finding ways to improve the RetroArch experience and enhance the available cores.*
 * **Olywa123** - *Amazing help to hundreds of Onion users, he made a lot of contributions like various documents/wiki/tutorials that eased the user experience tremendously.*
-* **DiMo** - *A lot of contributions, he made the default Onion theme and he is our trusted main UI designer.*
+* **DiMo** - *A lot of contributions, he made the default Onion theme and helped to improve theme capabilities, charging animations, and he is our trusted main UI designer.*
 ***
 **Main Onion contributors**
 * **jimgray** - *the original creator of Onion, without him the Onion community wouldn't have existed!*
