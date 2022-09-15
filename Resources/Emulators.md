@@ -14,7 +14,8 @@
 <p>&nbsp;</p>
 
 <details>
-<summary><h3>Overview</h3></summary>
+<summary><sup><img align="left" src="https://user-images.githubusercontent.com/44569252/190494921-bc5786b4-dada-4e0d-b1aa-3e6a9c556e13.png"></sup></summary>
+<p>&nbsp;</p>
 
 - [Arcade Systems](#arcade-systems)
   - [**Arcade** (Default) ✔](#arcade-default-)
