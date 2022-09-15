@@ -147,8 +147,8 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: `pgm.zip` (for PGM games only like *Knights of Valour* and *DoDonPachi*)
 - Samples: Audio Samples for Mame2003Plus should be placed in the `/BIOS/mame2003-plus/samples` folder
 
-<details><summary><b>Notes</b></summary>
-
+> **Notes**
+> 
 > MAME does not play well with save states this is a core issue and cannot be fixed. It is recommended to disable 'auto-loading of save states' in the Retroarch menu (and save core overrides).
 >
 > An onscreen message saying ‘This Game Will Not Work’ is MAME letting you know that the game is not emulated in the MAME version and you will not find a compatible/playable rom for that game.
@@ -157,9 +157,9 @@ Arcade roms in general do not play well with save states (some will work but the
 >
 > Check out the [MAME overview video](https://www.youtube.com/watch?v=-0riylHkJis) by *RetroBreeze*.
 
-</details>
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
+
 
 ### Arcade (Alternatives) ⚠
 
@@ -171,19 +171,21 @@ Arcade roms in general do not play well with save states (some will work but the
 - FBNEO Required ROM Version: FinalBurn Neo is compatible with FinalBurn Neo latest ROM sets.
 - Extensions: `.zip` `.7z` `.bin/.cue`
 
-<details><summary><b>Notes</b></summary>
-
+> **Notes**
+> 
 > The FB cores are a good alternative to MAME, they may not run as many games but you may find _some_ games are more accurate in FB. 
 >
 > FBNEO is the latest FB core and as such it has higher hardware expectations (beyond the mini for some games). While many games will run fine in FBNEO, you may see better performance (at the cost of accuracy) in FBA2012 which performs better on lower powered devices.  
 >
 > For best game compatibility, seek out the recommended romsets above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
-</details>
 <img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
 </td></table>
 
+
 ### **Capcom - CP System** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292449-37024b90-1ff6-4c52-8770-33ca7ba941b7.png" align="right" width="240">
 
@@ -195,7 +197,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Capcom - CP System II** ✔
+
+<table><td>
 
 - Alias: *CPS-2*
 - Emulator: **fbalpha2012_cps2_libretro**
@@ -205,7 +213,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Capcom - CP System III** ✔
+
+<table><td>
 
 - Alias: *CPS-3*
 - Emulator: **fbalpha2012_cps3_libretro**
@@ -215,12 +229,23 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: None
 > For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Daphne ⚠
+
+<table><td>
+
 - Emulator: **daphne_libretro.so**
 - Rom Folder: `DAPHNE`  
 > **Notes**  
 > Check out the [Daphne overview video](https://www.youtube.com/watch?v=aFtvL267D6w) by *RetroBreeze*.
-> For more information please visit https://github.com/libretro/daphne.  
+> For more information please visit https://github.com/libretro/daphne.
+
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
@@ -230,12 +255,20 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Amstrad CPC** ✔
 
+<table><td>
+
 - Emulator: **lr-crocods**
 - Rom Folder: `CPC`
 - Extensions: `.sna` `.dsk` `.kcr`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Atari 800 ⚠
+
+<table><td>
 
 - Emulator: **lr-atari800**
 - Rom Folder: `EIGHTHUNDRED`
@@ -243,10 +276,16 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: `ATARIOSA.ROM` and `ATARIOSB.ROM` and `ATARIBAS.ROM`
 > **Notes** (Credit: Elwood89)  
 > If you have updated from an older version of Onion and games are not launching, you may need to delete the file `/RetoArch/.atari800.cfg` (a new one will be automatically created when you next launch the system).
-> The colours may appear shifted/offset. To resolve this, open the newly generated `/RetoArch/.atari800.cfg` and change the lines that read `COLOURS_NTSC_HUE=0` and `COLOURS_PAL_HUE=0`, setting the HUE for both to = `0.23`.   
+> The colours may appear shifted/offset. To resolve this, open the newly generated `/RetoArch/.atari800.cfg` and change the lines that read `COLOURS_NTSC_HUE=0` and `COLOURS_PAL_HUE=0`, setting the HUE for both to = `0.23`.
+
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
 
    
 ### **Atari 2600** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292524-bbaa61be-9e75-448a-9980-72468c45e64b.png" align="right" width="240">
 
@@ -256,7 +295,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.a26` `.bin` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Atari 5200** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292538-1aa6d1c9-f615-432b-93b2-c2fc6f5b6984.png" align="right" width="240">
 
@@ -266,7 +311,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.a52` `.zip` `.7z` `.bin`
 - Bios: `5200.rom` and `ATARIBAS.ROM`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Atari 7800** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292545-4f0b8e59-69be-4ea3-8079-00ff418fcaa2.png" align="right" width="240">
 
@@ -276,7 +327,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.a78` `.zip`
 - Bios: `7800 BIOS (U).rom`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Atari Jaguar** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292553-6bc03fc5-d4de-4b8d-b546-df5852a9bfa7.png" align="right" width="240">
 
@@ -286,7 +343,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: `virtualjaguar_bios`
 > **Note:** *Slow to emulate*
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Atari ST/STE/TT/Falcon ⚠
+
+<table><td>
 
 - Emulator: **hatari**
 - Rom Folder: `ATARIST`
@@ -294,7 +357,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: `tos.img`
 > _The plain ST mode only works with TOS 1.00, 1.02, 1.04, or 2.06. STE mode requires any of the TOS versions 1.xx or 2.xx. TOS 3.0x is for TT, and TOS 4.0x is for Falcon._
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **Coleco - ColecoVision** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292566-4d493846-209b-4515-a1c9-3c440d27129e.png" align="right" width="240">
 
@@ -304,18 +373,32 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.rom` `.ri` `.mx1` `.mx2` `.col` `.dsk` `.cas` `.sg` `.sc` `.m3u` `.zip` `.7z`
 - Bios: `coleco.rom` (Verified working MD5: `2C66F5911E5B42B8EBE113403548EEE7`)
 
-> **Notes**  
+> **Notes**
+> 
 > The blueMSX core requires the `Databases` and `Machines` folders from a full installation of blueMSX ([more info here](https://docs.libretro.com/library/bluemsx/#bios)) to be placed inside the `BIOS` folder.
+> 
 > Check out the [ColecoVision overview video](https://www.youtube.com/watch?v=tDtrmM-hLno) by *RetroBreeze*.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Commodore 64/VIC-20/PET ⚠
+
+<table><td>
 
 - Emulator: lr-vice\_x64
 - Rom Folder: `COMMODORE`
 - Extensons: `.d64` `.zip` `.7z` `.t64` `.crt` `.prg` `.nib` `.tap`
 - Bios: None
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **Commodore - Amiga & Amiga CD32**  ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="240">
 
@@ -331,15 +414,27 @@ Arcade roms in general do not play well with save states (some will work but the
 > - This emulator will play Amiga CD32 games though some perform better than others.
 > - Setting CPU speed to -700 (negative 700) in the Retroarch menu may improve A1200/CD32 performance.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Commodore - Amiga CD32 (uae4arm) ⚠
+
+<table><td>
 
 - Emulator: lr-uae4arm
 - Rom Folder: `AMIGACD`
 - Extensions: `.bin/.cue` `.ccd` `.lha` `.nrg` `.mds` `.iso` `.m3u` `.chd`
 - Bios: `kick33180.A500` and `kick34005.A500` and `kick40068.A1200`  
-  See [this link](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) for more details.
+> See [this link](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) for more details.
+
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
 
 ### **Fairchild Channel F** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292604-695144e6-ed90-4b7e-a3a8-e29e59dfb714.png" align="right" width="240">
 
@@ -349,7 +444,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bin` `.rom` `.chf` `.zip`
 - Bios: `sl31253.bin` and `sl31254.bin` and `sl90025.bin`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **General Consumer Electronics - Vectrex** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292611-667e2986-7349-41f0-97af-dee83e0e08ba.png" align="right" width="240">
 
@@ -358,7 +459,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.vec` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Magnavox Odyssey 2** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292626-f4dc1a87-e631-4151-ad56-16dead2f38ca.png" align="right" width="240">
 
@@ -368,14 +475,26 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bin`
 - Bios: `o2rom.bin`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Mattel - Intellivision** ✔
+
+<table><td>
 
 - Emulator: **lr-freeintv**
 - Rom Folder: `INTELLIVISION`
 - Extensions: `.bin` `.int` `.zip` `.7z`
 - Bios: `exec.bin`, `grom.bin`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Microsoft - MS-DOS** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292649-170f9e97-c656-4321-bbcb-e4a9a3bc9391.png" align="right" width="120">
 
@@ -385,7 +504,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.zip` `.dosz` `.exe` `.com` `.bat` `.iso` `.bin/.cue` `.ins` `.img` `.ima` `.vhd` `.jrc` `.tc` `.m3u` `.m3u8` `.conf`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **NEC - PC Engine SuperGrafx** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292668-4aa840eb-2005-45b7-bd0d-66265398ee61.png" align="right" width="180">
 
@@ -395,14 +520,26 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.pce` `.sgx` `.bin/.cue` `.ccd` `.chd` `.zip` `.7z`
 - Bios: `syscard3.pce`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### NEC - PC-8000 & PC-8800 series ⚠
+
+<table><td>
 
 - Emulator: quasi88
 - Rom Folder: `PCEIGHTYEIGHT`
 - Extensions: `.d88` `.fdi` `.hdi` `.zip`
 - Bios: None
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### NEC - PC-98 ⚠
+
+<table><td>
 
 - Emulator: lr-nekop2
 - Rom Folder: `PCNINETYEIGHT`
@@ -411,14 +548,26 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: See the following link for details regarding the required bios files (and core configuration). [https://docs.libretro.com/library/neko_project_ii_kai/#bios](https://docs.libretro.com/library/neko_project_ii_kai/#bios)
 - IMPORTANT: Contrary to the link, the Bios files must be placed in `BIOS/np2` NOT in `BIOS/np2kai`
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### NEC - PC-FX ⚠
+
+<table><td>
 
 - Emulator: lr-mednafen-pcfx
 - Rom Folder: `PCFX`
 - Extensions: `.chd` `.zip` `.bin/.cue` `.ccd` `.toc`
 - Bios: `pcfx.rom`
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **NEC - TurboGrafx-16** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292695-08c9ac3c-b206-4ea5-aaba-c60683d4b4a0.png" align="right" width="90">
 
@@ -428,7 +577,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.bin/.cue`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo Entertainment System (NES)** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292739-d197122a-65b4-4946-b5b2-0b28fde498fc.png" align="right" width="240">
 
@@ -438,7 +593,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.nes` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Super Nintendo Entertainment System (SNES)** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292752-1876f4d6-62bb-40d2-afea-e7bdfd64f1f1.png" align="right" width="240">
 
@@ -448,7 +609,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.sfc` `.smc` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Virtual Boy** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292767-6d3f308b-4c47-4582-b30f-7bb932ebfc85.png" align="right" width="240">
 
@@ -457,7 +624,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.vb` `.vboy` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Panasonic - 3DO Interactive Multiplayer ⚠
+
+<table><td>
 
 - Alias: *3DO System*, *3DO*
 - Emulator: **lr-opera**
@@ -468,16 +641,29 @@ Arcade roms in general do not play well with save states (some will work but the
 > **Notes**  
 > This will never run full speed!
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **Philips Videopac+ G7400** ✔
+
+<table><td>
 
 - Emulator: **lr-o2em**
 - Rom Folder: `VIDEOPAC`
 - Extensions: `.bin` `.zip` `.7z`
 - Bios: `o2rom.bin`, `g7400.bin` (maybe, `c52.bin` and `jopac.bin`)
+
 > **Notes**  
 > Games made for 7000 and 7200 machines require bios files.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Sega Genesis** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292779-d226f97d-0e91-4f55-b602-6d95144c7180.png" align="right" width="240">
 
@@ -487,7 +673,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.68k` `.mdx` `.md` `.sgd` `.smd` `.gen` `.bin` `.zip` `.7z`
 - Bios: `bios_MD.bin` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Sega - Master System** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292790-f4742672-c1b9-483d-8ae8-01ff9288c739.png" align="right" width="240">
 
@@ -496,7 +688,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.7z` `.bin` `.sms` `.zip` (must be lowercase)
 - Bios: `bios_E.sms` (optional), `bios_U.sms` (optional), `bios_J.sms` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Sega Saturn ⚠
+
+<table><td>
 
 - Emulator: lr-mednafen-saturn
 - Rom Folder: `SATURN`
@@ -505,28 +703,52 @@ Arcade roms in general do not play well with save states (some will work but the
 > **Notes**  
 > This will never run full speed!
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **Sega - SG 1000** ✔
+
+<table><td>
 
 - Emulator: **Gearsystem**
 - Rom Folder: `SEGASGONE`
 - Extensions: `.sms` `.gg` `.sg` `.mv` `.bin` `.rom` (must be lowercase)
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Sharp X1 ⚠
+
+<table><td>
 
 - Emulator: lr-x1
 - Rom Folder: `XONE`
 - Extensions: `.dx1` `.zip` `.2d` `.2hd` `.tfd` `.d88` `.88d` `.hdm` `.xdf` `.dup` `.cmd`
 - Bios: `IPLROM.X1`, `IPLROM.X1T` (need to be placed in a folder named `xmil` within the `BIOS` folder)
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### Sharp X68000 ⚠
+
+<table><td>
 
 - Emulator: lr-px68k
 - Rom Folder: `X68000`
 - Extensions: `.dim` `.m3u`
 - Bios: `iplrom.dat`, `cgrom.dat`, `iplrom30.dat` (optional), `iplromco.dat` (optional), `iplromxv.dat` (optional) (need to be placed in a folder named `keropi` within the `BIOS` folder)
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **Sinclair - ZX Spectrum** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292803-9a311ecd-c000-4bc9-9c1b-8770ef076a32.png" align="right" width="240">
 
@@ -535,6 +757,10 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.sna` `.szx` `.z80` `.tap` `.tzx` `.gz` `.udi` `.mgt` `.img` `.trd` `.scl` `.dsk`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Sinclair - ZX-81 ⚠
 
 - Emulator: lr-81
@@ -542,12 +768,19 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.p` `.tzx` `.zip`
 - Bios: None
 
-> **Notes**  
+> **Notes**
+> 
 > I was only able to successfully load `.p` based roms. I suggest using `.p` roms and `.zip` files with `.p` roms in them based on my testing.
 >
 > Many games can be started by pressing <kbd>SELECT</kbd> to bring up the virtual keyboard, press <kbd>R</kbd> then <kbd>RETURN</kbd>. Otherwise, you'll need to search online on how to load these games if you're not familiar with this system.
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **SNK - Neo Geo** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292808-3addb46b-9939-4461-bc17-c7323911900f.png" align="right" width="240">
 
@@ -558,23 +791,37 @@ Arcade roms in general do not play well with save states (some will work but the
 - Bios: `neogeo.zip`
 
 > **Notes**
+> 
 > - UniBIOS can be used but v4.0 can lead to missing or corrupted audio when used with save states. Earlier UniBIOS version are OK. 
 > - Because Neo Geo roms can come in different formats (split or non-merged), it's recommended to keep the 'neogeo.zip' bios in both the `/BIOS` folder and the `/Roms/NEOGEO` folder to ensure best compatibility.
 > - For best game compatibility, seek out the recommended romset above. Alternative romsets for Final Burn cores may be largely compatible (i.e. v0.2.97.24, v0.2.97.39, v0.2.97.40, v0.2.97.44).
-> - Check out the [NeoGeo overview video](https://www.youtube.com/watch?v=CGKX6yPG2nE) by *RetroBreeze*.
+> 
+> Check out the [NeoGeo overview video](https://www.youtube.com/watch?v=CGKX6yPG2nE) by *RetroBreeze*.
+
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
 
 ### **SNK - Neo Geo CD** ✔
+
+<table><td>
 
 - Emulator: **lr-neocd**
 - Rom Folder: `NEOCD`
 - Extensions: `.bin/.cue` `.chd` `.m3u`
 - Bios: (`000-lo.lo` or `ng-lo.rom`) and (`neocd_f.rom` or `neocd.bin` or `uni-bioscd.rom`) placed in a folder named neocd within the bios folder
 
-> **Notes**
+> **Notes**  
 > UniBIOS can be used but v4.0 can lead to missing or corrupted audio when used with save states. Earlier UniBIOS version are OK.  
 > Because Neo Geo roms can come in different formats (split or non-merged), it's recommended to keep the 'neogeo.zip' bios in both the `/BIOS` folder and the `/Roms/NEOGEO` folder to ensure best compatibility.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Sony - PlayStation** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292823-4d971dd0-9c8a-4c99-a132-db16416e352a.png" align="right" width="240">
 
@@ -584,17 +831,28 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bin` `.chd` `.img` `.mdf` `.pbp` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
 - Bios: `psxonpsp660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
 
-> **Notes**  
+> **Notes**
+> 
 > Rewind and Fast Forward capability should be disabled while playing PSX. Performance may suffer greatly otherwise. It's been reported best performance is achieved using the psxonpsp660.bin bios. Certain games (ex. Looney Tunes Sheep Rider, Jedi Power Battles and 2xtreme/espn extreme games) need to have SMC Checks disabled or games will eventually slow down and crash in the pcsx-rearmed core. Go to RetroArch Quick Menu (<kbd>MENU</kbd>+<kbd>SELECT</kbd> while in-game), select `Options` and toggle on `(Speed Hack) Disable SMC Checks`.  
 > 
 > Check out the [PlayStation overview video](https://www.youtube.com/watch?v=5DdSP1KxzSE) by *RetroBreeze*.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Uzebox ⚠
+
+<table><td>
 
 - Emulator: lr-uzem
 - Rom Folder: `UZEBOX`
 - Extensions: `.uze`
 - Bios: None
+
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
@@ -604,6 +862,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Atari Lynx** ✔
 
+<table><td>
+
 <img src="https://user-images.githubusercontent.com/44569252/188292836-164db9f8-4685-4366-9f5c-b075cf913abf.png" align="right" width="240">
 
 - Emulator: **lr-handy**, lr-mednafen\_lynx
@@ -611,21 +871,39 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.lnx` `.zip`
 - Bios: `lynxboot.img`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Bandai - WonderSwan / Color** ✔
+
+<table><td>
 
 - Emulator: **lr-mednafen-wswan**
 - Rom Folder: `WS`
 - Extensions: `.ws` `.pc2` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Game & Watch** ✔
+
+<table><td>
 
 - Emulator: **lr-gw**
 - Rom Folder: `GW`
 - Extensions: `.mgw` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Game Boy** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292860-7a8d651b-77f7-4b91-bc63-528cdf8580e8.png" align="right" width="240">
 
@@ -634,7 +912,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gb_bios.bin` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Game Boy Advance** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292863-3858a9b9-b26b-418f-9256-7ed41d3dcee6.png" align="right" width="320">
 
@@ -643,7 +927,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bin` `.gba` `.zip` `.7z`
 - Bios: `gba_bios.bin` (required for lr-gpsp, optional for other cores), `gb_bios.bin` (optional), `gbc_bios.bin` (optional), `sgb_bios.bin` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Game Boy Color** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292875-63b0a423-1268-46c3-87ed-d5829fffe9df.png" align="right" width="320">
 
@@ -652,14 +942,26 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gbc_bios.bin` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Pokemon Mini** ✔
+
+<table><td>
 
 - Emulator: **lr-pokemini**
 - Rom Folder: `POKE`
 - Extensions: `.min` `.zip`
 - Bios: `bios.min` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Sega - Game Gear** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292895-f3f44133-c028-4bbf-804e-9c2a9383cb68.png" align="right" width="240">
 
@@ -668,7 +970,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bin` `.gg` `.zip` `.7z`
 - Bios: `bios.gg` (optional)
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **SNK - Neo Geo Pocket / Color** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292915-121919d6-665e-499c-a3e8-451e31d1f54d.png" align="right" width="240">
 
@@ -677,7 +985,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.ngp` `.ngc` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Welback Holdings - Mega Duck WG-108** ✔
+
+<table><td>
 
 - Alias: *Cougar Boy*
 - Emulator: **lr-sameduck**
@@ -685,13 +999,23 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bin` `.zip` `.7z`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Watara Supervision** ✔
+
+<table><td>
 
 - Alias: *QuickShot Supervision*
 - Emulator: **lr-potator**
 - Rom Folder: `SUPERVISION`
 - Extensions: `.sv` `.bin` `.zip` `.7z`
 - Bios: None
+
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
@@ -701,16 +1025,25 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### **Bandai - SuFami Turbo** ✔
 
+<table><td>
+
 <img src="https://user-images.githubusercontent.com/44569252/188292933-ef785db5-487f-4a04-9f2a-2c411c080947.png" align="right" width="240">
 
 - Emulator: **lr-snes9x**
 - Rom Folder: `SUFAMI`
 - Extensions: `.smc` `.zip` `.7z`
 - Bios: `STBIOS.bin`
+
 > **Notes**  
 > For multi-cart Sufami Turbo games, you must first run each game individually to create sram files for them. Then the multi-link will function correctly. See Libretro’s documentation for more info.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### Dreamcast - VMU ⚠
+
+<table><td>
 
 - Alias: *Visual Memory Unit*, *Visual Memory System* (VMS)
 - Emulator: lr-vemulator
@@ -720,7 +1053,13 @@ Arcade roms in general do not play well with save states (some will work but the
 > **Notes** (Credit: dwmccoy)  
 > A pixelated screen displays on launch. Open Retroarch (<kbd>MENU</kbd>+<kbd>SELECT</kbd>) and choose `Close Content`. Now select `History` and load the game file you just closed. Choose Run. The game should now display correctly but plays too fast. To fix this go back into Retroarch and set `Automatic Frame Delay` to ON in the Latency Menu.
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **NEC - TurboGrafx CD** ✔
+
+<table><td>
 
 - Alias: *PC Engine CD*
 - Emulator: **lr-mednafen-pce-fast**
@@ -728,7 +1067,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.bin/.cue`
 - Bios: `syscard3.pce`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Family Computer Disk System** ✔
+
+<table><td>
 
 - Alias: *Famicom Disk System*
 - Emulator: **lr-fceumm**
@@ -736,7 +1081,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.nes` `.unif` `.unf` `.fds` `.zip` `.7z`
 - Bios: `disksys.rom`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Satellaview** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292961-e4237efb-a26b-45a9-9db0-ea663d86d7a3.png" align="right" width="240">
 
@@ -745,7 +1096,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.bs` `.sfc` `.smc` `.zip` `.7z`
 - Bios: `BS-X.bin`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Nintendo - Super Game Boy** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292984-db24944a-ea67-45ab-a032-72a7dedd3f08.png" align="right" width="240">
 
@@ -754,7 +1111,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `sgb_bios.bin`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Sega - 32X** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292997-5f882455-f6b0-448d-9223-330149de4120.png" align="right" width="240">
 
@@ -764,7 +1127,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.32x` `.7z` `.bin` `.md` `.smd` `.zip`
 - Bios: None
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **Sega CD** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293014-3e96ba89-328f-4022-bd7e-31c09d613f90.png" align="right" width="240">
 
@@ -774,6 +1143,10 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.chd` `.bin/.cue` `.iso`
 - Bios: `bios_CD_U.bin`, `bios_CD_E.bin`, `bios_CD_J.bin`
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
 ## Miscellaneous
@@ -781,6 +1154,8 @@ Arcade roms in general do not play well with save states (some will work but the
 ![Miscellaneous](https://user-images.githubusercontent.com/98862735/188297284-06920728-6a26-414f-832c-2a8f196576e4.png)
 
 ### **ASCII Corporation / Microsoft - MSX** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293033-01d4c7e1-cf05-408a-8f2d-a29497c07064.png" align="right" width="240">
 
@@ -792,7 +1167,13 @@ Arcade roms in general do not play well with save states (some will work but the
 > **Notes**  
 > The blueMSX core requires the `Databases` and `Machines` folders from a full installation of blueMSX ([more info here](https://docs.libretro.com/library/bluemsx/#bios)) to be placed inside the `BIOS` folder.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### EasyRPG ⚠
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/98862735/188295278-e935e370-b071-4620-aef2-ddc0c0c061f1.png" align="right" width="240">
 
@@ -803,7 +1184,13 @@ Arcade roms in general do not play well with save states (some will work but the
 > **Notes**  
 > Games must have a `RPG_RT.ini` and `RPG_RT.ldb` inside their respective folders.
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### OpenBOR ⚠
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/98862735/188295257-e46fac49-aae5-4ccf-af6e-e3015ca15d05.png" align="right" width="240">
 
@@ -812,7 +1199,13 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.pak`
 - Bios: None
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **Pico-8** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293050-691f7376-544e-4275-a612-bb042576dbe3.png" align="right" width="240">
 
@@ -825,14 +1218,22 @@ Arcade roms in general do not play well with save states (some will work but the
 > This emulator does not support save states.
 > Check out the [Pico-8 overview video](https://www.youtube.com/watch?v=ZGd5vmwnAPA) by *RetroBreeze*.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### **ScummVM** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293068-a2814bb4-6c1a-4097-98a7-5a3a8e3af279.png" align="right" width="240">
 
 - Emulator: **lr-scummvm**
 - Rom Folder: `SCUMMVM`
 - Extensions: `.scummvm`
-> **Notes**  
+
+> **Notes**
+> 
 > For each ScummVM game folder you need to create a `scummvm` file with the same name (just add the `.scummvm` extension), and place it in the root of the rom folder (`Roms/SCUMMVM`). The file must contain the game's "short name" which can be found here: <https://www.scummvm.org/compatibility/2.1.1/>. (This requires Onion V4 and an updated ScummVM package - done via Package Manager).
 >
 > **Example**  
@@ -844,12 +1245,24 @@ Arcade roms in general do not play well with save states (some will work but the
 > Sourcing `.sou` audio files can resolve this and are strongly recommended for the maximum compatibility.  
 > Audio files in the `.sof` format are known to cause issues, your experience with other formats may vary.
 
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+
 ### SquirrelJME ⚠
+
+<table><td>
 
 - Emulator: squirreljme_libretro
 - Note: This core is still under development and not yet capable of running games. You can follow the [developer on reddit](https://www.reddit.com/r/SquirrelJME/)
 
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
+
+
 ### **TIC-80** ✔
+
+<table><td>
 
 <img src="https://user-images.githubusercontent.com/44569252/188293085-b0a1c5a9-ee58-4334-ae39-dfc128d9a9da.png" align="right" width="90">
 
@@ -857,6 +1270,10 @@ Arcade roms in general do not play well with save states (some will work but the
 - Rom Folder: `TIC`
 - Extensions: `.tic`
 - Bios: None
+
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
 
 <p align="right"><sup><a href="#page-top">Back to top</a></sup></p>
 
