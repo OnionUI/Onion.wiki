@@ -12,10 +12,11 @@
 
 ### Contributors
 - **jimgray** - *the original creator of Onion, without him the Onion community wouldn't have existed!*
-- **eggs** - *His retroarch port and tools are incredible. We are so gifted to have him working on this handheld.*
+- **eggs** - *His retroarch port and tools are incredible. We are so gifted to have him working on this handheld*
 - **[Shaun Inman](http://shauninman.com/)** - *Inspiration and Commander port*
 - **[Introkun](https://github.com/introkun)** - *Improving apps (Clock, infoPanel/Screenshot Viewer), various optimisations, debugging & code reviews*
-- **DJM** - *For his awesome work and insights on the emulators settings and cores.*
+- **[StupidHoroscope](https://github.com/StupidHoroscope)** - *For his excellent build of ScummVM and ports/engines such as NBlood, Rednukem & PCExhumed*
+- **DJM** - *For his awesome work and insights on the emulators settings and cores*
 - **[PixelShift](https://discord.com/users/725161245048832003)** - *Endless aesthetic and invaluable input (and wiki teamwork)*
 - **StubbornPixel** - *Lightbox photos and shoutouts: https://brbgaming.simplecast.com/*
 - **e1000** - *Newly compiled cores for most systems*
