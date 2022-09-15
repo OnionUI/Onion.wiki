@@ -183,3 +183,5 @@ Simply copy this folder when you want to backup your data.
 <p>&nbsp;</p>
 
 <p align="right"><sub><i>Icons by <a href="https://icons8.com" target="_blank">Icons8</a></i></sub></p>
+
+<p align="right">&nbsp;<br/>Next up: [[Frequently Asked Questions (FAQ)]]<br/>&nbsp;</p>
