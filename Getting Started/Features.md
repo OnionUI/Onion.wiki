@@ -18,6 +18,9 @@
 
 <p>&nbsp;</p>
 
+<details>
+<summary>Table of Contents</summary>
+
 - [Global Shortcuts](#global-shortcuts)
 - [GameSwitcher](#gameswitcher)
 - [Package Manager](#package-manager)
@@ -29,6 +32,8 @@
 - [Guest Mode](#guest-mode)
 - [Personal files gathered in one place](#personal-files-gathered-in-one-place)
 - [MainUI improvements](#mainui-improvements)
+
+</details>
 
 <p>&nbsp;</p>
 
