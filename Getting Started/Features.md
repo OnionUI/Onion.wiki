@@ -75,7 +75,7 @@ It also allows you to quickly change games and many other features:
   - *Solution:* Go into each system you want included in the search.
 
 **Filter**
-- *Filter* is available via `Package Manager` › `Apps`, installing it will add the following shortcuts at the bottom of each game list.
+- *Filter* is available via `Package Manager` › `Apps`, installing it will add the following shortcuts at the bottom of each game list:
   - **Filter:** Will prompt you to enter a keyword for filtering the selected game list.
   - **Refresh roms:** Will refresh roms only for the selected game list.
 - *Note: If you're using a `miyoogamelist.xml` you will need to add an entry for `~Filter.miyoocmd` and `~Refresh roms.miyoocmd`.*
