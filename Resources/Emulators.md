@@ -101,13 +101,25 @@
 
 <h2>Important Information</h2>
 
-**Verified systems** are marked with ✔  
-> These are found in the "Verified" section of Package Manager, and will be installed in the `Games` tab.
+### **Verified systems** are marked with ✔
 
-**Experimental systems** are marked with ⚠  
-> These are found in the "Expert" section of Package Manager and will be installed in the `Expert` tab (hidden by default). The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` › `Tweaks` › `User interface` › `Show expert mode`.
->
+<table><td><br/>
+
+These are found in the "Verified" section of Package Manager, and will be installed in the `Games` tab.
+
+<img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+
+### **Experimental systems** are marked with ⚠
+
+<table><td><br/>
+
+These are found in the "Expert" section of Package Manager and will be installed in the `Expert` tab (hidden by default). The `Expert` tab can be accessed by installing the `Expert` shortcut or by enabling it via `Apps` › `Tweaks` › `User interface` › `Show expert mode`.
+
 > **Note:** These may require additional learning, files and configuration by the user to get working. Some may have performance or compatibility issues, please research and refer to the libretro core documentation.
+
+<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
+</td></table>
 
 * Bios files are essential for some systems, should be named exactly as stated and placed in `/BIOS` unless otherwise stated in the systems notes. Bios file names and extensions are case sensitive!
 * The roms on the included Miyoo Mini SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
