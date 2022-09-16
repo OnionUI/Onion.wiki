@@ -986,7 +986,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
-<img src="https://user-images.githubusercontent.com/98862735/190536785-400df06d-2928-461d-8c90-870b5eebc0d0.png.png" align="right" width="260">
+<img src="https://user-images.githubusercontent.com/98862735/190536785-400df06d-2928-461d-8c90-870b5eebc0d0.png" align="right" width="240">
 
 - Emulator: **lr-pokemini**
 - Rom Folder: `POKE`
