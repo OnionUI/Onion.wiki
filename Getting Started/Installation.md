@@ -7,7 +7,7 @@
 - **Important:** The April 2022 firmware from Miyoo (version `202204******`) is needed for Onion v3.10 and above.
 - You can check your current version in `Settings` › `Device Info` › `Version`.
   - *Most devices produced after July 2022 will already have the latest firmware.*
-- ***Info:** The firmware is the backend part of the OS, which lives inside your device. Onion on the other hand is a frontend that will stay fresh on your SD card.*
+  > ***Info:** The firmware is the backend part of the OS, which lives inside your device. Onion on the other hand is a frontend that will stay fresh on your SD card.*
 
 <table align="center"><tr><td>
 <img src="https://user-images.githubusercontent.com/44569252/189426364-9984efe1-08f1-4c85-94aa-d48546ca0c45.png" width="40">
@@ -33,10 +33,10 @@ like installing an older version of Onion or MiniUI.
 
 ### Step 1: Preparing the SD card (only necessary for first use)
 - Stick to using SD cards from reputable brands (e.g. SanDisk or Samsung).
-  - *The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.*
+  > *The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.*
 - Format your SD card as `FAT32`
-  - **Note:** This is not the same format as `exFAT`.
-  - If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
+  > **Note:** This is not the same format as `exFAT`.
+  > If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy everything to your SD card.
@@ -73,8 +73,9 @@ delete any non-working save states after upgrading.
 - If you've already got Onion installed, you'll get prompted with 3 choices:
   - **Update (keep settings):** This will update Onion, RetroArch, emulators, and apps.
   - **Reinstall (reset settings):** Will install everything as above, but will additionally reset all settings.
-  - **Update OS/RetroArch only:** Only update Onion system files and RetroArch (**keeping all old emulators, apps, and configs untouched**).
-- *Note: If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
+  - **Update OS/RetroArch only:** Only update Onion system files and RetroArch.
+    > ***Emulators, apps, and configs will stay untouched.** This can possibly yield some incompatibilities, depending on which version you're upgrading from.*
+- ***Note:** If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
 - When the installation is done, press any button and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
