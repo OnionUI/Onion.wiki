@@ -278,7 +278,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
-<img src="https://user-images.githubusercontent.com/44569252/190528025-3a04027b-dc7f-4cea-acbb-602002ed4099.png" align="right" width="180">
+<img src="https://user-images.githubusercontent.com/98862735/190533717-0031945c-eb8b-4aa8-871f-3838de42e562.png" align="right" width="180">
 
 - Emulator: **lr-crocods**
 - Rom Folder: `CPC`
@@ -503,6 +503,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
+<img src="https://user-images.githubusercontent.com/98862735/190532224-87f7dc15-e0df-4d6e-9c3f-8fa8b836e8d4.png" align="right" width="240">
+
 - Emulator: **lr-freeintv**
 - Rom Folder: `INTELLIVISION`
 - Extensions: `.bin` `.int` `.zip` `.7z`
@@ -669,6 +671,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
+<img src="https://user-images.githubusercontent.com/98862735/190532381-8df47ac6-7f5c-4a70-b943-a4c87e485e82.png" align="right" width="240">
+
 - Emulator: **lr-o2em**
 - Rom Folder: `VIDEOPAC`
 - Extensions: `.bin` `.zip` `.7z`
@@ -730,6 +734,9 @@ Arcade roms in general do not play well with save states (some will work but the
 ### **Sega - SG 1000** ✔
 
 <table><td><br/>
+
+<img src="https://user-images.githubusercontent.com/98862735/190533057-937cc002-dfe9-44bc-a8e8-7da8fe46fe12.png" align="right" width="240">
+
 
 - Emulator: **Gearsystem**
 - Rom Folder: `SEGASGONE`
@@ -825,6 +832,8 @@ Arcade roms in general do not play well with save states (some will work but the
 ### **SNK - Neo Geo CD** ✔
 
 <table><td><br/>
+
+<img src="https://user-images.githubusercontent.com/98862735/190532551-7b1c2f3e-9d48-4dd9-8ccb-2b10cfb6ce26.png" align="right" width="240">
 
 - Emulator: **lr-neocd**
 - Rom Folder: `NEOCD`
