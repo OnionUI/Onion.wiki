@@ -204,7 +204,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
-<img src="https://user-images.githubusercontent.com/44569252/188292449-37024b90-1ff6-4c52-8770-33ca7ba941b7.png" align="right" width="240">
+<img src="https://user-images.githubusercontent.com/98862735/190531524-bdbbde6d-2209-4bc5-afde-314041186468.png" align="right" width="240">
 
 - Alias: *CPS-1*
 - Emulator: **fbalpha2012_cps1_libretro**
@@ -222,6 +222,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
+<img src="https://user-images.githubusercontent.com/98862735/190531654-26fb22b4-27d1-4096-b607-55eb4b2d9797.png" align="right" width="240">
+
 - Alias: *CPS-2*
 - Emulator: **fbalpha2012_cps2_libretro**
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
@@ -237,6 +239,8 @@ Arcade roms in general do not play well with save states (some will work but the
 ### **Capcom - CP System III** ✔
 
 <table><td><br/>
+
+<img src="https://user-images.githubusercontent.com/98862735/190531748-f97734d3-96d2-45be-bf65-851bce509b77.png" align="right" width="240">
 
 - Alias: *CPS-3*
 - Emulator: **fbalpha2012_cps3_libretro**
