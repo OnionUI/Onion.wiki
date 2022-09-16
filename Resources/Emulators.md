@@ -1190,6 +1190,10 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.chd` `.bin/.cue` `.iso`
 - Bios: `bios_CD_U.bin`, `bios_CD_E.bin`, `bios_CD_J.bin`
 
+> **Notes**  
+> You can find a video tutorial by RetroBreeze [here](https://www.youtube.com/watch?v=mSuJHu43LB0)  
+> Review the [official core documentation](https://docs.libretro.com/library/picodrive/) for more information about this emulator.  
+
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
 
