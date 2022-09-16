@@ -790,6 +790,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 ### Sinclair - ZX-81 ⚠
 
+<table><td><br/>
+
 - Emulator: lr-81
 - Rom Folder: `ZXEIGHTYONE`
 - Extensions: `.p` `.tzx` `.zip`
@@ -984,7 +986,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
-<img src="https://user-images.githubusercontent.com/98862735/190534908-603b999c-2dc4-4114-909e-0154ecda88a5.png" align="right" width="260">
+<img src="https://user-images.githubusercontent.com/98862735/190536785-400df06d-2928-461d-8c90-870b5eebc0d0.png.png" align="right" width="260">
 
 - Emulator: **lr-pokemini**
 - Rom Folder: `POKE`
@@ -1102,6 +1104,8 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
+<img src="https://user-images.githubusercontent.com/98862735/190537560-2028c37f-3631-49fd-93c4-c83ea088fad7.png" align="right" width="240">
+
 - Alias: *PC Engine CD*
 - Emulator: **lr-mednafen-pce-fast**
 - Rom Folder: `PCECD`
@@ -1115,6 +1119,8 @@ Arcade roms in general do not play well with save states (some will work but the
 ### **Nintendo - Family Computer Disk System** ✔
 
 <table><td><br/>
+
+<img src="https://user-images.githubusercontent.com/98862735/190536969-513ff538-d926-4046-9d79-1754236190f8.png" align="right" width="240">
 
 - Alias: *Famicom Disk System*
 - Emulator: **lr-fceumm**
@@ -1216,8 +1222,6 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
-<img src="https://user-images.githubusercontent.com/98862735/188295278-e935e370-b071-4620-aef2-ddc0c0c061f1.png" align="right" width="240">
-
 - Emulator: lr-easyrpg
 - Rom Folder: `EASYRPG`
 - Extensions: `.easyrpg`
@@ -1232,8 +1236,6 @@ Arcade roms in general do not play well with save states (some will work but the
 ### OpenBOR ⚠
 
 <table><td><br/>
-
-<img src="https://user-images.githubusercontent.com/98862735/188295257-e46fac49-aae5-4ccf-af6e-e3015ca15d05.png" align="right" width="240">
 
 - Emulator: OpenBOR Standalone
 - Rom Folder: `RApp/OpenBOR/paks`
