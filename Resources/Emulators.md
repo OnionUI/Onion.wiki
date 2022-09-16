@@ -811,11 +811,11 @@ Arcade roms in general do not play well with save states (some will work but the
 
 <table><td><br/>
 
-<img src="https://user-images.githubusercontent.com/44569252/188292808-3addb46b-9939-4461-bc17-c7323911900f.png" align="right" width="240">
+<img src="https://user-images.githubusercontent.com/44569252/188292808-3addb46b-9939-4461-bc17-c7323911900f.png" align="right" width="220">
 
 - Emulator: **lr_fbalpha2012_neogeo**
-- Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (search with quotes for exact match)
-- Alternative ROM Version: `"Neo-Geo Rom Collection By Ghostware"` (search with quotes for exact match)
+- Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro"` (search with quotes for exact match)
+- Alternative ROM Pack: `"Neo-Geo Rom Collection By Ghostware"` (search with quotes for exact match)
 - Rom Folder: `NEOGEO`
 - Extensions: `.zip` (must be lowercase)
 - Bios: `neogeo.zip`
