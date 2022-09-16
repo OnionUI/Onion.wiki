@@ -1,5 +1,3 @@
-![Onions5](https://user-images.githubusercontent.com/98862735/179318051-39abe99e-79eb-43da-9778-aa9b4f6d1b28.png)
-
 <p>&nbsp;</p>
 
 <p align="center">
