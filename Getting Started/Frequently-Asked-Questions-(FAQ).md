@@ -304,9 +304,18 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.
+- Launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.  
+- Press <kbd>B</kbd> to go back one level.  
+- Go to `Setting` › `Saving` › `Load State Automatically` (and turn it off).  
+- Press <kbd>B</kbd> twice to go back to the main menu.  
+- Then go to `Quick Menu` › `Overrides` and select one of the following:  
+      - `Save Game Overrides` - for just this game.  
+      - `Save Core Overrides` - for everything the core plays.  
+      - `Save Content Overrides` - for everything in the same Rom folder.  
 
-Then press <kbd>B</kbd> to go back one level. Go to `Setting` › `Saving` › `Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu` › `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+> Notes:  
+> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
+> For more information regarding RetroArch overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
