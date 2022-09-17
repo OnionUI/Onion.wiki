@@ -341,11 +341,11 @@ It will not take much space in your SD. Even if your save slot number is high, R
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.  
-Press <kbd>B</kbd> to go back one level in the RA menu and the select `Settings` › `Video` › `Scaling`  
-Here you can toggle:
-- `Integer Scale` - show the game in its original resolution (scale only in whole pixels).
-- `Keep Aspect Ratio` - **enabled:** fit to screen, **disabled:** stretch.
+- Launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu.  
+- Press <kbd>B</kbd> to go back one level in the RA menu and select `Settings` › `Video` › `Scaling`   
+- Here you can toggle:  
+      - `Integer Scale` - show the game in its original resolution (scale only in whole pixels).  
+      - `Keep Aspect Ratio` - **enabled:** fit to screen, **disabled:** stretch.  
 
 > Notes:  
 > You will need to save overrides to commit this change, see 'How do I save RetroArch settings?' below for instructions.
@@ -364,13 +364,16 @@ Here you can toggle:
 
 When you make changes in RetroArch you must apply these using "Overrides" for them to take effect. 
 
-To do this, launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu. 
+- Launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu. 
+- Make your desired changes.
+- Then go to `Quick Menu` › `Overrides` and select one of the following:  
+      - `Save Game Overrides` - for just this game.  
+      - `Save Core Overrides` - for everything the core plays.  
+      - `Save Content Overrides` - for everything in the same Rom folder.  
 
-Then, after making your changes, go to `Quick Menu` › `Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
-
-> Notes:
+> Notes:  
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
-> For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
+> For more information regarding RetroArch overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -384,8 +387,12 @@ Then, after making your changes, go to `Quick Menu` › `Overrides` and save eit
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-If you have broken your global configuration you must avoid resetting in RA itself as this will restore out of the box RA defaults that will break Onion functionality. Instead, go to your Apps section and open `Tweaks`. Here you should go to `Advanced` › `Reset Settings...` › `Reset RetroArch main configuration`
+Resetting your global configuration from within RA itself will break Onion functionality as this restores 'out of the box' RA defaults. Instead:
+ 
+- Go to your Apps section and open `Tweaks`. 
+- Scroll to `Advanced`  and choose `Reset Settings...` › `Reset RetroArch main configuration`
 
+> Notes:  
 > You should always in the first instance, save your changes to Retroarch settings as "Overrides" rather than saving changes to the main (global) configuration (see other questions in this FAQ re saving RetroArch settings).
 > This will make it far easier to revert a change by deleting the overrides from within the RA `Overrides` menu.  
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
@@ -408,8 +415,9 @@ To do this, launch a game from the system to want to change.
 - Confirm your selection with <kbd>A</kbd>.
 - The changes are saved automatically, just go back two levels and choose `Resume`.
 
-> Note:  
-> This only works for certain systems (e.g. GB, GBC, GBA, etc.), and you have to hold the button to fast forward, whereas the global shortcut <kbd>MENU</kbd>+<kbd>R</kbd> is "press to toggle".
+> Notes:  
+> This only works for certain systems (e.g. GB, GBC, GBA, etc.), and you have to hold the button to fast forward, whereas the global shortcut <kbd>MENU</kbd>+<kbd>R</kbd> is "press to toggle".  
+> For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
 
 <p align="center"><img src="https://user-images.githubusercontent.com/44569252/189953701-265409db-d081-4c3b-bfc1-fb051af70f08.png" width="320px"></p>
 
@@ -441,8 +449,9 @@ To do this, launch a game from the system to want to change.
       - `Save Core Remap File` - for everything the core plays.
       - `Save Content Remap File` - for everything in the same Rom folder.
 
-> Note:
-> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems.
+> Notes:  
+> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems.  
+> For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
