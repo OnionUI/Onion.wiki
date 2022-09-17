@@ -1261,10 +1261,14 @@ Arcade roms in general do not play well with save states (some will work but the
 - Rom Folder: `PICO`
 - Extensions: `.p8` `.png`
 - Bios: None
+
 > **Notes**  
-> Compatibility is not perfect but many games will play and this is improving. 
-> This emulator does not support save states.
-> Check out the [Pico-8 overview video](https://www.youtube.com/watch?v=ZGd5vmwnAPA) by *RetroBreeze*.
+> - Many games will play fine, compatibility is not perfect but is improving.   
+> - This emulator does not currently support in-game saves or save states.  
+> - For multi-cart games (such as `POOM`), place all 'cart' game files in `Roms/PICO` (you may use subfolders, i.e. `Roms/PICO/POOM`) and launch the game from the first file (i.e. `poom_0.p8`).  
+> - To download games from [lexofile.com](https://www.lexaloffle.com/bbs/?cat=7#sub=2&mode=carts&orderby=featured), right-click the <img src="https://user-images.githubusercontent.com/98862735/190835494-ec611ceb-5ec1-4b96-924d-7ec969fc83e1.png"  align="center"  width="52"> 
+button in the bottom left corner of the play window and choose ‘save link as’.  
+> - Check out the [Pico-8 overview video](https://www.youtube.com/watch?v=ZGd5vmwnAPA) by *RetroBreeze*.
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -1281,7 +1285,6 @@ Arcade roms in general do not play well with save states (some will work but the
 - Extensions: `.scummvm`
 
 > **Notes**
-> 
 > For each ScummVM game folder you need to create a `scummvm` file with the same name (just add the `.scummvm` extension), and place it in the root of the rom folder (`Roms/SCUMMVM`). The file must contain the game's "short name" which can be found here: <https://www.scummvm.org/compatibility/2.1.1/>. (This requires Onion V4 and an updated ScummVM package - done via Package Manager).
 >
 > **Example**  
@@ -1289,9 +1292,7 @@ Arcade roms in general do not play well with save states (some will work but the
 > ScummVM file: `Roms/SCUMMVM/The Secret of Monkey Island.scummvm`, contents: `monkey`
 >
 > **Audio Troubleshooting**  
-> Audio issues (such as missing speech or dropping out) can be caused by the file format and compression.   
-> Sourcing `.sou` audio files can resolve this and are strongly recommended for the maximum compatibility.  
-> Audio files in the `.sof` format are known to cause issues, your experience with other formats may vary.
+> We recommend sourcing original `.sou` audio files for `Full Throttle`, `The Dig` and `The Curse of Monkey Island` to avoid audio issues (such as missing speech or dropping out).  
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
