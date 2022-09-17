@@ -21,7 +21,7 @@ This utility will modify your firmware, there is a (very low) risk of bricking y
 
 <p>&nbsp;</p>
 
-## Video Player (ffplay v1.1)
+## Video Player (ffplay)
 
 <sup>by BoboTraX</sup>
 
