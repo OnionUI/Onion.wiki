@@ -329,9 +329,10 @@ Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-Onion enables a feature that retains your old save states.   
-So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
-It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
+Onion enables a feature that retains your old save states.    
+In case of manipulation error, file corruption, or simply because you want to return to an earlier Save Sate, it is possible to go back in time to select an earlier save state.  
+   
+This will not take much space in your SD. Even if your save slot number is high, RetroArch will only retain the last 10 Save State files.
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
