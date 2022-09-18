@@ -333,12 +333,14 @@ Onion enables a feature that retains your old Save States.
   
 In case of manipulation error, file corruption, or simply because you want to return to an earlier section of the game, it is possible to go back in time to select an earlier Save State. This takes up very little space on your SD as even if your Save State slot number is high, RetroArch will only retain the last 10 files.  
 
-To manage you current Save State slot:  
+To manage your current Save State slot:  
 
 - Launch the game and press <kbd>MENU</kbd>+<kbd>SELECT</kbd> to go into the RetroArch menu. 
-- Go to `Save States > State Slot` and change the slot number with <kbd>Dpad Left</kbd> or <kbd>Dpad Right</kbd>  
-  (Tip: Pressing <kbd>Y</kbd> here will show a full screen image capture for the Save State)
-   
+- Go to `Save States` > `State Slot` and change the slot number with <kbd>Dpad Left</kbd> or <kbd>Dpad Right</kbd>  
+  (Tip: Pressing <kbd>Y</kbd> here will show a full screen image capture for the Save State) 
+- You can alternatively manage the slot number 'in-game' by pressing <kbd>MENU</kbd>+<kbd>Dpad Left</kbd> or <kbd>MENU</kbd>+<kbd>Dpad Right</kbd> and then pressing either:  
+   - <kbd>MENU</kbd>+<kbd>L2</kbd> to load from the slot you selected  
+   - <kbd>MENU</kbd>+<kbd>R2</kbd> to save to (and overwrite) the slot you selected  
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
