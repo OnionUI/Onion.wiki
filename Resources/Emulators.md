@@ -693,7 +693,7 @@ Arcade roms in general do not play well with save states (some will work but the
 
 - Alias: *Mega Drive*
 - Emulator: **lr-picodrive**, lr-genesis\_plus\_gx
-- Rom Folder: `MD`, `MDHACKS`
+- Rom Folder: `MD`
 - Extensions: `.68k` `.mdx` `.md` `.sgd` `.smd` `.gen` `.bin` `.zip` `.7z`
 - Bios: `bios_MD.bin` (optional)
 
@@ -945,7 +945,7 @@ Arcade roms in general do not play well with save states (some will work but the
 <img src="https://user-images.githubusercontent.com/44569252/188292860-7a8d651b-77f7-4b91-bc63-528cdf8580e8.png" align="right" width="240">
 
 - Emulator: **lr-gambatte**, lr-gearboy, lr-tgbdual
-- Rom Folder: `GB`, `GBHACKS`
+- Rom Folder: `GB`
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gb_bios.bin` (optional)
 
@@ -960,7 +960,7 @@ Arcade roms in general do not play well with save states (some will work but the
 <img src="https://user-images.githubusercontent.com/44569252/188292863-3858a9b9-b26b-418f-9256-7ed41d3dcee6.png" align="right" width="320">
 
 - Emulator: **lr-gpsp**, lr-mgba, lr-meteor, lr-mednafen-gba, lr-vba\_next
-- Rom Folder: `GBA`, `GBAHACKS`
+- Rom Folder: `GBA`
 - Extensions: `.bin` `.gba` `.zip` `.7z`
 - Bios: `gba_bios.bin` (required for lr-gpsp, optional for other cores), `gb_bios.bin` (optional), `gbc_bios.bin` (optional), `sgb_bios.bin` (optional)
 
@@ -975,7 +975,7 @@ Arcade roms in general do not play well with save states (some will work but the
 <img src="https://user-images.githubusercontent.com/44569252/188292875-63b0a423-1268-46c3-87ed-d5829fffe9df.png" align="right" width="320">
 
 - Emulator: **lr-gambatte**, lr-gearboy, lr-tgbdual
-- Rom Folder: `GBC`, `GBHACKS`
+- Rom Folder: `GBC`
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gbc_bios.bin` (optional)
 
