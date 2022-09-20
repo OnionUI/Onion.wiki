@@ -197,7 +197,7 @@ If you experience slower (or faster) gameplay than usual for some games followin
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onions auto-resume feature can mean you returning to this same black screen on each boot. 
+If you launched a rom or a file that is incompatible with the core, it can cause a black screen. Onion's auto-resume feature can mean you returning to this same black screen on each boot. 
 
 You can hold down <kbd>POWER</kbd> for 10+ seconds to break out of this behaviour and return you to MainUI
 
