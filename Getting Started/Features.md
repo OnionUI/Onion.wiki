@@ -211,8 +211,6 @@ Simply copy this folder when you want to backup your data.
   <sup>Credit: JMARoeder</sup>
 - Updated PICO emulator to Fake08 standalone  
   <sup>Credit: Supergrom</sup>
-- Updated screenshot tool to v4  
-  <sup>Credit: Eggs</sup>
 - Support for game system icon packs   
   > Drag and drop custom icons into the `Icons` folder at the root of your SD
 - Boxart moved to `/Roms/[SYSTEM]/Imgs` for easier scraping
