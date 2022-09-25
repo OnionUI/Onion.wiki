@@ -129,8 +129,8 @@ These are found in the "Expert" section of Package Manager and will be installed
 
 * The roms on the included Miyoo Mini SD Card are a mixed bag which can lead to incompatibility with some emulators. It is highly recommended to source your own roms to get the most out of the device.
 * Rom folder names are case sensitive and differ in Onion vs the Stock Miyoo SD Card, copy your roms from system to system if coming from stock (copying the ‘Roms’ folder wholesale from the Miyoo SD card will not work).
-* Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). Subfolders are not compatible with miyoogamelist.xml. Folders with apostrophe (`'`) in the name are not recognised.
-* Roms with a dollar sign (`$`) i.e. 'WarioWare, Inc. Mega Micro Game$' are not recognised, rename them.
+* Subfolders can be used inside your rom folders but ONLY one level deep (i.e. `Roms/GB/Hacks`). Subfolders are not compatible with miyoogamelist.xml. 
+* Roms (and folders) with a dollar sign (`$`) or apostrophe (`'`) are not supported, rename them.
 * If you add new roms to a system, highlight the system in the Games tab and press <kbd>SELECT</kbd> › `Refresh all roms`. 
 * To add a game to your Favorites list, highlight the game in the game list and press <kbd>SELECT</kbd> › `Add to favorites`.
 
