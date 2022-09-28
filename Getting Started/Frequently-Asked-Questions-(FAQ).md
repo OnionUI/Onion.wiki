@@ -168,7 +168,7 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 There can be a few reasons why you may find a specific system does not launch games after installing Onion:  
 * If you have added games post installation, you may need to update your rom caches, from the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
 * Ensure you are using supported rom extensions and that both your rom folder and Bios file(s) are named exactly as detailed in our [Emulators Section](https://github.com/OnionUI/Onion/wiki/Emulators).  
-* Save states can, on occasion, be incompatible between core versions/updates. Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
+* Save states can, on occasion, be incompatible between core versions/updates. Delete the `Saves/CurrentProfile/states/[system]` folder for the given system.
 * If none of the above points have resolved your issue, it is recommended to source and test with alternative roms (those that come with the Mini are of very poor quality). 
 
 > Notes:  
