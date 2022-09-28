@@ -165,9 +165,10 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-You may need to update your rom caches: From the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
-
-Another reason for this issue can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
+There can be a few reasons why you may find a system does not launch games after installing Onion:  
+* Ensure you are using supported rom extensions and that your rom folder and Bios file(s) are named exactly as detailed in our [Emulators Section](https://github.com/OnionUI/Onion/wiki/Emulators). Rom folder and Bios filenames are case sensitive. 
+* You may need to update your rom caches, from the `Games` tab press the <kbd>SELECT</kbd> button to open the context menu and choose the `Refresh all roms` option.
+* Another reason can also be incompatible save states: Delete the `Saves/CurrentProfile/saves/[system]` folder for the given system.
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
