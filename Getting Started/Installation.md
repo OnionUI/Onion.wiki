@@ -41,10 +41,10 @@ like installing an older version of Onion or MiniUI.
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy everything to your SD card.
 - The installation will begin when you boot up your Miyoo Mini.
-- When the installation is done, press any button and the device will turn off.
+- When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
 ### Step 3: Copy over your bios and rom files
-- Copy your bios files into the `BIOS` folder (from `\RetroArch\.retroarch\system` on the Miyoo SD Card).  
+- Copy your bios files into the `BIOS` folder (from `RetroArch/.retroarch/system` on the Miyoo SD Card).  
 - Copy your roms into their respective folder in `Roms` (see the *[[Emulators]]* page for more information).  
 - Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card.  
 
@@ -77,7 +77,7 @@ delete any non-working save states after upgrading.
   - **Update OS/RetroArch only:** Only update Onion system files and RetroArch.
     > ***Emulators, apps, and configs will stay untouched.** This can possibly yield some incompatibilities, depending on which version you're upgrading from.*
 - ***Note:** If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
-- When the installation is done, press any button and the device will turn off.
+- When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
 - If they're not already in place, make sure to put your bios files in the `BIOS` folder and roms in their respective subfolder inside the `Roms` folder (see the *[[Emulators]]* page for more information, here you'll find the [Rom Folders](https://github.com/OnionUI/Onion/wiki/Emulators#rom-folders---quick-reference) table).
