@@ -21,6 +21,6 @@ In case of problems (file corruption, etc) check this folder, and find the file 
 
 ## Combining different systems/cores
 
-[Read here](Advanced/Combining%20different%20systems%20or%20cores.md)
+[Read here](Combining-different-systems-or-cores)
 
 <p>&nbsp;</p>
