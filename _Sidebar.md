@@ -1,3 +1,5 @@
+[Home](/OnionUI/Onion/wiki)
+
 # Getting Started
 - [[Installation]]
 - [[Features]]
