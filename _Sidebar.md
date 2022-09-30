@@ -4,6 +4,7 @@
   - [[Global shortcuts]]
 - [[Frequently Asked Questions (FAQ)]]
 - [[Advanced]]
+  - [[Combining different systems or cores]]
 
 # Resources
 - [[Emulators]]
