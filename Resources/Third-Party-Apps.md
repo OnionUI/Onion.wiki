@@ -113,9 +113,9 @@ If you don't see your videos think to refresh the list with the key <kbd>SELECT<
 </table>
 
 ### How to force 16:9 startup :
-Rename the file Emu/ffplay/bin/ffplay to Emu/ffplay/bin/ffplay_4_3<br/>
+Rename the file `Emu/ffplay/bin/ffplay` to `Emu/ffplay/bin/ffplay_4_3`<br/>
 Then<br/>
-Rename the file Emu/ffplay/bin/ffplay_16_9 to Emu/ffplay/bin/ffplay<br/>
+Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
 
 <p>&nbsp;</p>
 
