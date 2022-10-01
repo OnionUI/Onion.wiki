@@ -12,7 +12,12 @@
 
 # Resources
 - [[Emulators]]
+  - [Arcade systems](Emulators#arcade-systems)
+  - [Consoles and PC systems](Emulators#consoles-and-pc-systems)
   - [Handheld systems](Emulators#handheld-systems)
+  - [Add-ons and peripherals](Emulators#add-ons-and-peripherals)
+  - [Miscellaneous](Emulators#miscellaneous)
+  - [Rom folders - Quick reference](Emulators#rom-folders---quick-reference)
 - [[Ports collection]]
 - [[Third-party apps]]
 - [[Theme design]]
