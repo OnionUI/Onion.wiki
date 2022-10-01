@@ -40,11 +40,11 @@ Many formats are supported, after a few tests a little everything below 1080p is
 A new `Videos` item is now available in `Games` your videos will be accessible there.<br/>
 You can delete a video with the <kbd>SELECT</kbd> key and click on `Delete`.<br/>
 If you don't see your videos think to refresh the list with the key <kbd>SELECT</kbd> on the `Videos` item as for the `ROMS`.
-<p>&nbsp;</p>
+
 <table align="center">
 <thead>
 <tr>
-<th>Buttons</th>
+<th>Button</th>
 <th>Action</th>
 </tr>
 </thead>
