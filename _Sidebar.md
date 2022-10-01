@@ -12,6 +12,7 @@
 
 # Resources
 - [[Emulators]]
+  - [Handheld systems](Emulators#handheld-systems)
 - [[Ports collection]]
 - [[Third-party apps]]
 - [[Theme design]]
