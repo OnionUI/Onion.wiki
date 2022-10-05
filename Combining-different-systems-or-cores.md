@@ -28,7 +28,7 @@ Below is the first method of choosing a core for the rom you want to launch. It'
 # Select core based on file extension
 case `echo "$(basename "$1")" | awk -F. '{print tolower($NF)}'` in
     iso|cue|img|mdf|pbp|toc|cbn|m3u|ccd|chd)
-        core="pcsx_rearmed"
+        core="pcsx_rearmed_libretro.so"
         ;;
     sfc|smc)
         core="mednafen_supafaust_libretro.so"
