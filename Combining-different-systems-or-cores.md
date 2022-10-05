@@ -4,7 +4,8 @@
 
 Below is an example `launch.sh` script for combining different systems or cores inside on Emu/Roms folder. To get started you can copy any of the subfolders inside `Emu`, as long as it contains a `launch.sh` and `config.json` file. To set the name of the emu, edit the label inside `config.json`. You also need to make sure the rom and image paths are pointing to the right folder in `Roms`.
 
-- You can download the files used in this example here: [combined-systems-example.zip](https://github.com/OnionUI/Onion/files/9717818/combined-systems-example.zip)
+You can download the files used in this example here:  
+> [combined-systems-example.zip](https://github.com/OnionUI/Onion/files/9717818/combined-systems-example.zip)
 
 The example is made up of three different core selection methods, you can include one or more of them depending on your needs. To find the correct core names, you can lookup the filename in `RetroArch/.retroarch/cores`.
 
@@ -100,5 +101,8 @@ Lastly, we need to launch RetroArch with the selected core.
 cd /mnt/SDCARD/RetroArch/
 HOME=/mnt/SDCARD/RetroArch/ ./retroarch -v -L ".retroarch/cores/$core" "$1"
 ```
+
+You can download the files used in this example here:  
+> [combined-systems-example.zip](https://github.com/OnionUI/Onion/files/9717818/combined-systems-example.zip)
 
 <p>&nbsp;</p>
