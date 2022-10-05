@@ -2,16 +2,16 @@
 
 <p>&nbsp;</p>
 
-Below is an example `launch.sh` script for combining different systems or cores inside one Emu/Roms folder. To get started you can copy any of the subfolders inside `Emu`, as long as it contains a `launch.sh` and `config.json` file, or you can download the zip provided below.
-
-To set the name of the system/collection edit the label inside `config.json`, replacing `My Label` with the name you want. You also need to make sure the rom and image paths are pointing to the right folder in `Roms`. You can change the names of the folders `Emu/EXAMPLE` and `Roms/EXAMPLE`, replacing `EXAMPLE` with whatever name you want (the name shouldn't contain any spaces, preferably you should only use the characters `A-Z` or `0-9`).
-
 <table><td>
 
 Download the files used in this example:  
 - [combined-systems-example.zip](https://github.com/OnionUI/Onion/files/9717818/combined-systems-example.zip)
 
 </td></table>
+
+Below is an example `launch.sh` script for combining different systems or cores inside one Emu/Roms folder. To get started you can copy any of the subfolders inside `Emu`, as long as it contains a `launch.sh` and `config.json` file, or you can download the zip provided below.
+
+To set the name of the system/collection edit the label inside `config.json`, replacing `My Label` with the name you want. You also need to make sure the rom and image paths are pointing to the right folder in `Roms`. You can change the names of the folders `Emu/EXAMPLE` and `Roms/EXAMPLE`, replacing `EXAMPLE` with whatever name you want (the name shouldn't contain any spaces, preferably you should only use the characters `A-Z` or `0-9`).
 
 The example is made up of three different core selection methods, you can include one or more of them depending on your needs. To find the correct core names, you can lookup the filename in `RetroArch/.retroarch/cores`.
 
