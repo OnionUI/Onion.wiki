@@ -4,7 +4,11 @@
 
 Below is an example `launch.sh` script for combining different systems or cores inside on Emu/Roms folder. To get started you can copy any of the subfolders inside `Emu`, as long as it contains a `launch.sh` and `config.json` file. To set the name of the emu, edit the label inside `config.json`. You also need to make sure the rom and image paths are pointing to the right folder in `Roms`.
 
+- You can download the files used in this example here: [combined-systems-example.zip](https://github.com/OnionUI/Onion/files/9717818/combined-systems-example.zip)
+
 The example is made up of three different core selection methods, you can include one or more of them depending on your needs. To find the correct core names, you can lookup the filename in `RetroArch/.retroarch/cores`.
+
+## Step 1: Set the default core
 
 Edit the `launch.sh` to contain the following (changing out the core names and keywords to fit your specific use-case):
 
@@ -20,6 +24,8 @@ core="mednafen_supafaust_libretro.so"
 ```
 
 The `core` variable is initialized with the default core name, which will be used for unknown file extensions. Remember to either clear the `extlist` in the `config.json` file, or add all the supported extensions (be sure to add the lower- and uppercase versions).
+
+## Step 2.a: Select core based on file extension
 
 Below is the first method of choosing a core for the rom you want to launch. It's purely based on the file extension of the rom, and will only work if the cores you are choosing between use different file extensions. E.g. here we're creating a games folder that can contain PSX, SNES, and PC-Engine games.
 
@@ -41,6 +47,8 @@ case `echo "$(basename "$1")" | awk -F. '{print tolower($NF)}'` in
 esac
 ```
 
+## Step 2.b: Select core based on subfolders
+
 Another way to select cores is by checking the name of the subfolder it is in. This will solve the problem of different cores accepting the same files. In our example we can know detect which core to use for games located in different subfolders. The PlayStation core will be used for roms located in `Roms/[ROMFOLDER]/PS` or `Roms/[ROMFOLDER]/PSX`, and the SNES core will be used for the `SFC` or `SNES` subfolders, etc.
 
 `Emu/[SYSTEM]/launch.sh` *(continued)*
@@ -61,6 +69,8 @@ case `echo "$(basename "$homedir")" | awk '{print toupper($0)}'` in
 esac
 ```
 
+## Step 2.c: Select core based on keywords
+
 A third way to select a core, is to check for keywords in the filename. Below I've made a switch case that selects a core based on different abbreviations in parentheses. To add more abbreviations be sure to add `*"([ABBR])"*` with a `|` as separator.
 
 `Emu/[SYSTEM]/launch.sh` *(continued)*
@@ -80,6 +90,8 @@ case `echo "$(basename "$1")" | awk '{print toupper($0)}'` in
         ;;
 esac
 ```
+
+## Step 3: Launch RetroArch with the selected core
 
 Lastly, we need to launch RetroArch with the selected core.
 
