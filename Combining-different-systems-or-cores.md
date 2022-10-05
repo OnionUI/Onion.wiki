@@ -4,7 +4,7 @@
 
 Below is an example `launch.sh` script for combining different systems or cores inside on Emu/Roms folder. To get started you can copy any of the subfolders inside `Emu`, as long as it contains a `launch.sh` and `config.json` file. To set the name of the emu, edit the label inside `config.json`. You also need to make sure the rom and image paths are pointing to the right folder in `Roms`.
 
-The example is made up of three different core selection methods, you can include one or more of them depending on your needs. To find the correct core names, you can lookup the filename in `RetroArch/.retroarch/cores` and remove the `_libretro.so` part.
+The example is made up of three different core selection methods, you can include one or more of them depending on your needs. To find the correct core names, you can lookup the filename in `RetroArch/.retroarch/cores`.
 
 Edit the `launch.sh` to contain the following (changing out the core names and keywords to fit your specific use-case):
 
@@ -16,7 +16,7 @@ progdir=`dirname "$0"`
 homedir=`dirname "$1"`
 
 # Set the default core
-core="mednafen_supafaust"
+core="mednafen_supafaust_libretro.so"
 ```
 
 The `core` variable is initialized with the default core name, which will be used for unknown file extensions. Remember to either clear the `extlist` in the `config.json` file, or add all the supported extensions (be sure to add the lower- and uppercase versions).
@@ -31,10 +31,10 @@ case `echo "$(basename "$1")" | awk -F. '{print tolower($NF)}'` in
         core="pcsx_rearmed"
         ;;
     sfc|smc)
-        core="mednafen_supafaust"
+        core="mednafen_supafaust_libretro.so"
         ;;
     pce)
-        core="mednafen_pce_fast"
+        core="mednafen_pce_fast_libretro.so"
         ;;
     *)
         ;;
@@ -48,13 +48,13 @@ Another way to select cores is by checking the name of the subfolder it is in. T
 # Select core based on name of containing folder
 case `echo "$(basename "$homedir")" | awk '{print toupper($0)}'` in
     PS|PSX)
-        core="pcsx_rearmed"
+        core="pcsx_rearmed_libretro.so"
         ;;
     SFC|SNES)
-        core="mednafen_supafaust"
+        core="mednafen_supafaust_libretro.so"
         ;;
     PCE|PCECD)
-        core="mednafen_pce_fast"
+        core="mednafen_pce_fast_libretro.so"
         ;;
     *)
         ;;
@@ -68,13 +68,13 @@ A third way to select a core, is to check for keywords in the filename. Below I'
 # Select core based on parentheses in filename
 case `echo "$(basename "$1")" | awk '{print toupper($0)}'` in
     *"(PS)"*|*"(PSX)"*)
-        core="pcsx_rearmed"
+        core="pcsx_rearmed_libretro.so"
         ;;
     *"(SFC)"*|*"(SNES)"*)
-        core="mednafen_supafaust"
+        core="mednafen_supafaust_libretro.so"
         ;;
     *"(PCE)"*|*"(PCECD)"*)
-        core="mednafen_pce_fast"
+        core="mednafen_pce_fast_libretro.so"
         ;;
     *)
         ;;
@@ -86,7 +86,7 @@ Lastly, we need to launch RetroArch with the selected core.
 `Emu/[SYSTEM]/launch.sh` *(continued)*
 ```
 cd /mnt/SDCARD/RetroArch/
-HOME=/mnt/SDCARD/RetroArch/ ./retroarch -v -L '.retroarch/cores/'"$core"'_libretro.so' "$1"
+HOME=/mnt/SDCARD/RetroArch/ ./retroarch -v -L ".retroarch/cores/$core" "$1"
 ```
 
 <p>&nbsp;</p>
