@@ -226,6 +226,25 @@ If this still does not work for you, you can disable the next auto-resume by ins
 </details>
 
 
+### Why are my <u>favorites deleted</u> or missing thumbnails?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+There is a known bug in the Miyoo binaries which can cause the favorites list to become corrupted.  
+It appears to most commonly occur if duplicate game names (even roms from different consoles) are added to your favouites so care should be taken to avoid this.
+
+Since Miyoo have not shared their source code, the Onion team are unable to fix the cause.  
+Onion does include a Tweaks tool which can repair the corruption. This tool is located in:  
+`Apps` > `Tweaks` > `Tools` > `Favorites: Fix thumbnails and duplicates`.
+
+<img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+<p>&nbsp;</p>
+</details>
+
+
 ### Why is my <u>battery percentage fluctuating</u> and how do I know if the device is fully charged?
 
 <details>
