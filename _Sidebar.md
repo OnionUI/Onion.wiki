@@ -7,8 +7,6 @@
 - [[Features]]
   - [[Global shortcuts]]
 - [[Frequently Asked Questions (FAQ)]]
-- [[Advanced]]
-  - [[Combining different systems or cores]]
 
 # Resources
 - [[Emulators]]
@@ -21,6 +19,8 @@
 - [[Ports collection]]
 - [[Third-party apps]]
 - [[Theme design]]
+- [[Advanced]]
+  - [[Combining different systems or cores]]
 
 # For Developers
 - [[Setup]]
