@@ -20,6 +20,8 @@
 - [[Third-party apps]]
 - [[Theme design]]
 - [[Advanced]]
+  - [[Scraping artwork for games]]
+  - [[Creating a Miyoogamelist to rename roms]]
   - [[Combining different systems or cores]]
 
 # For Developers
