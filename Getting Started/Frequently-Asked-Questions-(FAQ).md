@@ -155,7 +155,7 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 
 > Notes:  
 > Systems in Onion OS are displayed in alphabetical order so the name will determine where in your list it sits.   
-> An alternative method to order the systems is by adding an even number of spaces both sides of the label name.  
+> An alternative method to order the systems is by adding an equal number of spaces both sides of the label name.  
 > The number of spaces determines the position it is displayed on the Mini, with the most spaces being first.  
 > For example, _“   Arcade   “_ will appear before _“Arcade”_. 
 
