@@ -21,7 +21,7 @@
 - [[Theme design]]
 - [[Advanced]]
   - [[Scraping artwork for games]]
-  - [[Creating a Miyoogamelist to rename roms]]
+  - [[Creating a Miyoogamelist.xml]]
   - [[Combining different systems or cores]]
 
 # For Developers
