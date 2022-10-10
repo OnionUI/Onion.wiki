@@ -293,6 +293,25 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 </details>
 
 
+### How do I enable <u>logging in RetroArch</u>?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+In order to troubleshoot a particular game or emulator failure or issue, you may wish to enable RetroArch logging:
+
+* Go to `Apps` -> `RetroArch` -> `Settings` -> `Logging` and enable `Log to File`.  
+* Back out to the main RetroArch menu, and go to `Configuration File` and choose `Save Current Configuration`.  
+* Launch the game(s), or perform the action you are trying to troubleshoot.  
+* The output log file will be written to `.tmp_update/logs/retroarch.log`.  
+
+<img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+<p>&nbsp;</p>
+</details>
+
+
 <p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906120-248301c7-373e-482c-9c67-11f0faab9f39.png" width="54"></sup>Saves
