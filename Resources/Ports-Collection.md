@@ -44,10 +44,5 @@ rename your `.wad` file in necessary, caps are important.
 
 ### **Wolfenstein** ✔
 
-- Emulator: **lr-ecwolf**
-- Rom Folder: `ECWOLF`
-- Extensions: See notes
-- Bios: None
-
-> **Notes**  
-> Copy your *Wolfenstein 3D*, *Spear of Destiny*, or *Super Noah's Ark 3D* DOS folder into the wolf rom folder. If while using the Retroarch ecwolf core you find you can't start Wolfenstein, make sure there's only one `.exe` in the Wolfenstein dos subfolder. Files like catalog.exe should be deleted from this subfolder.
+- Copy eight WL6 files (ignoring CONFIG.WL6) from your game install to `/Roms/PORTS/Binaries/Wolfenstein 3D.port/FILES_HERE/`
+- Copy ecwolf.pk3 to `/BIOS/` from ecwolf-legacy build from: https://devbuilds.drdteam.org/ecwolf/ (Tested version: https://devbuilds.drdteam.org/ecwolf/ecwolf-legacy-1.3.3-378-g19a00a4.7z)
