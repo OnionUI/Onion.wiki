@@ -53,7 +53,6 @@
   - [**Philips Videopac+ G7400** ✔](#philips-videopac-g7400-)
   - [**Sega Genesis** ✔](#sega-genesis-)
   - [**Sega - Master System** ✔](#sega---master-system-)
-  - [Sega Saturn ⚠](#sega-saturn-)
   - [**Sega - SG 1000** ✔](#sega---sg-1000-)
   - [Sharp X1 ⚠](#sharp-x1-)
   - [Sharp X68000 ⚠](#sharp-x68000-)
@@ -717,21 +716,6 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: `bios_E.sms` (optional), `bios_U.sms` (optional), `bios_J.sms` (optional)
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
-</td></table>
-
-
-### Sega Saturn ⚠
-
-<table><td><br/>
-
-- Emulator: lr-mednafen-saturn
-- Rom Folder: `SATURN`
-- Extensions: `.img` `.bin/.cue` `.chd` `.iso` `.m3u`
-- Bios: `saturn_bios.bin` (Optional)
-> **Notes**  
-> This will never run full speed!
-
-<img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
 </td></table>
 
 
