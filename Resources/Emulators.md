@@ -189,7 +189,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Rom Folder: `FBA2012`, `FBNEO`, `MAME2000`, `ARCADE` (mame2003-extreme) 
 - FBA2012 Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - FBNEO Required ROM Version: FinalBurn Neo is compatible with FinalBurn Neo latest ROM sets.
-- Extensions: `.zip` `.7z` `.bin/.cue`
+- Extensions: `.zip` `.7z`
 
 > **Notes**
 > 
