@@ -27,7 +27,7 @@ You can scrape your box art or screenshots automatically by following the below 
 - Log in and select "Recalbox"   
 - Check "Include non-Recalbox rom folders"   
    > (Some systems aren't recognized because their folder-names are non-standard. To add those systems, press the `+` symbol on the bottom left, select the systems that are missing & hit "OK". Then click the added systems in the bar on the left, and correct the system's folders in the "Games/Roms folder" bar or by clicking the file-icon to the right of it.
-[You can find a list of all Rom folder names here](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports)   
+[You can find a list of all Rom folder names here](https://github.com/OnionUI/Onion/wiki/Emulators)   
 - Go to the "media" tab -> Enable & set "Resize width to" to 250 and enable "Keep Image Ratio"    
 - Select the image type you don't want in the "Fetched Media List" and press the "minus" button, so there's only one picture.   
    > You can change how the image mix looks with the two buttons under "Media type",  I recommend changing "4 IMAGES MIX" to "Screenscraper's Recalbox Mix V2", but use whatever you prefer.
