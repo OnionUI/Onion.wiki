@@ -2,20 +2,15 @@
 
 <p>&nbsp;</p>
 
-## Theme Overrides
+## Scraping artwork for games
 
-Since Onion v4 you can override some aspects of themes. This allows you to have elements which stay the same after updating and no matter which theme is applied.
-
-**Example:** To apply your own charging animation, just put the files `chargingState0.png` ... `chargingState23.png` in this folder: `Saves/CurrentProfile/theme/skin/extra`.
+[Read here](Scraping-artwork-for-games)
 
 <p>&nbsp;</p>
 
-## Activity Tracker database file
+## Creating a miyoogamelist.xml to customise your game names
 
-Your play times are stored in `/mnt/SDCARD/Saves/CurrentProfile/saves/playActivity.db`.  
-There is a versioning of these files stored in `/mnt/SDCARD/Saves/CurrentProfile/saves/PlayActivityBackup`.
-    
-In case of problems (file corruption, etc) check this folder, and find the file that have a size of 0 KB, and grab the one just before it and replace `/mnt/SDCARD/Saves/CurrentProfile/saves/playActivity.db` with it.
+[Read here](Creating-a-Miyoogamelist.xml)
 
 <p>&nbsp;</p>
 
