@@ -259,7 +259,11 @@ Onion keeps versioned backups of your play activity in case of such corruption:
 - Versioned backups are created and stored in `/mnt/SDCARD/Saves/CurrentProfile/saves/PlayActivityBackup/`.
 - Your current play times are stored in `/mnt/SDCARD/Saves/CurrentProfile/saves/playActivity.db`.  
 
-> You can navigate to the `/Saves/CurrentProfile/saves/PlayActivityBackup/` folder, find the database file that has a size of 0KB, and find the highest numbered version just before it. This will be the most recent good backup and can be renamed (from `playActivity[nn].db`  to `playActivity.db` and copied to the `/Saves/CurrentProfile/saves/` folder, replacing the one located there.  
+> To restore from a backup:  
+> - Navigate to `/Saves/CurrentProfile/saves/PlayActivityBackup/` and find the database file that has a size of 0KB.  
+> - The the highest numbered version just before it will be the most recent good backup.  
+> - Make a copy and rename it (from `playActivity[nn].db`  to `playActivity.db`.  
+> - Copy it to `/Saves/CurrentProfile/saves/`, replacing the one located there.  
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
