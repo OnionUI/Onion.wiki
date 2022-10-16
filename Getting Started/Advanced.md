@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 
-## Scraping artwork for games
+## Scraping box artwork for games 
 
 [Read here](Scraping-artwork-for-games)
 
