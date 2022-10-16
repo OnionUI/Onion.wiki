@@ -252,7 +252,7 @@ Onion does include a Tweaks tool which can repair the corruption. This tool is l
 <table><td>
 
 If a RetroArch core fails abruptly or has memory leak issues, it can sometimes cause a game to freeze.  
-Exiting the frozen game with the <kbd>MENU</kbd> button during this failure, may, on rare occasions, corrupt the paly activity database.
+Exiting the game with the <kbd>MENU</kbd> button during this failure, may on rare occasions, corrupt the play activity database.
 
 Onion keeps versioned backups of your play activity in case of such corruption:
 
