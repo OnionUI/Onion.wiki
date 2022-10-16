@@ -96,6 +96,15 @@ It is no longer necessary to include the following fonts in your theme, just poi
 
 <p>&nbsp;</p>
 
+## Theme Overrides
+
+Since Onion v4 you can override some aspects of themes. This allows you to have elements which stay the same after updating and no matter which theme is applied.
+
+**Example:** To apply your own charging animation, just put the files `chargingState0.png` ... `chargingState23.png` in this folder: `Saves/CurrentProfile/theme/skin/extra`.
+
+
+<p>&nbsp;</p>
+
 ## Theme Development Tools
 
 ### Onion Theme Viewer
