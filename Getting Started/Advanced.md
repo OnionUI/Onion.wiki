@@ -8,7 +8,7 @@
 
 <p>&nbsp;</p>
 
-## Creating a miyoogamelist.xml to customise your game names
+## Creating a miyoogamelist.xml to customise game names
 
 [Read here](Creating-a-Miyoogamelist.xml)
 
