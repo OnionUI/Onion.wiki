@@ -183,8 +183,9 @@ There can be a few reasons why you may find a specific system does not launch ga
 * If none of the above points have resolved your issue, it is recommended to source and test with alternative roms (those that come with the Mini are of very poor quality). 
 
 > Notes:  
-> Rom folder and Bios filenames are case sensitive.  
-> It is strongly recommended not to use the Miyoo provided SD Card or USB Card Reader as both are very prone to data corruption and failure and will cause issues.  
+> Rom folders and Bios filenames are case sensitive.  
+> Rom file names cannot contain a dollar sign (`$`) or apostrophe (`'`), rename them.  
+> It is strongly advised not to use the Miyoo provided SD Card or USB Card Reader as both are very prone to data corruption and failure and will cause issues.  
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
