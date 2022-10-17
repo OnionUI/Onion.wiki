@@ -40,13 +40,14 @@ like installing an older version of Onion or MiniUI.
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy everything to your SD card.
-- The installation will begin when you boot up your Miyoo Mini.
+- The installation will begin when you insert your SD Card and boot up your Miyoo Mini.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
 ### Step 3: Copy over your bios and rom files
 - Copy your bios files into the `BIOS` folder (from `RetroArch/.retroarch/system` on the Miyoo SD Card).  
 - Copy your roms into their respective folder in `Roms` (see the *[[Emulators]]* page for more information).  
-- Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card.  
+- Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card. 
+- Insert your SD Card and boot up your Miyoo Mini, press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.    
 
 <p>&nbsp;</p>
 
