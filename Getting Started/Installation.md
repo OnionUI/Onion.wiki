@@ -47,7 +47,7 @@ like installing an older version of Onion or MiniUI.
 - Copy your bios files into the `BIOS` folder (from `RetroArch/.retroarch/system` on the Miyoo SD Card).  
 - Copy your roms into their respective folder in `Roms` (see the *[[Emulators]]* page for more information).  
 - Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card. 
-- Insert your SD Card and boot up your Miyoo Mini, press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.    
+- Insert your SD Card, boot up your Miyoo Mini, and press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.    
 
 <p>&nbsp;</p>
 
