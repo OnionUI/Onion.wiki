@@ -46,8 +46,9 @@ like installing an older version of Onion or MiniUI.
 ### Step 3: Copy over your bios and rom files
 - Copy your bios files into the `BIOS` folder (from `RetroArch/.retroarch/system` on the Miyoo SD Card).  
 - Copy your roms into their respective folder in `Roms` (see the *[[Emulators]]* page for more information).  
-- Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card. 
-- Insert your SD Card, boot up your Miyoo Mini, and press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.    
+- Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card.  
+- Insert your SD Card, boot up your Miyoo Mini, and press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.  
+- If you use macOS, run `Apps` > `Tweaks` > `Tools` > `Remove OSX files` to purge indexing files from your SD Card (and game lists).    
 
 <p>&nbsp;</p>
 
@@ -83,6 +84,8 @@ delete any non-working save states after upgrading.
 ### Step 3: Check that your files are in the correct folders
 - If they're not already in place, make sure to put your bios files in the `BIOS` folder and roms in their respective subfolder inside the `Roms` folder (see the *[[Emulators]]* page for more information, here you'll find the [Rom Folders](https://github.com/OnionUI/Onion/wiki/Emulators#rom-folders---quick-reference) table).
 - Despite its name, the `.tmp_update` folder must stay on your SD card.
+- Insert your SD Card, boot up your Miyoo Mini, and press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.  
+- If you use macOS, run `Apps` > `Tweaks` > `Tools` > `Remove OSX files` to purge indexing files from your SD Card (and game lists).  
 
 <p>&nbsp;</p>
 
