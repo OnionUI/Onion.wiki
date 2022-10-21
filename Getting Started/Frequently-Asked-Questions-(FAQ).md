@@ -566,10 +566,10 @@ To do this, launch a game from the system to want to change.
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-Some games such as the Pokemon and Zelda series, included a crystal oscillator in the cartridge to keep an accurate clock.  
-This ‘Real Time Clock’ allowed the game to track the time of day and day of the week, to trigger certain in-game events.  
+Games such as the Pokemon and Zelda series, included a crystal oscillator in the cartridge to keep an accurate clock.  
+This ‘Real Time Clock’ allowed the game to track time of day and day of the week, to trigger certain in-game events.  
 
-The Miyoo Mini does not have a built-in clock and so cannot measure the progress of time when the device is powered off.  
+The Miyoo Mini does not have a built-in clock and so cannot measure the progress of time when powered off.  
 Onion features two ways in which you can manage the emulated in-game time (or RTC).  
 
 - **Automatically**: By default, 4hrs will be added to the clock every time you boot your device.  
