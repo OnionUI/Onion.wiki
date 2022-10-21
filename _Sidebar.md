@@ -18,6 +18,8 @@
   - [Rom folders - Quick reference](Emulators#rom-folders---quick-reference)
 - [[Ports collection]]
 - [[Third-party apps]]
+  - [Easy Logotweak](Third-Party-Apps#easy-logotweak)
+  - [Video Player (ffplay)](Third-Party-Apps#video-player-ffplay)
 - [[Theme design]]
 - [[Advanced]]
   - [[Scraping artwork for games]]
