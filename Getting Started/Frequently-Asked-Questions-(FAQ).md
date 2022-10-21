@@ -559,5 +559,30 @@ To do this, launch a game from the system to want to change.
 <p>&nbsp;</p>
 </details>
 
+
+### How do I <u>set the in game time</u> or RTC, for games like Pokemon?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+Some games such as the Pokemon and Zelda series, included a crystal oscillator in the cartridge to keep an accurate clock.  
+This ‘Real Time Clock’ allowed the game to track the time of day and day of the week, to trigger certain in-game events.  
+
+The Miyoo Mini does not have a built-in clock and so cannot measure the progress of time when the device is powered off.  
+Onion features two ways in which you can manage the emulated in-game time (or RTC).  
+
+- **Automatically**: By default, 4hrs will be added to the clock every time you boot your device.  
+    You can adjust this amount in `Apps` > `Tweaks` > `System` > `Startup`.  
+- **Manually**: You can specify the date and time in the Clock App, installed via `Apps` > `Package Manager`.    
+
+> Notes:  
+> In-game time will advance normally during gameplay and _only_ stops when the device is shutdown.  
+
+<img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+<p>&nbsp;</p>
+</details>
+
 <p align="right">&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>Next up: <a href="Advanced">Advanced</a><br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;</p>
 
