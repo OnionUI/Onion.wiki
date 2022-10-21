@@ -39,7 +39,7 @@ like installing an older version of Onion or MiniUI.
   > If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
-- Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy everything to your SD card.
+- Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ folders to the root of your SD card.
 - The installation will begin when you insert your SD Card and boot up your Miyoo Mini.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
@@ -68,7 +68,7 @@ delete any non-working save states after upgrading.
 </td></tr></table>
 
 ### Step 1: Copy the installation files
-- Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy everything to your SD card.
+- Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ folders to the root of your SD card.
   - Click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
 
 ### Step 2: Boot up your device to begin the installation
