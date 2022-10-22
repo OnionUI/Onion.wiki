@@ -35,7 +35,7 @@ Many formats are supported, after a few tests a little everything below 1080p is
 ### Installation
 - Download the [latest version of ffplay](https://github.com/bobotrax/ffplay_Miyoo/releases) from the release page.
 - Extract the contents of the archive to the root of the SD card.
-- Place your videos in the `Videos` folder (Media/Videos), you can create Subfolders can be used inside your Videos folders but ONLY one level deep (i.e. Media/Videos/DargonBall).
+- Place your videos in the `Videos` folder (Media/Videos), you can create Subfolders can be used inside your Videos folders but ONLY one level deep (i.e. Media/Videos/DragonBall).
 ### Usage
 A new `Videos` item is now available in `Games` your videos will be accessible there.<br/>
 You can delete a video with the <kbd>SELECT</kbd> key and click on `Delete`.<br/>
