@@ -1099,8 +1099,13 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Alias: *PC Engine CD*
 - Emulator: **lr-mednafen-pce-fast**
 - Rom Folder: `PCECD`
-- Extensions: `.pce` `.chd` `.zip` `.7z` `.ccd` `.iso` `.img` `.bin/.cue`
+- Extensions: `.pce` `.chd` `.ccd` `.iso` `.img` `.bin/.cue`
 - Bios: `syscard3.pce`
+
+> **Notes:**  
+> This core does not support compressed files (`.zip` or `.7z`), if you find your games are stuck   
+> at a `JUST A MOMENT...` loading screen, ensure that you roms (and bios files) are not zipped.   
+> For more information relating to this core please review the [official core documentation](https://docs.libretro.com/library/beetle_pce_fast/).   
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
