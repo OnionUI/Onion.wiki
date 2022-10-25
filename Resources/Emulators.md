@@ -1244,7 +1244,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: None
 
 > **Notes:**  
-> Some larger game paks, i.e. Marvel Infinity, may take up to 2-3 minutes to load, and up to a minute to close, be patient.   
+> Larger game paks (i.e. Marvel Infinity) may take 2-3 minutes to load, and up to a minute to close, be patient.   
 > Save states are not currently supported but in game saving and loading works well.  
 
 <img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
