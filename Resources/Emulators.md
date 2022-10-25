@@ -1243,6 +1243,10 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.pak`
 - Bios: None
 
+> **Notes:**  
+> Some larger game paks, for example Marvel Infinity, may take a while to load (up to 2-3 minutes), be patient.   
+> Save states are not currently supported but in game saving and loading works well.  
+
 <img alt="experimental" src="https://user-images.githubusercontent.com/44569252/190520187-500c6659-b99b-497a-b2f3-817f1e6e2669.png">
 </td></table>
 
