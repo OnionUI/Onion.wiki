@@ -72,12 +72,13 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-Any time you add rom files to your SD Card you will need to 'refresh your roms':  
+Any time you add rom files to your SD Card you will need to 'refresh your roms' to rebuild game list cache files:  
 * From the `Games` tab in the main menu, press the <kbd>SELECT</kbd> button. 
-* This will evoke the 'Refresh All Roms' menu option, press <kbd>A</kbd> to confirm.  
+* This will evoke the 'Refresh All Roms' menu option, press <kbd>A</kbd> to confirm.   
 
 > If newly added games are still not appearing, ensure that you have placed them in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/Emulators#rom-folders---quick-reference).  
 > Rom folder names for each system must be capitalized and may differ from those on the stock Miyoo SD Card.   
+> _In the Stock Miyoo OS, rom refreshes are performed by pressing the <kbd>MENU</kbd> button._
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
