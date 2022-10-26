@@ -20,7 +20,7 @@ The following command lines will install the required Docker image to get the pr
 
 Open a Terminal and type : 
 
-`git clone --branch dev-latest https://github.com/OnionUI/Onion.git`
+`git clone https://github.com/OnionUI/Onion.git`
 
 `cd Onion/`
 
