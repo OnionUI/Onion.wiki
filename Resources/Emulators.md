@@ -850,13 +850,17 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Emulator: **lr-pcsx-rearmed**
 - Rom Folder: `PS`
 - Extensions: `.bin` `.chd` `.img` `.mdf` `.pbp` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
-- Bios: `psxonpsp660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
+- Bios: `PSXONPSP660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
 
-> **Notes**
-> 
-> Rewind and Fast Forward capability should be disabled while playing PSX. Performance may suffer greatly otherwise. It's been reported best performance is achieved using the psxonpsp660.bin bios. Certain games (ex. Looney Tunes Sheep Rider, Jedi Power Battles and 2xtreme/espn extreme games) need to have SMC Checks disabled or games will eventually slow down and crash in the pcsx-rearmed core. Go to RetroArch Quick Menu (<kbd>MENU</kbd>+<kbd>SELECT</kbd> while in-game), select `Options` and toggle on `(Speed Hack) Disable SMC Checks`.  
+> **Important:**  
+> All Bios files are 512kb in size and are case sensitive, they must be named _exactly_ as shown above.  
+> Using ` PSXONPSP660.bin` bios is recommended for best performance. Adding other bios may increase compatibility.  
+> If you experience issues loading games, you can use [md5 checker](http://getmd5checker.com/) to verify your bios files against the md5sum provided in the [official core documentation](https://docs.libretro.com/library/pcsx_rearmed/).  
+
+> **Notes**  
+> Rewind and Fast Forward capability should be disabled while playing PSX as performance may suffer greatly. 
+> Some titles (e.g. Looney Tunes Sheep Rider, Jedi Power Battles, and 2xtreme/espn extreme games) need to have `SMC Checks` disabled or games will eventually slow down and crash. Go to RetroArch Quick Menu (<kbd>MENU</kbd>+<kbd>SELECT</kbd> while in-game), select `Options` and toggle on `(Speed Hack) Disable SMC Checks`.  
 >  
-> For more information relating to this core please review the [official core documentation](https://docs.libretro.com/library/pcsx_rearmed/).  
 > Check out the [PlayStation overview video](https://www.youtube.com/watch?v=5DdSP1KxzSE) by *RetroBreeze*.  
 
 
