@@ -356,7 +356,7 @@ You can copy in-game save files from another device or emulator for use in Onion
 * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
 * If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
-> `[CORENAME]` = The folder with name of the RA core for the particular emulator or system the save file(s) relates to   
+> `[CORENAME]` = The folder with name of the RA core for the particular emulator or system the save file(s) relates to.     
 > If copying saves from your Miyoo stock SD Card, or an early version of Onion, you will find your saves in `RetroArch/.retroarch/saves/[CORENAME]`
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
