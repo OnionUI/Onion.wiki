@@ -17,7 +17,7 @@
 <td><em>From MainUI</em></td>
 </tr>
 <tr>
-<td><kbd>MENU</kbd> <sup>hold</sup></td>
+<td><kbd>SELECT</kbd> or <kbd>MENU</kbd> <sup>hold</sup></td>
 <td>Open context menu <sub>[by default]</sub></td>
 <td><em>From MainUI</em></td>
 </tr>
