@@ -122,7 +122,7 @@ These are found in the "Expert" section of Package Manager and will be installed
 
 ### Bios files
 
-* Bios files are essential for some systems, should be named exactly as stated below and placed in `/BIOS` unless otherwise indicated in the systems notes. Bios file names and extensions are case sensitive!
+* Bios files are essential for some systems, should be named exactly as stated below and placed in the root `/BIOS` folder, unless otherwise indicated in the systems notes. Bios file names and extensions are case sensitive!
 
 ### Rom files
 
