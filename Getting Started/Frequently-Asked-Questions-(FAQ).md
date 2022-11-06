@@ -426,6 +426,9 @@ To manage your current Save State slot:
    - <kbd>MENU</kbd>+<kbd>L2</kbd> to load from the slot you selected  
    - <kbd>MENU</kbd>+<kbd>R2</kbd> to save to (and overwrite) the slot you selected  
 
+> Save slot `-1` is reserved for Onion's Auto-Save feature.   
+> Manual Save states start counting from slot `0` upward. If you slot has reached a particularly high number and you would like to reduce it, you can manually change the slot in the RA Quick Menu menu. Switching back to slot '0' or '1' and making a manual save will mean it starts counting again from there.
+
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
 <p>&nbsp;</p>
