@@ -47,7 +47,8 @@
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179301923-635b60fa-22de-4cf3-894a-2f3c34702d64.png" width="54"></sup>GameSwitcher
 
-<p align="center"><img src="https://user-images.githubusercontent.com/44569252/189434217-72ef0daf-c630-4ec9-b96a-30fd76cb709f.png" width="320"> <img src="https://user-images.githubusercontent.com/44569252/189434224-aeba7b8f-c881-4784-ba2f-65c60d41d20c.png" width="320"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/44569252/189434217-72ef0daf-c630-4ec9-b96a-30fd76cb709f.png" width="300"> <img src="https://user-images.githubusercontent.com/44569252/189434224-aeba7b8f-c881-4784-ba2f-65c60d41d20c.png" width="300"> <img src="https://user-images.githubusercontent.com/98862735/200669782-c7f92291-fc41-417a-b700-bbb20042a39e.png" width="300"></p>
+
 
 The GameSwitcher is designed to be the central user interface of Onion.
 Launch the GameSwitcher by pressing the <kbd>MENU</kbd> button.
