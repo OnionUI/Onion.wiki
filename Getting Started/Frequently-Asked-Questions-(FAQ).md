@@ -556,7 +556,8 @@ To do this, launch a game from the system to want to change.
       - `Save Content Remap File` - for everything in the same Rom folder.
 
 > Notes:  
-> `Content Remap File` is recommended over `Core Remap File` since some cores serve multiple systems.  
+> Highlighting a mapped key and pressing <kbd>Y</kbd> will clear/disable it.  
+> `Content Remap File` saving is recommended over `Core Remap File` as some cores serve multiple systems.  
 > For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
