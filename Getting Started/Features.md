@@ -159,10 +159,10 @@ It also allows you to quickly change games and many other features:
 Some examples of video filters made for this RetroArch port (click to view full resolution):
 
 **Normal_3X:**  
-<img src="https://user-images.githubusercontent.com/16885275/166151805-fa2315c6-f783-4c7d-ba59-fd1996352fef.png" width="240"> 
+<a href="https://user-images.githubusercontent.com/16885275/166151805-fa2315c6-f783-4c7d-ba59-fd1996352fef.png"><img src="https://user-images.githubusercontent.com/16885275/166151805-fa2315c6-f783-4c7d-ba59-fd1996352fef.png" width="240"></a> 
 
 **LCD filters, click to magnify (Integer scaling):**  
-![](https://user-images.githubusercontent.com/16885275/173250366-dbaed067-640e-485d-8244-c62b9a7bd722.png)
+[![](https://user-images.githubusercontent.com/16885275/173250366-dbaed067-640e-485d-8244-c62b9a7bd722.png)](https://user-images.githubusercontent.com/16885275/173250366-dbaed067-640e-485d-8244-c62b9a7bd722.png)
 
 <p>&nbsp;</p>
 
