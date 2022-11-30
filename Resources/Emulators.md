@@ -848,6 +848,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 - Alias: *PS*, *PS1*, *PSX*
 - Emulator: **lr-pcsx-rearmed**
+- Recommended Romset: `"files for CHD-PSX-USA"`
 - Rom Folder: `PS`
 - Extensions: `.bin` `.chd` `.img` `.mdf` `.pbp` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
 - Bios: `PSXONPSP660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
@@ -859,6 +860,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 
 > **Notes**  
 > Rewind and Fast Forward capability should be disabled while playing PSX as performance may suffer greatly. 
+> PAL/EUR games run at 50fps, NTSC/USA/JP games run at 60fps. This is by design and as per original hardware.   
 > Some titles (e.g. Looney Tunes Sheep Rider, Jedi Power Battles, and 2xtreme/espn extreme games) need to have `SMC Checks` disabled or games will eventually slow down and crash. Go to RetroArch Quick Menu (<kbd>MENU</kbd>+<kbd>SELECT</kbd> while in-game), select `Options` and toggle on `(Speed Hack) Disable SMC Checks`.  
 >  
 > Check out the [PlayStation overview video](https://www.youtube.com/watch?v=5DdSP1KxzSE) by *RetroBreeze*.  
