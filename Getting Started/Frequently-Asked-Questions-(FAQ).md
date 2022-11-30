@@ -79,6 +79,7 @@ Any time you add rom files to your SD Card you will need to 'refresh your roms' 
 > Please review our [Rom Files](https://github.com/OnionUI/Onion/wiki/Emulators#rom-files) section for some additional guidance and tips.   
 > If newly added games are still not appearing, ensure that you have placed them in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/Emulators#rom-folders---quick-reference).  
 > Rom folder names for each system must be capitalized and may differ from those on the stock Miyoo SD Card.   
+> Also review the [Emulators Section](https://github.com/OnionUI/Onion/wiki/Emulators) to ensure you are using supported rom formats, as documented per system.   
 > _In the Stock Miyoo OS, rom refreshes are performed by pressing the <kbd>MENU</kbd> button._
 
 <img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
