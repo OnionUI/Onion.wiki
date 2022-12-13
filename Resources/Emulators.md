@@ -496,7 +496,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Alias: *Philips Odyssey 2*, *Philips Videopac G7000*, *Philips Odyssey*, *Odyssey2*
 - Emulator: **lr-o2em**
 - Rom Folder: `ODYSSEY`
-- Extensions: `.bin`
+- Extensions: `.bin` `.zip` `.7z`
 - Bios: `o2rom.bin`
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
