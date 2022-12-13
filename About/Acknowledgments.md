@@ -16,6 +16,7 @@
 - **[Shaun Inman](http://shauninman.com/)** - *Inspiration, miyoo mini and mainUI hacks, commander port*
 - **[Introkun](https://github.com/introkun)** - *Improving apps (Clock, infoPanel/Screenshot Viewer), various optimisations, debugging & code reviews*
 - **[StupidHoroscope](https://github.com/StupidHoroscope)** - *For his excellent build of ScummVM and ports/engines such as NBlood, Rednukem & PCExhumed*
+- **[marchiore](https://github.com/marchiore)** - *Created the random game app for V4.1*
 - **DJM** - *For his awesome work and insights on the emulators settings and cores*
 - **[PixelShift](https://discord.com/users/725161245048832003)** - *Endless aesthetic and invaluable input (and wiki teamwork)*
 - **StubbornPixel** - *Lightbox photos and shoutouts: https://brbgaming.simplecast.com/*
