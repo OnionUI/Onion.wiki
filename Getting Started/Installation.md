@@ -7,7 +7,7 @@
 - **WARNING:** A new firmware version was found on devices bought in late December (version `20221216****` and `20221224****`)
   - Make sure you download [Onion V4.0.4](https://github.com/OnionUI/Onion/releases/latest) if you have one of these versions ([more info](https://www.reddit.com/r/MiyooMini/comments/zzzpn1/warning_check_your_firmware_before_installing/)).
   - A community firmware patch is available [here](https://www.reddit.com/r/MiyooMini/comments/104qbak/community_firmware_patch_for_new_devices/), which fixes some issues present in 1216 and 1224 firmware.
-- **Important:** The April 2022 firmware from Miyoo (version `202204******`) is needed for Onion v3.10 and above ([get it here](https://drive.google.com/drive/folders/1VtfcBCoIcpMIBY2FIyAtjV-Dg02JUvhG)).
+- **IMPORTANT:** The April 2022 firmware from Miyoo (version `202204******`) is the minimum requirement for Onion v3.10 and above ([get it here](https://drive.google.com/drive/folders/1VtfcBCoIcpMIBY2FIyAtjV-Dg02JUvhG)).
 - You can check your current version in `Settings` › `Device Info` › `Version`.
   - *Most devices produced after July 2022 will already have the latest firmware.*
   > ***Info:** The firmware is the backend part of the OS, which lives inside your device. Onion on the other hand is a frontend that will stay fresh on your SD card.*
