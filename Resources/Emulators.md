@@ -618,6 +618,8 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Rom Folder: `FC`
 - Extensions: `.nes` `.zip` `.7z`
 - Bios: None
+> **Notes**  
+> Roms must contain headers or they will not function.
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
