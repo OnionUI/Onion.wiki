@@ -349,6 +349,8 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Rom Folder: `SEVENTYEIGHTHUNDRED`
 - Extensions: `.a78` `.zip`
 - Bios: `7800 BIOS (U).rom`
+> **Notes**  
+> Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -619,7 +621,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Extensions: `.nes` `.zip` `.7z`
 - Bios: None
 > **Notes**  
-> Roms must contain headers or they will not function.
+> Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -901,6 +903,8 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Rom Folder: `LYNX`
 - Extensions: `.lnx` `.zip`
 - Bios: `lynxboot.img`
+> **Notes**  
+> Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
@@ -1132,6 +1136,8 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Rom Folder: `FDS`
 - Extensions: `.nes` `.unif` `.unf` `.fds` `.zip` `.7z`
 - Bios: `disksys.rom`
+> **Notes**  
+> Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
