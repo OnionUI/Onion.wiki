@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 
-## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189428439-d70d00ac-3b1b-416f-a8fb-b47c8c6cead2.png" width="54"></sup>Check your firmware (especially devices bought in December!)
+## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189428439-d70d00ac-3b1b-416f-a8fb-b47c8c6cead2.png" width="54"></sup>Check your firmware
 
 - **WARNING:** A new firmware version was found on devices bought in late December (version `20221216****` and `20221224****`)
   - Make sure you download [Onion V4.0.4](https://github.com/OnionUI/Onion/releases/latest) if you have one of these versions ([more info](https://www.reddit.com/r/MiyooMini/comments/zzzpn1/warning_check_your_firmware_before_installing/)).
