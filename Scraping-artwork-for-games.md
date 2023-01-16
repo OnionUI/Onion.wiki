@@ -1,4 +1,4 @@
-<sup>(Credit: Julian & F8less)</sup>
+<sup>(Credit: f8less & Julian)</sup>
 
 ## File Type and Placement:
 
