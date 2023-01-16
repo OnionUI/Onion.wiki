@@ -19,9 +19,6 @@
 We can't take responsibility if your device is bricked in the process of  
 upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png).
 
-If you can't or don't want to update the firmware, there are other alternatives  
-like installing an older version of Onion or MiniUI.
-
 </td></tr></table>
 
 <p>&nbsp;</p>
