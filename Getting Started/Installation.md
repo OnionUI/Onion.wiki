@@ -39,13 +39,13 @@ upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://us
   > If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
-- Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ folders to the root of your SD card.
+- Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
 - The installation will begin when you insert your SD Card and boot up your Miyoo Mini.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
 ### Step 3: Copy over your bios and rom files
-- Copy your bios files into the `\BIOS\` folder (from `\RetroArch\.retroarch\system\` on the Miyoo SD Card).  
-- Copy your roms into their respective folder in `\Roms\` (see the *[[Emulators]]* page for more information).  
+- Copy your bios files into the `BIOS` folder (from `RetroArch/.retroarch/system` on the Miyoo SD Card).  
+- Copy your roms into their respective folder in `Roms` (see the *[[Emulators]]* page for more information).  
 - Do NOT delete the `.tmp_update` folder, despite its name this must stay on your SD card.  
 - Insert your SD Card, boot up your Mini and press <kbd>SELECT</kbd> from the `Games` tab in the main menu to refresh roms.  
 - If you are a macOS user, run `Apps` > `Tweaks` > `Tools` > `Remove OSX files`, in Onion, to purge `._` index files from your SD Card (and game lists).  
