@@ -24,9 +24,13 @@ The `Imgs` folder name is case sensitive (must have a capital `I`). Examples wou
 ### Media Selection:
 **Use a (_Great!_) Custom Image Template Designed for OnionOS:**
 
+**_Examples:_**<br/>
 ![image](https://user-images.githubusercontent.com/56418567/212767886-753a83ae-2f56-4255-a22d-f658ba656690.png)
 ![image](https://user-images.githubusercontent.com/56418567/212768343-a1d7d47b-1384-45a2-8f35-3d80b10fff5c.png)
-![image](https://user-images.githubusercontent.com/56418567/212769101-5d5d5c77-bc23-43a2-83fd-859d938a0466.png)
+![image](https://user-images.githubusercontent.com/56418567/212769101-5d5d5c77-bc23-43a2-83fd-859d938a0466.png)<br/>
+
+**_Live Example:_**<br/>
+![image](https://user-images.githubusercontent.com/56418567/212769542-49a3e1f4-971b-4fd4-bf79-36d589aee97a.png)<br/>
 
 
 - Download from the Retro Game Handhelds Discord: [Skraper_Mix_-_Miyoo_Mini_Big_Zoom_by_AchillesPDX.zip](https://cdn.discordapp.com/attachments/979073647685795880/1061416580380119081/Skraper_Mix_-_Miyoo_Mini_Big_Zoom_by_AchillesPDX.zip) - _Template by: AchillesPDX_
