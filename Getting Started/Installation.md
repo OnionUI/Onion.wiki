@@ -40,6 +40,7 @@ upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://us
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
+  - *Make sure that you've enabled viewing hidden folders on your operating system to correctly copy _all_ of the folders to your SD card.*
 - The installation will begin when you insert your SD Card and boot up your Miyoo Mini.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
