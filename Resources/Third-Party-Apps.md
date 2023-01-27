@@ -14,8 +14,7 @@ Here you will find a selection of third party applications and tools compatible 
 
 This is a temporary tool for applying icon packs from themes like CyberOnion and TRON. A more permanent solution will get added to Onion soon.
 
-Download: [IconThemer.zip](https://github.com/OnionUI/Onion/files/10201037/IconThemer.zip) (place the contents of the `SDCARD` folder in the root of your SD card)
-
+Download: [IconThemer.zip](https://github.com/OnionUI/Onion/files/10521006/IconThemer.zip) (place the contents of the `SDCARD` folder in the root of your SD card)
 
 <p>&nbsp;</p>
 
