@@ -2,7 +2,7 @@
 
 Color: <sub>![#7147c2](https://placehold.co/15x15/7147c2/7147c2.png)</sub> `#7147c2`
 
-Font: `Exo 2 Bold 700 Italic`, size: `96px`, contour: `1px`, tracking: `-50 ems/1000`
+Font: `Exo 2 Bold 700 Italic`, size: `96px`, contour: `1px`, variable tracking: `-40 ems/1000` and `-50 ems/1000` for the `n`'s
 
 ![onion-logo](https://user-images.githubusercontent.com/44569252/179510333-40793fbc-f2a3-4269-8ab9-569b191d423f.png)
 
