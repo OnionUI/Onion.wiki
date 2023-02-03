@@ -1,5 +1,3 @@
-# Onion Style Guide
-
 ## Logo
 
 Color: <sub>![#7147c2](https://placehold.co/15x15/7147c2/7147c2.png)</sub> `#7147c2`
