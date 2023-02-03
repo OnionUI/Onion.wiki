@@ -30,6 +30,7 @@
 - [[Setup]]
 - [[Installing a build]]
 - [[Contributing]]
+- [[Style Guide]]
 
 # About
 - [[Acknowledgments]]
