@@ -27,3 +27,7 @@ Purple 2: <sub>![#8761fc](https://placehold.co/15x15/8761fc/8761fc.png)</sub> `#
 Source: <https://icons8.com/icons/stickers>
 
 ![icons](https://user-images.githubusercontent.com/44569252/216581468-c569d9d7-25d1-47c5-a1d3-cc89baf05e68.png)
+
+## Asset Pack
+
+Download asset pack: [Onion_assets.zip](https://github.com/OnionUI/Onion/files/10608307/Onion_assets.zip)
