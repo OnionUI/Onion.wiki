@@ -21,11 +21,14 @@ This process can take some time and it can be a little bit tricky.
 If you don't want to scrape your own ROM collection you can use the premade snap packs below, they are just drag and drop to the SDCARD.
 
 Download Tiny Best Set Snap Pack with sound (Link:).
+
 Download Tiny Best Set Snap Pack without sound (Link:).
+
 Download AdvanceMAME snap Pack (Link: https://www.advancemame.it/download). There are 8 packs with sound, or 1 without sound.
 
 ## Other:
 AdvanceMAME requires MAME 0.106 romset to work, you can find some rompacks on the link with the AdvanceMAME snap pack.
+
 If you download the complete romset I recommend you run BestArcade (Link: https://github.com/Voljega/BestArcade) to remove clones, duplicates and not working roms. This will not guarantee that every ROM will run on the Mini but it's a good start.
 
 ## Advance section - adding systems not on the list:
