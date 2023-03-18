@@ -3,7 +3,7 @@ AdvanceMENU is an awesome Frontend which has the particularity to displays anima
 
 Initially ported by Trngaje and updated by Schmurtz from Onion Team, AdvanceMAME is a standalone emulator which offers better performances than Libretro Mame 2003 Plus on the Miyoo Mini.
 
-AdvanceMENU allows to add any other emulator as generic emulator thanks to the advmenu.rc configuration file.AdvanceMENU allows to add any other emulator as generic emulator thanks to the advmenu.rc configuration file.
+AdvanceMENU allows to add any other emulator as generic emulator thanks to the advmenu.rc configuration file.
 
 https://github.com/amadvance/advancemame
 
