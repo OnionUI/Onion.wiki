@@ -19,9 +19,3 @@
 [Read here](Combining-different-systems-or-cores)
 
 <p>&nbsp;</p>
-
-## AdvanceMENU shortcut app for AdvanceMAME and other emulators
-
-[Read here](AdvanceMENU-App-shortcut,-config-files-and-video-files)
-
-<p>&nbsp;</p>
