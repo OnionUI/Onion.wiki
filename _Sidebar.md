@@ -24,7 +24,6 @@
 - [[Theme design]]
 - [[Advanced]]
   - [[Scraping artwork for games]]
-  - [[Creating a miyoogamelist.xml]]
   - [[Combining different systems or cores]]
 
 # For Developers
