@@ -89,16 +89,16 @@ If you download the complete romset I recommend you run BestArcade (https://gith
 
 <table align=center>
 <thead><th>  Button                            </th><th>  Action    </th></thead>
-<tr><td>  <kbd>A</kbd> (Space)                 </td><td>  Button 2  </td></tr>
-<tr><td>  <kbd>B</kbd> (Left Ctrl)             </td><td>  Button 1  </td></tr>
-<tr><td>  <kbd>X</kbd> (Left Shift)            </td><td>  Button 5  </td></tr>
-<tr><td>  <kbd>Y</kbd> (Left Alt)              </td><td>  Button 4  </td></tr>
-<tr><td>  <kbd>L1</kbd> (E)                    </td><td>  Button 3  </td></tr>
-<tr><td>  <kbd>R1</kbd> (T)                    </td><td>  Button 6  </td></tr>
-<tr><td>  <kbd>L2</kbd> (Tab)                  </td><td>  </td></tr>
-<tr><td>  <kbd>R2</kbd> (Backspace)            </td><td>  </td></tr>
-<tr><td>  <kbd>START</kbd> (Enter)             </td><td>  Configuration menu  </td></tr>
-<tr><td>  <kbd>SELECT</kbd> (Right Ctrl)       </td><td>  Hotkey  </td></tr>
+<tr><td>  <kbd>A</kbd> <sub><sup>(Space)</sup></sub>                 </td><td>  Button 2  </td></tr>
+<tr><td>  <kbd>B</kbd> <sub><sup>(Left Ctrl)</sup></sub>             </td><td>  Button 1  </td></tr>
+<tr><td>  <kbd>X</kbd> <sub><sup>(Left Shift)</sup></sub>            </td><td>  Button 5  </td></tr>
+<tr><td>  <kbd>Y</kbd> <sub><sup>(Left Alt)</sup></sub>              </td><td>  Button 4  </td></tr>
+<tr><td>  <kbd>L1</kbd> <sub><sup>(E)</sup></sub>                    </td><td>  Button 3  </td></tr>
+<tr><td>  <kbd>R1</kbd> <sub><sup>(T)</sup></sub>                    </td><td>  Button 6  </td></tr>
+<tr><td>  <kbd>L2</kbd> <sub><sup>(Tab)</sup></sub>                  </td><td>  </td></tr>
+<tr><td>  <kbd>R2</kbd> <sub><sup>(Backspace)</sup></sub>            </td><td>  </td></tr>
+<tr><td>  <kbd>START</kbd> <sub><sup>(Enter)</sup></sub>             </td><td>  Configuration menu  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> <sub><sup>(Right Ctrl)</sup></sub>       </td><td>  Hotkey  </td></tr>
 <tr><td colspan=2>&nbsp;</td></tr>
 <tr><td>  <kbd>SELECT</kbd> + <kbd>START</kbd>            </td><td>  Config Menu  </td></tr>
 <tr><td>  <kbd>SELECT</kbd> + <kbd>X</kbd>                </td><td>  Toggle FPS  </td></tr>
