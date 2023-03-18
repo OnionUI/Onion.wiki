@@ -7,6 +7,8 @@ AdvanceMENU allows to add any other emulator as generic emulator thanks to the a
 
 https://github.com/amadvance/advancemame
 
+Onion 4.1 is the minimum requirement for this app shortcut to work.
+
 ## Instructions:
 1. Download AdvanceMENU shortcut app + config files ([AdvanceMENU.zip](https://github.com/OnionUI/Onion/files/11008164/AdvanceMENU.zip));
 2. Unzip and copy everything to the SDCARD, confirm to replace.
