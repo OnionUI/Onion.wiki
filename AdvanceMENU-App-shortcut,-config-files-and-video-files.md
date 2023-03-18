@@ -9,13 +9,29 @@ https://github.com/amadvance/advancemame
 
 Onion 4.1 is the minimum requirement for this app shortcut to work.
 
+## Preconfigured systems:
+* Arcade (AdvanceMAME)
+* Arcade (MAME2003)
+* Atari - 2600
+* NEC - TurboGrafx CD
+* NEC - TurboGrafx-16
+* Nintendo - Game Boy
+* Nintendo - Game Boy Advance
+* Nintendo - Game Boy Color
+* Nintendo - NES
+* Nintendo - SNES
+* SNK - Neo Geo
+* Sega - CD
+* Sega - Game Gear
+* Sega - Genesis
+* Sega - Master System
+* Sony - Playstation
+
 ## Instructions:
 1. Download AdvanceMENU shortcut app + config files ([AdvanceMENU.zip](https://github.com/OnionUI/Onion/files/11008164/AdvanceMENU.zip));
 2. Unzip and copy everything to the SDCARD, confirm to replace.
 
-The shortcut app comes preconfigured for AdvanceMAME and Miyoo Mini Tiny Best Set (including PS, Sega CD and TurboGrafx CD).
-
-If you need to remove systems from that list or add them back you have to press start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
+The shortcut app comes with the above systems preconfigured but hidded (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
 
 If you want to add systems that are not on that list you will have to modify the config files and add new lines of code for every system that you need that's not included. There is a section at the end explaining this process (under construction). This is not recommended for beginners.
 
