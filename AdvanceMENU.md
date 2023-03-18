@@ -73,38 +73,44 @@ If you download the complete romset I recommend you run BestArcade (https://gith
 
 ### AdvanceMENU
 
-A = validate  
-B or menu = back or exit  
-X = select sort mode for the game list (by name, emulator,type, year, size, manufacturer, play times...)  
-Y = Select current item, useful for type filter menu.  
-L/R = Prev/Next page  
-L2/R2 = go to prev/next category (if you filter per type of game it goes to the next type)  
-Start = display main menu  
-Select = Change current display mode (Full, mixed, tile small, tile big, enormous...)  
+<table align=center>
+<thead><th>  Button                             </th><th>  Action  </th></thead>
+<tr><td>  <kbd>A</kbd>                          </td><td>  Validate  </td></tr>
+<tr><td>  <kbd>B</kbd> or <kbd>MENU</kbd>       </td><td>  Back or exit  </td></tr>
+<tr><td>  <kbd>X</kbd>                          </td><td>  Select sort mode for the game list (by name, emulator, type, year, size, manufacturer, play times...)  </td></tr>
+<tr><td>  <kbd>Y</kbd>                          </td><td>  Select current item, useful for type filter menu  </td></tr>
+<tr><td>  <kbd>L</kbd>/<kbd>R</kbd>             </td><td>  Prev/next page  </td></tr>
+<tr><td>  <kbd>L2</kbd>/<kbd>R2</kbd>           </td><td>  Go to prev/next category (if you filter per type of game it goes to the next type)  </td></tr>
+<tr><td>  <kbd>START</kbd>                      </td><td>  Display main menu  </td></tr>
+<tr><td>  <kbd>SELECT</kbd>                     </td><td>  Change current display mode (Full, mixed, tile small, tile big, enormous...)  </td></tr>
+</table>
 
 ### AdvanceMAME
 
-A (Space) = button 2  
-B (lcontrol) = button 1  
-X (lshift) = button 5  
-Y (lalt) = button 4  
-L1 (e) = button 3  
-R1 (t) = button 6  
-L2 (tab) =  
-R2 (backspace)=  
-Start (enter) = Configuration menu  
-Select (rcontrol)= hotkey  
+<table align=center>
+<thead><th>  Button                            </th><th>  Action    </th></thead>
+<tr><td>  <kbd>A</kbd> (Space)                 </td><td>  Button 2  </td></tr>
+<tr><td>  <kbd>B</kbd> (Left Ctrl)             </td><td>  Button 1  </td></tr>
+<tr><td>  <kbd>X</kbd> (Left Shift)            </td><td>  Button 5  </td></tr>
+<tr><td>  <kbd>Y</kbd> (Left Alt)              </td><td>  Button 4  </td></tr>
+<tr><td>  <kbd>L1</kbd> (E)                    </td><td>  Button 3  </td></tr>
+<tr><td>  <kbd>R1</kbd> (T)                    </td><td>  Button 6  </td></tr>
+<tr><td>  <kbd>L2</kbd> (Tab)                  </td><td>  </td></tr>
+<tr><td>  <kbd>R2</kbd> (Backspace)            </td><td>  </td></tr>
+<tr><td>  <kbd>START</kbd> (Enter)             </td><td>  Configuration menu  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> (Right Ctrl)         </td><td>  Hotkey  </td></tr>
+<tr><td colspan=2>&nbsp;</td></tr>
+<tr><td>  <kbd>SELECT</kbd> + <kbd>START</kbd> </td><td>  Config Menu  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + X                </td><td>  Toggle FPS  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + Y                </td><td>  <b>On-Screen Display:</b> little in game menu (volume, gamma, brightness, and overclock)  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + L2/R2            </td><td>  Increase / decrease frameskip  </td></tr>
+<tr><td colspan=2>&nbsp;</td></tr>
+<tr><td>  <kbd>START</kbd> + UP                </td><td>  Pause  </td></tr>
+<tr><td>  <kbd>START</kbd> + <kbd>DOWN</kbd>   </td><td>  Reset game  </td></tr>
+<tr><td>  <kbd>START</kbd> + <kbd>B</kbd>      </td><td>  Start recording mng file, <kbd>START</kbd> to stop  </td></tr>
+</table>
 
-Select + Start = Config Menu  
-Select + X = Toggle FPS  
-Select + Y = "On Screen Display" : little in game menu (volume, gamma, brightness & overclock)  
-Select + L2/R2 = increase / decrease frameskip  
+## Advanced section - adding systems not on the list
 
-Start + UP = Pause  
-Start + DOWN = reset game  
-Start + B = start recording mng file , Start to stop  
-
-## Advance section - adding systems not on the list
-
-*Under construction.*
+*Under construction*
 
