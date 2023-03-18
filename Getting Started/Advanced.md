@@ -22,6 +22,6 @@
 
 ## AdvanceMENU shortcut app for AdvanceMAME and other emulators
 
-[Read here](AdvanceMENU-(Draft))
+[Read here](AdvanceMENU-App-shortcut,-config-files-and-video-files)
 
 <p>&nbsp;</p>
