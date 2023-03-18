@@ -13,7 +13,7 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 1. Download AdvanceMENU shortcut app + config files ([AdvanceMENU.zip](https://github.com/OnionUI/Onion/files/11008164/AdvanceMENU.zip));
 2. Unzip and copy everything to the SDCARD, confirm to replace.
 
-The app comes preconfigured for AdvanceMAME and Miyoo Mini Tiny Best Set (including PS, Sega CD and TurboGrafx CD).
+The shortcut app comes preconfigured for AdvanceMAME and Miyoo Mini Tiny Best Set (including PS, Sega CD and TurboGrafx CD).
 
 If you need to remove systems from that list or add them back you have to press start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
 
