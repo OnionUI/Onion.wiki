@@ -31,7 +31,7 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 1. Download AdvanceMENU shortcut app + config files ([AdvanceMENU.zip](https://github.com/OnionUI/Onion/files/11008164/AdvanceMENU.zip));
 2. Unzip and copy everything to the SDCARD, confirm to replace.
 
-The shortcut app comes with the above systems preconfigured but hidded (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
+The shortcut app comes with the above systems preconfigured but hidden (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
 
 If you want to add systems that are not on that list you will have to modify the config files and add new lines of code for every system that you need that's not included. There is a section at the end explaining this process (under construction). This is not recommended for beginners.
 
