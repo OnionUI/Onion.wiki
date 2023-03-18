@@ -21,7 +21,7 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 ## Preconfigured systems
 
 * Arcade (AdvanceMAME)
-* Arcade (MAME2003)
+* Arcade (MAME2003plus)
 * Atari - 2600
 * NEC - TurboGrafx CD
 * NEC - TurboGrafx-16
