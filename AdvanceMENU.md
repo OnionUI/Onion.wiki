@@ -1,5 +1,10 @@
 *App shortcut, config files, and video files*
 
+---
+
+> **DRAFT**  
+> This page is still a work in progress.
+
 ## About
 
 AdvanceMENU is an awesome Frontend which has the particularity to displays animated thumbnails of games. The performances of this front end are impressive on low CPU devices like the Miyoo Mini but the animated thumbnails require a particular format : ".mng" files which are a kind of animated png file and a separated mp3 file.
@@ -35,7 +40,7 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 
 ## Instructions
 
-1. Download AdvanceMENU shortcut app + config files ([SDCARD.zip](https://github.com/OnionUI/Onion/files/11008566/SDCARD.zip));
+1. Download AdvanceMENU shortcut app + config files (`SDCARD.zip` - not yet available);
 2. Unzip and copy everything to the SDCARD, confirm to replace.
 
 The shortcut app comes with the above systems preconfigured but hidden (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
