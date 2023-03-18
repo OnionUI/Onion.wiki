@@ -8,12 +8,6 @@
 
 <p>&nbsp;</p>
 
-## Creating a miyoogamelist.xml to customise game names
-
-[Read here](Creating-a-Miyoogamelist.xml)
-
-<p>&nbsp;</p>
-
 ## Combining different systems/cores
 
 [Read here](Combining-different-systems-or-cores)
