@@ -98,16 +98,16 @@ If you download the complete romset I recommend you run BestArcade (https://gith
 <tr><td>  <kbd>L2</kbd> (Tab)                  </td><td>  </td></tr>
 <tr><td>  <kbd>R2</kbd> (Backspace)            </td><td>  </td></tr>
 <tr><td>  <kbd>START</kbd> (Enter)             </td><td>  Configuration menu  </td></tr>
-<tr><td>  <kbd>SELECT</kbd> (Right Ctrl)         </td><td>  Hotkey  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> (Right Ctrl)       </td><td>  Hotkey  </td></tr>
 <tr><td colspan=2>&nbsp;</td></tr>
-<tr><td>  <kbd>SELECT</kbd> + <kbd>START</kbd> </td><td>  Config Menu  </td></tr>
-<tr><td>  <kbd>SELECT</kbd> + X                </td><td>  Toggle FPS  </td></tr>
-<tr><td>  <kbd>SELECT</kbd> + Y                </td><td>  <b>On-Screen Display:</b> little in game menu (volume, gamma, brightness, and overclock)  </td></tr>
-<tr><td>  <kbd>SELECT</kbd> + L2/R2            </td><td>  Increase / decrease frameskip  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + <kbd>START</kbd>            </td><td>  Config Menu  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + <kbd>X</kbd>                </td><td>  Toggle FPS  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + <kbd>Y</kbd>                </td><td>  <b>On-Screen Display:</b> little in game menu (volume, gamma, brightness, and overclock)  </td></tr>
+<tr><td>  <kbd>SELECT</kbd> + <kbd>L2</kbd>/<kbd>R2</kbd> </td><td>  Increase / decrease frameskip  </td></tr>
 <tr><td colspan=2>&nbsp;</td></tr>
-<tr><td>  <kbd>START</kbd> + UP                </td><td>  Pause  </td></tr>
-<tr><td>  <kbd>START</kbd> + <kbd>DOWN</kbd>   </td><td>  Reset game  </td></tr>
-<tr><td>  <kbd>START</kbd> + <kbd>B</kbd>      </td><td>  Start recording mng file, <kbd>START</kbd> to stop  </td></tr>
+<tr><td>  <kbd>START</kbd> + <kbd>UP</kbd>                </td><td>  Pause  </td></tr>
+<tr><td>  <kbd>START</kbd> + <kbd>DOWN</kbd>              </td><td>  Reset game  </td></tr>
+<tr><td>  <kbd>START</kbd> + <kbd>B</kbd>                 </td><td>  Start recording mng file, <kbd>START</kbd> to stop  </td></tr>
 </table>
 
 ## Advanced section - adding systems not on the list
