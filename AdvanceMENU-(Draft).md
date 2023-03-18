@@ -30,9 +30,7 @@ This process can take some time and it can be a little bit tricky.
 ## Premade snap packs:
 If you don't want to scrape your own ROM collection you can use the premade snap packs below, they are just drag and drop to the SDCARD.
 
-Download Tiny Best Set Snap Pack with sound (Link:).
-
-Download Tiny Best Set Snap Pack without sound (Link:).
+Download Tiny Best Set Snap Pack 11.5 GB (Link:).
 
 Download AdvanceMAME snap Pack (https://www.advancemame.it/download). There are 8 packs with sound, or 1 without sound.
 
