@@ -58,7 +58,8 @@ You are now good to go, you will need to scrape video files for your ROM collect
 1. Download Skraper (https://www.skraper.net/)
 2. Scrape your ROM collection every system at a time and on the media tab select only videos;
 3. On the OnionUI SDCARD find RApp/advancemame/tools/mp4 to mng folder, copy it's content in the same folder as your ROMS, every system at a time, and run the script to convert to mng+mp3 files;
-4. Copy the mng folder content to a snap folder in every systems folder;
+4. Skraper video files start with 10 frames that are black, so when viewing inside the app they look like buffering, so I made a script that removes the first 10 frames of every .mng file inside a folder. Download the script, copy it to your mng folder then run it. This step is optional. ([remove10.zip](https://github.com/OnionUI/Onion/files/11012296/remove10.zip);
+5. Copy the mng folder content to a snap folder in every systems folder;
 
 This process can take some time and it can be a little bit tricky.
 
