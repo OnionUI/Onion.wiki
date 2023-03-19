@@ -23,6 +23,8 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 * Arcade (AdvanceMAME)
 * Arcade (MAME2003plus)
 * Atari - 2600
+* Atari - 5200
+* Atari - 7800
 * NEC - TurboGrafx CD
 * NEC - TurboGrafx-16
 * Nintendo - Game Boy
@@ -41,7 +43,7 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 ## Instructions
 
 1. Activate AdvanceMAME core from the expert section of package manager;
-2. Download AdvanceMENU shortcut app + config files ([SDCARD.zip](https://github.com/OnionUI/Onion/files/11010381/SDCARD.zip));
+2. Download AdvanceMENU shortcut app + config files ([SDCARD.zip](https://github.com/OnionUI/Onion/files/11012286/SDCARD.zip));
 3. Unzip and copy everything to the SDCARD, confirm to replace.
 
 The shortcut app comes with the above systems preconfigured but hidden (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
