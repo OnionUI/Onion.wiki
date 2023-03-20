@@ -64,7 +64,7 @@ You are now good to go, you will need to scrape video files for your ROM collect
 );
 5. Copy the mng folder content to a snap folder in every systems folder;
 
-This process can take some time and it can be a little bit tricky.
+This process can take some time and it can be a little bit tricky. Videos scraped with Skraper ar not the best resolution, they are not as sharp as the snap pack for MAME. 
 
 
 ## Premade snap packs
