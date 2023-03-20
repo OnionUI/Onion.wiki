@@ -22,7 +22,7 @@
   - [Easy Logotweak](Third-Party-Apps#easy-logotweak)
   - [Video Player (ffplay)](Third-Party-Apps#video-player-ffplay)
 - [[Theme design]]
-- [[Advanced]]
+- [[Advanced Guides]]
   - [[Scraping artwork for games]]
   - [[Combining different systems or cores]]
 
