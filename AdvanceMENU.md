@@ -11,7 +11,7 @@ AdvanceMENU is an awesome Frontend which has the particularity to displays anima
 
 Initially ported by Trngaje and updated by Schmurtz from Onion Team, AdvanceMAME is a standalone emulator which offers better performances than Libretro Mame 2003 Plus on the Miyoo Mini.
 
-AdvanceMENU allows to add any other emulator as generic emulator thanks to the advmenu.rc configuration file.
+AdvanceMENU allows to add any other emulator as generic emulator thanks to the advmenu.rc configuration file. Other emulators run with RetroArch cores, so everything that runs on Miyoo Mini with RetroArch will run from AdvanceMENU. 
 
 https://github.com/amadvance/advancemame
 
@@ -43,7 +43,7 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 ## Instructions
 
 1. Activate AdvanceMAME core from the expert section of package manager;
-2. Download AdvanceMENU shortcut app + config files ([SDCARD.zip](https://github.com/OnionUI/Onion/files/11012286/SDCARD.zip));
+2. Download AdvanceMENU shortcut app + config files ([SDCARD.zip](https://github.com/OnionUI/Onion/files/11020994/SDCARD.zip));
 3. Unzip and copy everything to the SDCARD, confirm to replace.
 
 The shortcut app comes with the above systems preconfigured but hidden (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
@@ -67,7 +67,7 @@ This process can take some time and it can be a little bit tricky.
 
 
 ## Premade snap packs
-If you don't want to scrape your own ROM collection you can use the premade snap packs below, they are just drag and drop to the SDCARD.
+If you don't want to scrape your own ROM collection you can use the premade snap packs below, they are just drag and drop to the SDCARD. The pack uses videos have the 10 first frames already removed so it's ready to go.
 
 Download Tiny Best Set Snap Pack 12 GB ([GDRIVE link](https://drive.google.com/file/d/1FeRePIPL7yQxyn4f70mC8E_LsyiyMWb9/view?usp=drivesdk)).
 
