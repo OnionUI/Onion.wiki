@@ -4,8 +4,7 @@
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189428439-d70d00ac-3b1b-416f-a8fb-b47c8c6cead2.png" width="54"></sup>Check your firmware
 
-- **WARNING:** A new firmware version was found on devices bought in late December (version `20221216****` and `20221224****`)
-  - Make sure you download [Onion V4.0.4](https://github.com/OnionUI/Onion/releases/latest) if you have one of these versions ([more info](https://www.reddit.com/r/MiyooMini/comments/zzzpn1/warning_check_your_firmware_before_installing/)).
+- **INFO:** A new firmware version was found on devices bought in late December (version `20221216****` and `20221224****`)
   - A community firmware patch is available [here](https://www.reddit.com/r/MiyooMini/comments/104qbak/community_firmware_patch_for_new_devices/), which fixes some issues present in 1216 and 1224 firmware.
 - **IMPORTANT:** The April 2022 firmware from Miyoo (version `202204******` - [get it here](https://drive.google.com/drive/folders/1VtfcBCoIcpMIBY2FIyAtjV-Dg02JUvhG)) is the minimum requirement for Onion v3.10 and above.
 - You can check your current version in `Settings` › `Device Info` › `Version`.
@@ -33,14 +32,14 @@ upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://us
 
 ### Step 1: Preparing the SD card (only necessary for first use)
 - Stick to using SD cards from reputable brands (e.g. SanDisk or Samsung).
-  > *The SD card included with your Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.*
+  > *The SD card included with the Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.*
 - Format your SD card as `FAT32`
   > **Note:** This is not the same format as `exFAT`.
-  > If your SD card is larger than 32 GB, we recommended using a tool like [guiformat](http://ridgecrop.co.uk/index.htm?guiformat.htm) or [rufus](https://rufus.ie/).
+  > If your SD card is larger than 32 GB, we recommended using a tool like [rufus](https://rufus.ie/) or guiformat.
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
-  > The 6 folders are: `.tmp_update`, `BIOS`, `Icons`, `miyoo`, `RetroArch`, and `Themes`.  
+  > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`.  
   > Make sure that you've enabled viewing hidden folders on your operating system to correctly copy _all_ of the folders to your SD card (hit <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> on Mac).
 - The installation will begin when you insert your SD Card and boot up your Miyoo Mini.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
@@ -71,18 +70,14 @@ delete any non-working save states after upgrading.
 
 ### Step 1: Copy the installation files
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
-  > The 6 folders are: `.tmp_update`, `BIOS`, `Icons`, `miyoo`, `RetroArch`, and `Themes`.  
+  > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`.  
   > Make sure that you've enabled viewing hidden folders on your operating system to correctly copy _all_ of the folders to your SD card (hit <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> on Mac).
   - Click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
+- ***Note:** If you're upgrading from v3.9 or below, we recommend you delete the `.tmp_update` folder first.*
 
 ### Step 2: Boot up your device to begin the installation
 - The installation will begin when you boot up your Miyoo Mini.
-- If you've already got Onion installed, you'll get prompted with 3 choices:
-  - **Update (keep settings):** This will update Onion, RetroArch, emulators, and apps.
-  - **Reinstall (reset settings):** Will install everything as above, but will additionally reset all settings.
-  - **Update OS/RetroArch only:** Only update Onion system files and RetroArch.
-    > ***Emulators, apps, and configs will stay untouched.** This can possibly yield some incompatibilities, depending on which version you're upgrading from.*
-- ***Note:** If you're upgrading from v3.9 or below, we recommend you choose "Reinstall".*
+- If you've already got Onion installed, the installer will only update Onion, RetroArch, emulators, and apps - you keep all your settings.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
 ### Step 3: Check that your files are in the correct folders
