@@ -80,6 +80,8 @@ AdvanceMAME requires MAME 0.106 romset to work, you can find some rompacks on th
 
 If you download the complete romset I recommend you run BestArcade (https://github.com/Voljega/BestArcade) to remove clones, duplicates and not working roms. This will not guarantee that every ROM will run on the Mini but it's a good start.
 
+After a system update to a new version of Onion you will need to copy again the advmenu.rc file from SDCARD/RApp/advancemame/.advance folder.
+
 
 ## Configured Keymap
 
