@@ -34,7 +34,11 @@ For the game engines (ports without licensed game files) you need to supply the 
 
 **Note:** Make sure you've enabled Ports Collection in `Apps` › `Package Manager` › `Verified`.
 
+<p>&nbsp;</p>
+
 #### Common file structure
+
+<table><td>
 
 - 📁`Roms/PORTS/`
   - 📁`Games/`
@@ -50,5 +54,7 @@ For the game engines (ports without licensed game files) you need to supply the 
   - 📁`Shortcuts/`
     - 📁`[Category]/`
       - 📄`[Game name].notfound` <sub><sup>(required)</sup></sup>
+
+</td></table>
 
 <p>&nbsp;</p>
