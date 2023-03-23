@@ -36,7 +36,7 @@ For the game engines (ports without licensed game files) you need to supply the 
 
 #### Common file structure
 
-- `Roms/`
+- `Roms/PORTS/`
   - `Games/`
     - `[Game name]/`
       - `[Port files]` <sub><sup>(required)</sup></sup>
