@@ -2,7 +2,7 @@
 
 <p>&nbsp;</p>
 
-Onion's Ports Collection has been completely redone and now includes 61 game ports!  
+The Ports Collection in Onion V4.1 has been completely redone and now includes 61 game ports!  
 All the necessary files (except licensed game files) are now hosted in its own repository.
 
 [Go to Ports Collection ➜](https://github.com/OnionUI/Ports-Collection)
