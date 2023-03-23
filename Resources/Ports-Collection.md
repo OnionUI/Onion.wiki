@@ -36,19 +36,19 @@ For the game engines (ports without licensed game files) you need to supply the 
 
 #### Common file structure
 
-- `Roms/PORTS/`
-  - `Games/`
-    - `[Game name]/`
-      - `[Port files]` <sub><sup>(required)</sup></sup>
+- 📁`Roms/PORTS/`
+  - 📁`Games/`
+    - 📁`[Game folder]/`
+      - 📄`_required_files.txt`
+      - 🎁`[Port files]` <sub><sup>(required)</sup></sup>
       - ...
-      - `_required_files.txt`
-      - `[Add files specified in _required_files.txt here]` <sub><sup>(required)</sup></sup>
-  - `Imgs/`
-    - `[Game name].png` <sub><sup>(optional)</sup></sup>
-  - `Manuals/`
-    - `[Game name].pdf` <sub><sup>(optional)</sup></sup>
-  - `Shortcuts/`
-    - `[Category]/`
-      - `[Game display name].notfound` <sub><sup>(required)</sup></sup>
+      - ➕`[Add files specified in _required_files.txt here]` <sub><sup>(required)</sup></sup>
+  - 📁`Imgs/`
+    - 🖼️`[Game name].png` <sub><sup>(optional)</sup></sup>
+  - 📁`Manuals/`
+    - 📖`[Game name].pdf` <sub><sup>(optional)</sup></sup>
+  - 📁`Shortcuts/`
+    - 📁`[Category]/`
+      - 📄`[Game name].notfound` <sub><sup>(required)</sup></sup>
 
 <p>&nbsp;</p>
