@@ -34,4 +34,21 @@ For the game engines (ports without licensed game files) you need to supply the 
 
 **Note:** Make sure you've enabled Ports Collection in `Apps` › `Package Manager` › `Verified`.
 
+#### Common file structure
+
+- `Roms/`
+  - `Games/`
+    - `[Game name]/`
+      - `[Port files]` <sub><sup>(required)</sup></sup>
+      - ...
+      - `_required_files.txt`
+      - `[Add files specified in _required_files.txt here]` <sub><sup>(required)</sup></sup>
+  - `Imgs/`
+    - `[Game name].png` <sub><sup>(optional)</sup></sup>
+  - `Manuals/`
+    - `[Game name].pdf` <sub><sup>(optional)</sup></sup>
+  - `Shortcuts/`
+    - `[Category]/`
+      - `[Game display name].notfound` <sub><sup>(required)</sup></sup>
+
 <p>&nbsp;</p>
