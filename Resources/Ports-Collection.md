@@ -23,3 +23,15 @@ All the necessary files (except licensed game files) are now hosted in its own r
 </tr></table>
 
 <p>&nbsp;</p>
+
+### Installing a port
+
+The repository contains individual `7z` files for each port, as well as one `7z` file containing all ports.
+
+To install these you just have to extract the contents to the root of your SD card (merging the folders).
+
+For the game engines (ports without licensed game files) you need to supply the game files listed in the `_required_files.txt` file inside each port's folder in `Roms/PORTS/Games/`.
+
+**Note:** Make sure you've enabled Ports Collection in `Apps` › `Package Manager` under `Verified`.
+
+<p>&nbsp;</p>
