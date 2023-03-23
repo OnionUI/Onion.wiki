@@ -32,6 +32,6 @@ To install these you just have to extract the contents to the root of your SD ca
 
 For the game engines (ports without licensed game files) you need to supply the game files listed in the `_required_files.txt` file inside each port's folder in `Roms/PORTS/Games/`.
 
-**Note:** Make sure you've enabled Ports Collection in `Apps` › `Package Manager` under `Verified`.
+**Note:** Make sure you've enabled Ports Collection in `Apps` › `Package Manager` › `Verified`.
 
 <p>&nbsp;</p>
