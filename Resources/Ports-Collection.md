@@ -9,18 +9,18 @@ All the necessary files (except licensed game files) are now hosted in its own r
 
 <p>&nbsp;</p>
 
+<table align=center><tr>
+<td align=center><a href="https://user-images.githubusercontent.com/44569252/227540219-bf2734a3-9686-45d9-a32e-6ad20aa56d07.png"><img src="https://user-images.githubusercontent.com/44569252/227540283-5551c998-7bc9-4a89-af96-ac7a3de7db98.png"></a></td>
+</tr><tr>
+<td align=center valign=top><p><i>Click the image to view it in full size</i></p></td>
+</tr></table>
+
+<p>&nbsp;</p>
+
 - 24 free game ports are offered as complete packs
 - 37 game ports are available through the collection of game engines, and you are only required to supply the licensed data files from the original game
 - Pre-configured config files are included - which gives you the best settings and uniform key mapping for FPS games (*credit: axcelon*)
 - Box art is also included
-
-<p>&nbsp;</p>
-
-<table align=center><tr>
-<td align=center><a href="https://user-images.githubusercontent.com/44569252/226474430-0123c521-e96f-4603-bdf3-725ad8d2f3bc.png"><img src="https://user-images.githubusercontent.com/44569252/226474515-7750fb79-9bda-4339-ac08-457dc63da5c6.png"></a></td>
-</tr><tr>
-<td align=center valign=top><p><i>Click the image to view it in full size</i></p></td>
-</tr></table>
 
 <p>&nbsp;</p>
 
