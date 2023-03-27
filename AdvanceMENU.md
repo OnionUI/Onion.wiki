@@ -21,24 +21,24 @@ Onion 4.1 is the minimum requirement for this app shortcut to work.
 
 ## Preconfigured systems
 
-* Arcade (AdvanceMAME)
-* Arcade (MAME2003plus)
-* Atari - 2600
-* Atari - 5200
-* Atari - 7800
-* NEC - TurboGrafx CD
-* NEC - TurboGrafx-16
-* Nintendo - Game Boy
-* Nintendo - Game Boy Advance
-* Nintendo - Game Boy Color
-* Nintendo - NES
-* Nintendo - SNES
-* SNK - Neo Geo
-* Sega - CD
-* Sega - Game Gear
-* Sega - Genesis
-* Sega - Master System
-* Sony - Playstation
+* Arcade (AdvanceMAME) - .zip
+* Arcade (MAME2003plus) - .zip
+* Atari - 2600 - .zip/.a26/.bin/.7z
+* Atari - 5200 - .zip/.a52/.bin/.7z
+* Atari - 7800 - .zip/.a78
+* NEC - TurboGrafx CD - .chd/.pce/.iso/.img/.ccd
+* NEC - TurboGrafx-16 - .zip/.pce/.chd/.7z/.ccd/.iso/.img
+* Nintendo - Game Boy - .zip/.gb/.gbc/.dmg/.7z
+* Nintendo - Game Boy Advance - .zip/.bin/.gba/.7z
+* Nintendo - Game Boy Color - .zip/.gb/.gbc/.dmg/.7z
+* Nintendo - NES - .zip/.nes/.7z
+* Nintendo - SNES - .zip/.sfc/.sms/.7z
+* SNK - Neo Geo - .zip
+* Sega - CD - .chd/.iso
+* Sega - Game Gear - .zip/.bin/.gg/.7z
+* Sega - Genesis - .zip/.68k/.mdx/.md/.sgd/.smd/.gen/.bin/.7z
+* Sega - Master System - .zip/.7z/.bin/.sms
+* Sony - Playstation - .m3u
 
 
 ## Instructions
