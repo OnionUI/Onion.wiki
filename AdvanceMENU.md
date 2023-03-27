@@ -72,7 +72,9 @@ This process can take some time and it can be a little bit tricky. Videos scrape
 ## Premade snap packs
 If you don't want to scrape your own ROM collection you can use the premade snap packs below, they are just drag and drop to the SDCARD. The pack uses videos that have the 10 first frames already removed so it's ready to go.
 
-Download Tiny Best Set Snap Pack 12 GB ([GDRIVE link](https://drive.google.com/file/d/1XsaqWgfnKsVl8CVyS_3Y2mEOCseZvpzX/view?usp=drivesdk)).
+Download Tiny Best Set Snap Pack 12 GB (link will be added later).
+
+Download Tiny Best Set Snap Pack 12 GB 2x speed ([GDRIVE link](https://drive.google.com/file/d/1XsaqWgfnKsVl8CVyS_3Y2mEOCseZvpzX/view?usp=drivesdk)).
 
 Download AdvanceMAME snap Pack (https://www.advancemame.it/download). There are 8 packs with sound, or 1 without sound.
 
