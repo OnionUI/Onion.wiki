@@ -53,6 +53,8 @@ If you want to add systems that are not on that list you will have to modify the
 
 You are now good to go, you will need to scrape video files for your ROM collection and convert them to mng+mp3 files or download the premade pack for Miyoo Mini Tiny Best Set  (including PS, SegaCD and TurboGrafx CD) and the snap pack for AdvanceMAME.
 
+You will have to launch the app from the Apps section.
+
 
 ## Instructions for scraping your ROM collection
 
