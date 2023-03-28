@@ -14,15 +14,12 @@ This app comes preloaded with the 4.1.2 version.
 https://github.com/amadvance/advancemame
 
 
-<br/>
 ![image](https://user-images.githubusercontent.com/34470397/228361104-0879a3a7-a5ea-4cc9-bc3e-c971bf5a0e24.png)
 ![image](https://user-images.githubusercontent.com/34470397/228361129-051badae-5c95-4ca1-8595-b7d7aeabc70c.png)
-![image](https://user-images.githubusercontent.com/34470397/228361157-e6a7f53f-4d4a-4450-98f3-0b03bcae9600.png)<br/>
-<br/>
+![image](https://user-images.githubusercontent.com/34470397/228361157-e6a7f53f-4d4a-4450-98f3-0b03bcae9600.png)
 ![image](https://user-images.githubusercontent.com/34470397/228361197-86608c11-fc89-4b49-b029-5d536b3d75df.png)
 ![image](https://user-images.githubusercontent.com/34470397/228361211-72b4049a-1c87-4eaf-a8e7-85bdff0a9d35.png)
-![image](https://user-images.githubusercontent.com/34470397/228361229-dbb78d48-d96a-43c8-a66d-3b83106cc4b7.png)<br/>
-
+![image](https://user-images.githubusercontent.com/34470397/228361229-dbb78d48-d96a-43c8-a66d-3b83106cc4b7.png)
 
 ## Instructions
 
@@ -32,11 +29,11 @@ https://github.com/amadvance/advancemame
 3. Press Start, navigate to Emulators then with "Y" deselect all the emulators then press "A" to confirm, this ensures that you only browse one system at a time. If you want to browse more then one system, you can select them again with "Y" then confirm with "A"; 
 4. You can activate AdvanceMENU as a start application from the Tweaks app.
 
-<br/>
+
 ![image](https://user-images.githubusercontent.com/34470397/228361949-cf88379b-0693-414e-acc0-8836e05c3d5e.png)
 ![image](https://user-images.githubusercontent.com/34470397/228361966-e5738864-2c5d-41b9-9529-9043dc687140.png)
 ![image](https://user-images.githubusercontent.com/34470397/228361983-122d0187-96c6-4d12-b84a-f8a1833df675.png)
-![image](https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png)<br/>
+![image](https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png)
 
 
 ## Instructions for scraping your ROM collection
