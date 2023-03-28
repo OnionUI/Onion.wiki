@@ -7,84 +7,67 @@
 
 ## About
 
-
 AdvanceMENU is an awesome Frontend which has the particularity to displays animated thumbnails of games. The performances of this front end are impressive on low CPU devices like the Miyoo Mini but the animated thumbnails require a particular format : ".mng" files which are a kind of animated png file and a separated mp3 file.
 
-Initially ported by Trngaje and updated by Schmurtz from Onion Team, AdvanceMAME is a standalone emulator which offers better performances than Libretro Mame 2003 Plus on the Miyoo Mini.
+This app comes preloaded with the 4.1.2 version.
 
-AdvanceMENU allows to add any other emulator as generic emulator thanks to the advmenu.rc configuration file. Other emulators run with RetroArch cores, so everything that runs on Miyoo Mini with RetroArch will run from AdvanceMENU. 
 
 https://github.com/amadvance/advancemame
-
-Onion 4.1 is the minimum requirement for this app shortcut to work.
-
-
-## Preconfigured systems
-
-* Arcade (AdvanceMAME) - .zip
-* Arcade (MAME2003plus) - .zip
-* Atari - 2600 - .zip/.a26/.bin/.7z
-* Atari - 5200 - .zip/.a52/.bin/.7z
-* Atari - 7800 - .zip/.a78
-* NEC - TurboGrafx CD - .chd/.pce/.iso/.img/.ccd
-* NEC - TurboGrafx-16 - .zip/.pce/.chd/.7z/.ccd/.iso/.img
-* Nintendo - Game Boy - .zip/.gb/.gbc/.dmg/.7z
-* Nintendo - Game Boy Advance - .zip/.bin/.gba/.7z
-* Nintendo - Game Boy Color - .zip/.gb/.gbc/.dmg/.7z
-* Nintendo - NES - .zip/.nes/.7z
-* Nintendo - SNES - .zip/.sfc/.sms/.7z
-* SNK - Neo Geo - .zip
-* Sega - CD - .chd/.iso
-* Sega - Game Gear - .zip/.bin/.gg/.7z
-* Sega - Genesis - .zip/.68k/.mdx/.md/.sgd/.smd/.gen/.bin/.7z
-* Sega - Master System - .zip/.7z/.bin/.sms
-* Sony - Playstation - .m3u
+<br/>
+![image](https://user-images.githubusercontent.com/34470397/228361104-0879a3a7-a5ea-4cc9-bc3e-c971bf5a0e24.png)
+![image](https://user-images.githubusercontent.com/34470397/228361129-051badae-5c95-4ca1-8595-b7d7aeabc70c.png)
+![image](https://user-images.githubusercontent.com/34470397/228361157-e6a7f53f-4d4a-4450-98f3-0b03bcae9600.png)<br/>
+<br/>
+![image](https://user-images.githubusercontent.com/34470397/228361197-86608c11-fc89-4b49-b029-5d536b3d75df.png)
+![image](https://user-images.githubusercontent.com/34470397/228361211-72b4049a-1c87-4eaf-a8e7-85bdff0a9d35.png)
+![image](https://user-images.githubusercontent.com/34470397/228361229-dbb78d48-d96a-43c8-a66d-3b83106cc4b7.png)<br/>
 
 
 ## Instructions
 
-1. Activate AdvanceMAME core from the expert section of package manager;
-2. Download AdvanceMENU shortcut app + config files ([SDCARD.zip](https://github.com/OnionUI/Onion/files/11074907/SDCARD.zip));
-3. Unzip and copy everything to the SDCARD, confirm to replace.
+1. Activate Arcade(AdvanceMame) from the Expert section and AdvanceMENU from the Apps section of the package manager;
+2. Copy your snap files (mng+mp3) to `%ROMROOTFOLDER%\Snaps`;
+2. Launch the AdvanceMENU app from the Apps section;
+3. Press Start, navigate to Emulators then with "Y" deselect all the emulators then press "A" to confirm, this ensures that you only browse one system at a time. If you want to browse more then one system, you can select them again with "Y" then confirm with "A"; 
+4. You can activate AdvanceMENU as a start application from the Tweaks app.
 
-The shortcut app comes with the above systems preconfigured but hidden (only AdvanceMAME is visible), you will need to activate them from: start button, then Add/Remove Systems, press A on every system that you want to add or remove from the list (takes a couple of seconds on every system) then press A on refresh list.
-
-If you want to add systems that are not on that list you will have to modify the config files and add new lines of code for every system that you need that's not included. There is a section at the end explaining this process (under construction). This is not recommended for beginners.
-
-You are now good to go, you will need to scrape video files for your ROM collection and convert them to mng+mp3 files or download the premade pack for Miyoo Mini Tiny Best Set  (including PS, SegaCD and TurboGrafx CD) and the snap pack for AdvanceMAME.
-
-You will have to launch the app from the Apps section.
+<br/>
+![image](https://user-images.githubusercontent.com/34470397/228360598-2e3e57c0-14a1-4436-91fc-bf9061002fe2.png)
+![image](https://user-images.githubusercontent.com/34470397/228360689-e2e1ada8-3a7e-407d-8282-14ad97d94143.png)
+![image](https://user-images.githubusercontent.com/34470397/228360728-f67e33d4-f572-4760-ac2e-fca49146408f.png)
+![image](https://user-images.githubusercontent.com/34470397/228361276-88c37a0f-835d-49e7-a4a5-053761488f87.png)
+![image](https://user-images.githubusercontent.com/34470397/228360750-2381c9e4-2f5d-46ee-a461-748dcef8e331.png)<br/>
 
 
 ## Instructions for scraping your ROM collection
 
 1. Download Skraper (https://www.skraper.net/)
 2. Scrape your ROM collection every system at a time and on the media tab select only videos;
-3. On the OnionUI SDCARD find RApp/advancemame/tools/roms management/mp4 to mng folder, copy it's content to your PC and then copy the video
-[remove10.zip](https://github.com/OnionUI/Onion/files/11074794/remove10.zip)
- files to the videos folder, every system at a time, and run the script to convert to mng+mp3 files;
-4. Skraper video files start with 10 frames that are black, so when viewing inside the app they look like buffering, so I made a script that removes the first 10 frames of every .mng file inside a folder. Download the script, copy it to your mng folder then run it. This step is optional. ([remove10.zip](https://github.com/OnionUI/Onion/files/11074795/remove10.zip));
-5. Copy the mng folder content to a snap folder in every systems folder;
+3. On the OnionUI SDCARD find the folder `App\AdvanceMENU\tools\Roms_and_Medias_Management\mp4_to_mng`, copy it to your PC, make a new folder named videos and then copy the video files there, every system at a time, and run the script to convert to mng+mp3 files;
+4. Skraper video files start with 10 frames that are black so I made a script that removes the first 10 frames of every .mng file inside a folder. Download the script, copy it to your mng folder then run it. This step is optional. ([remove10.zip](https://github.com/OnionUI/Onion/files/11074795/remove10.zip));
+5. Copy the mng folder content to the Snaps folder in every systems folder.
 
 This process can take some time and it can be a little bit tricky. Videos scraped with Skraper ar not the best resolution, they are not as sharp as the snap pack for MAME. 
 
 
 ## Premade snap packs
+
 If you don't want to scrape your own ROM collection you can use the premade snap packs below, they are just drag and drop to the SDCARD. The pack uses videos that have the 10 first frames already removed so it's ready to go.
-
-Download Tiny Best Set Snap Pack 12 GB (link will be added later).
-
-Download Tiny Best Set Snap Pack 12 GB 2x speed ([GDRIVE link](https://drive.google.com/file/d/1XsaqWgfnKsVl8CVyS_3Y2mEOCseZvpzX/view?usp=drivesdk)).
 
 Download AdvanceMAME snap Pack (https://www.advancemame.it/download). There are 8 packs with sound, or 1 without sound.
 
+Download Tiny Best Set Snap Pack 12 GB (link will be added later).
+
+Download Tiny Best Set Snap Pack 12 GB 2x speed, audio out of sync ([GDRIVE link](https://drive.google.com/file/d/1XsaqWgfnKsVl8CVyS_3Y2mEOCseZvpzX/view?usp=drivesdk)).
+
 
 ## Other
+
 AdvanceMAME requires MAME 0.106 romset to work, you can find some rompacks on the link with the AdvanceMAME snap pack.
 
 If you download the complete romset I recommend you run BestArcade (https://github.com/Voljega/BestArcade) to remove clones, duplicates and not working roms. This will not guarantee that every ROM will run on the Mini but it's a good start.
 
-After a system update to a new version of Onion you will need to copy again the advmenu.rc file from SDCARD/RApp/advancemame/.advance folder.
+For PSX, if you use .m3u files and you don't want to have duplicates, you will need to edit `BIOS\.advance\advmenu.rc`, find `emulator_roms_filter "PSX"` and leave only `*.m3u`. 
 
 
 ## Configured Keymap
@@ -128,7 +111,4 @@ After a system update to a new version of Onion you will need to copy again the 
 <tr><td>  <kbd>START</kbd> + <kbd>B</kbd>                 </td><td>  Start recording mng file, <kbd>START</kbd> to stop  </td></tr>
 </table>
 
-## Advanced section - adding systems not on the list
-
-*Under construction*
 
