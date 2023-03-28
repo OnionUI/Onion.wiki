@@ -11,8 +11,9 @@ AdvanceMENU is an awesome Frontend which has the particularity to displays anima
 
 This app comes preloaded with the 4.1.2 version.
 
-
 https://github.com/amadvance/advancemame
+
+
 <br/>
 ![image](https://user-images.githubusercontent.com/34470397/228361104-0879a3a7-a5ea-4cc9-bc3e-c971bf5a0e24.png)
 ![image](https://user-images.githubusercontent.com/34470397/228361129-051badae-5c95-4ca1-8595-b7d7aeabc70c.png)
@@ -32,11 +33,10 @@ https://github.com/amadvance/advancemame
 4. You can activate AdvanceMENU as a start application from the Tweaks app.
 
 <br/>
-![PackageManager_001](https://user-images.githubusercontent.com/34470397/228361949-cf88379b-0693-414e-acc0-8836e05c3d5e.png)
-![PackageManager_002](https://user-images.githubusercontent.com/34470397/228361966-e5738864-2c5d-41b9-9529-9043dc687140.png)
-![Tweaks_000](https://user-images.githubusercontent.com/34470397/228361983-122d0187-96c6-4d12-b84a-f8a1833df675.png)
-![MainUI_002](https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png)
-<br/>
+![image](https://user-images.githubusercontent.com/34470397/228361949-cf88379b-0693-414e-acc0-8836e05c3d5e.png)
+![image](https://user-images.githubusercontent.com/34470397/228361966-e5738864-2c5d-41b9-9529-9043dc687140.png)
+![image](https://user-images.githubusercontent.com/34470397/228361983-122d0187-96c6-4d12-b84a-f8a1833df675.png)
+![image](https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png)<br/>
 
 
 ## Instructions for scraping your ROM collection
