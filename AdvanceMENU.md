@@ -32,11 +32,11 @@ https://github.com/amadvance/advancemame
 4. You can activate AdvanceMENU as a start application from the Tweaks app.
 
 <br/>
-![image](https://user-images.githubusercontent.com/34470397/228360598-2e3e57c0-14a1-4436-91fc-bf9061002fe2.png)
-![image](https://user-images.githubusercontent.com/34470397/228360689-e2e1ada8-3a7e-407d-8282-14ad97d94143.png)
-![image](https://user-images.githubusercontent.com/34470397/228360728-f67e33d4-f572-4760-ac2e-fca49146408f.png)
-![image](https://user-images.githubusercontent.com/34470397/228361276-88c37a0f-835d-49e7-a4a5-053761488f87.png)
-![image](https://user-images.githubusercontent.com/34470397/228360750-2381c9e4-2f5d-46ee-a461-748dcef8e331.png)<br/>
+![PackageManager_001](https://user-images.githubusercontent.com/34470397/228361949-cf88379b-0693-414e-acc0-8836e05c3d5e.png)
+![PackageManager_002](https://user-images.githubusercontent.com/34470397/228361966-e5738864-2c5d-41b9-9529-9043dc687140.png)
+![Tweaks_000](https://user-images.githubusercontent.com/34470397/228361983-122d0187-96c6-4d12-b84a-f8a1833df675.png)
+![MainUI_002](https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png)
+<br/>
 
 
 ## Instructions for scraping your ROM collection
