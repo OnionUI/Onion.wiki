@@ -53,9 +53,7 @@ If you don't want to scrape your own ROM collection you can use the premade snap
 
 Download AdvanceMAME snap Pack (https://www.advancemame.it/download). There are 8 packs with sound, or 1 without sound.
 
-Download Tiny Best Set Snap Pack 12 GB (link will be added later).
-
-Download Tiny Best Set Snap Pack 12 GB 2x speed, audio out of sync ([GDRIVE link](https://drive.google.com/file/d/1XsaqWgfnKsVl8CVyS_3Y2mEOCseZvpzX/view?usp=drivesdk)).
+Download Tiny Best Set Snap Pack 12 GB ([GDRIVE](https://drive.google.com/file/d/1KoHhrSxNa3u--W2rhGIwRdPQguP52tqD/view?usp=sharing)).
 
 
 ## Other
