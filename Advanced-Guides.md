@@ -2,6 +2,12 @@
 
 <p>&nbsp;</p>
 
+## AdvanceMENU - *an alternative frontend with video previews*
+
+[Read here](advancemenu)
+
+<p>&nbsp;</p>
+
 ## Scraping box artwork for games 
 
 [Read here](Scraping-artwork-for-games)
