@@ -22,6 +22,7 @@
   - [Video Player (ffplay)](Third-Party-Apps#video-player-ffplay)
 - [[Theme design]]
 - [[Advanced Guides]]
+  - [[AdvanceMENU]]
   - [[Scraping artwork for games]]
   - [[Combining different systems or cores]]
 
