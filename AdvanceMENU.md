@@ -7,33 +7,51 @@
 
 ## About
 
-AdvanceMENU is an awesome Frontend which has the particularity to displays animated thumbnails of games. The performances of this front end are impressive on low CPU devices like the Miyoo Mini but the animated thumbnails require a particular format : ".mng" files which are a kind of animated png file and a separated mp3 file.
+[AdvanceMENU](http://www.advancemame.it/menu-readme) is an awesome frontend which has the ability to display video thumbnails of games. The performance of this frontend are impressive on low CPU devices like the Miyoo Mini. The animated thumbnails require a particular format, `.mng` files, which are a type of animated `.png` file and a separated `.mp3` sound file.
 
-This app comes preloaded with the 4.1.2 version.
+<p>&nbsp;</p>
 
-https://github.com/amadvance/advancemame
+*This app is included in Onion 4.1.2*
 
+<p>&nbsp;</p>
 
-![image](https://user-images.githubusercontent.com/34470397/228361104-0879a3a7-a5ea-4cc9-bc3e-c971bf5a0e24.png)
-![image](https://user-images.githubusercontent.com/34470397/228361129-051badae-5c95-4ca1-8595-b7d7aeabc70c.png)
-![image](https://user-images.githubusercontent.com/34470397/228361157-e6a7f53f-4d4a-4450-98f3-0b03bcae9600.png)
-![image](https://user-images.githubusercontent.com/34470397/228361197-86608c11-fc89-4b49-b029-5d536b3d75df.png)
-![image](https://user-images.githubusercontent.com/34470397/228361211-72b4049a-1c87-4eaf-a8e7-85bdff0a9d35.png)
-![image](https://user-images.githubusercontent.com/34470397/228361229-dbb78d48-d96a-43c8-a66d-3b83106cc4b7.png)
+<table><tr>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361104-0879a3a7-a5ea-4cc9-bc3e-c971bf5a0e24.png"></td>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361129-051badae-5c95-4ca1-8595-b7d7aeabc70c.png"></td>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361157-e6a7f53f-4d4a-4450-98f3-0b03bcae9600.png"></td>
+</tr><tr>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361197-86608c11-fc89-4b49-b029-5d536b3d75df.png"></td>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361211-72b4049a-1c87-4eaf-a8e7-85bdff0a9d35.png"></td>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361229-dbb78d48-d96a-43c8-a66d-3b83106cc4b7.png"></td>
+</tr></table>
+
+<p>&nbsp;</p>
 
 ## Instructions
 
-1. Activate Arcade(AdvanceMame) from the Expert section and AdvanceMENU from the Apps section of the package manager;
-2. Copy your snap files (mng+mp3) to `%ROMROOTFOLDER%\Snaps`;
-2. Launch the AdvanceMENU app from the Apps section;
-3. Press Start, navigate to Emulators then with "Y" deselect all the emulators then press "A" to confirm, this ensures that you only browse one system at a time. If you want to browse more then one system, you can select them again with "Y" then confirm with "A"; 
-4. You can activate AdvanceMENU as a start application from the Tweaks app.
+1. AdvanceMENU from the Apps section of the package manager
+2. Copy your snap files (`mng`+`mp3`) to `%ROMROOTFOLDER%/Snaps`
+3. Launch the AdvanceMENU app from the Apps section
+4. To show games from a specific emulator:
+   - Press <kbd>START</kbd> and navigate to Emulators
+   - Press <kbd>Y</kbd> to deselect each of the emulators
+   - Press <kbd>A</kbd> to confirm
+   - Now to can press <kbd>A</kbd> on any system to show games specific to that system
+   - If you want to browse more then one system, you can select them again by pressing <kbd>Y</kbd> and confirming with <kbd>A</kbd>
 
+From any regular game list, press <kbd>Y</kbd> and select "Open AdvanceMENU" to launch it to the list's specific emulator.
 
-![image](https://user-images.githubusercontent.com/34470397/228361949-cf88379b-0693-414e-acc0-8836e05c3d5e.png)
-![image](https://user-images.githubusercontent.com/34470397/228361966-e5738864-2c5d-41b9-9529-9043dc687140.png)
-![image](https://user-images.githubusercontent.com/34470397/228361983-122d0187-96c6-4d12-b84a-f8a1833df675.png)
-![image](https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png)
+Furthermore, you can also set AdvanceMENU to be the start application, this is done via `Apps` › `Tweaks` › `System` › `Startup...` › `Start application`.
+
+<p>&nbsp;</p>
+
+<table><tr>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361949-cf88379b-0693-414e-acc0-8836e05c3d5e.png"></td>
+<td><img src="https://user-images.githubusercontent.com/34470397/228361983-122d0187-96c6-4d12-b84a-f8a1833df675.png"></td>
+<td><img src="https://user-images.githubusercontent.com/34470397/228362003-2171d9b5-9f74-46d8-ac23-84c7015dd5b9.png"></td>
+</tr></table>
+
+<p>&nbsp;</p>
 
 
 ## Instructions for scraping your ROM collection
@@ -46,6 +64,8 @@ https://github.com/amadvance/advancemame
 
 This process can take some time and it can be a little bit tricky. Videos scraped with Skraper ar not the best resolution, they are not as sharp as the snap pack for MAME. 
 
+<p>&nbsp;</p>
+
 
 ## Premade snap packs
 
@@ -55,6 +75,8 @@ Download AdvanceMAME snap Pack (https://www.advancemame.it/download). There are 
 
 Download Tiny Best Set Snap Pack 12 GB ([GDRIVE](https://drive.google.com/file/d/1KoHhrSxNa3u--W2rhGIwRdPQguP52tqD/view?usp=sharing)).
 
+<p>&nbsp;</p>
+
 
 ## Other
 
@@ -63,6 +85,8 @@ AdvanceMAME requires MAME 0.106 romset to work, you can find some rompacks on th
 If you download the complete romset I recommend you run BestArcade (https://github.com/Voljega/BestArcade) to remove clones, duplicates and not working roms. This will not guarantee that every ROM will run on the Mini but it's a good start.
 
 For PSX, if you use .m3u files and you don't want to have duplicates, you will need to edit `BIOS\.advance\advmenu.rc`, find `emulator_roms_filter "PSX"` and leave only `*.m3u`. 
+
+<p>&nbsp;</p>
 
 
 ## Configured Keymap
@@ -80,6 +104,8 @@ For PSX, if you use .m3u files and you don't want to have duplicates, you will n
 <tr><td>  <kbd>START</kbd>                      </td><td>  Display main menu  </td></tr>
 <tr><td>  <kbd>SELECT</kbd>                     </td><td>  Change current display mode (Full, mixed, tile small, tile big, enormous...)  </td></tr>
 </table>
+
+<p>&nbsp;</p>
 
 ### AdvanceMAME
 
