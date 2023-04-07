@@ -19,8 +19,107 @@ All the necessary files (except licensed game files) are now hosted in its own r
 
 - 24 free game ports are offered as complete packs
 - 37 game ports are available through the collection of game engines, and you are only required to supply the licensed data files from the original game
+- Box arts are also included
 - Pre-configured config files are included - which gives you the best settings and uniform key mapping for FPS games (*credit: axcelon*)
-- Box art is also included
+<details>
+<summary align="right"><i>Click to see FPS key mapping</i><sub> (By axcelon)</sub></summary> 
+<table><td>
+
+```
+Generic Layout:
+===============
+L1                                    R1
+Strafe left                           Strafe right                           
+L2                                    R2
+Previous weapon                           Next weapon
+
+
+            ↑                                    X
+       Move forward                           Interact
+
+   ←                  →                  Y                  A
+Turn left         Turn right         Shoot          Jump/Strafe/etc.
+
+            ↓                                    B
+        Move backward                            Run
+
+
+         Select                              Start
+         Map/other                           Pause
+
+                           Menu
+                           Quick switcher
+
+
+-------------------------------------------------------------------------------------
+
+
+Quake Layout:
+=============
+L1                                    R1
+Strafe left                           Strafe right                           
+L2                                    R2
+Look up                                    Look down
+
+
+            ↑                                    X
+        Move forward                           Freelook
+
+    ←                  →                Y                  A
+ Turn left         Turn right         Shoot           Change weapon
+
+            ↓                                    B
+       Move backward                            Jump
+
+
+         Select                                    Start
+         Walk toggle                               Pause
+
+                           Menu
+                       Quick switcher
+
+-------------------------------------------------------------------------------------
+
+
+Duke3D Layout:
+==============
+L1                                    R1
+Strafe left                           Strafe right                           
+ALT
+Map
+L2                                    R2
+Last weapon used                  Quick kick
+
+ALT
+Use inventory
+
+            ↑                                    X
+         Move forward                           Interact
+         ALT                                    ALT
+         Inventory right                        Aim up
+   ←                  →                  Y                  A
+   Turn left         Turn right         Shoot                  Crouch
+   ALT                  ALT             ALT                  
+   Prev. weapon         Next weapon     Center view
+            ↓                                    B
+        Move backward                           Jump
+        ALT                                     ALT
+        Inventory left                          Aim down
+
+
+        Select                                    Start
+       Modifier (ALT)                           Quickturn
+
+                           Menu
+                           Pause
+
+```
+
+
+<img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 <p>&nbsp;</p>
 
