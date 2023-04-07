@@ -91,7 +91,7 @@ Please always use one of these 3 scripts as template to add your own port.
 > * `GameDataFile` : the file in the GameDir directory which will be used to detect the presence of the game when running `~Import ports` script from the rom list. If it is not specified then `GameExecutable` will be used for port detection.
 > * `KillAudioserver` set it to 1 if your port requires to kill audioserver (it will be restored automatically when you close your port after)
 > * `PerformanceMode` set it to 1 if you use a demanding port 
-> * `Arguments` : use this field to parameter additional args to the launch command line
+> * `Arguments` : use this field to parameter additional args to the launch command line. (See [Duke Nukem](https://github.com/OnionUI/Ports-Collection/blob/main/Duke%20nukem%203D%20(eduke32)/Roms/PORTS/Shortcuts/FPS%20-%20Duke%20Collection%20(eduke32)/Duke%20nukem%203D%20(eduke32).notfound) as example)
 > * `touch /tmp/disable_menu_button` : use this flag only if you want to disable the monitoring of menu button pressing but Onion keymon, the you can remap the menu button in your port. (Useful in games which requires many buttons). Don't forget to insert `rm -f /tmp/disable_menu_button` at the end of your script.
 > * `running command line` : Do not modify this (it is standardized) 
 
