@@ -71,3 +71,40 @@ For the game engines (ports without licensed game files) you need to supply the 
 6. Then just fill each folder in `Roms/PORTS/Games` with your old assets.
 7. We have pre-configured many things, so during your copy past of assets do not override the existing files.
 8. Then run the `~import ports` script from the ports games list : it will refresh the list of ports which are present.
+
+### How to add your own port
+
+Ports are now launched with the script included in their shortcut. The shortcuts are named 
+These shortcut scripts are standardized in 3 different kind : 
+* Standalone port launcher (for example [Hocoslamfy](https://github.com/OnionUI/Ports-Collection/blob/main/Hocoslamfy/Roms/PORTS/Shortcuts/Reflex/Hocoslamfy.notfound)
+* Retroarch port launcher (for example [Dinothawr](https://github.com/OnionUI/Ports-Collection/blob/main/Dinothawr/Roms/PORTS/Shortcuts/Puzzle%20games/Dinothawr.notfound))
+* Python port launcher (for example [Double Cross](https://github.com/OnionUI/Ports-Collection/blob/main/Double%20Cross%20v.2.0%20(PyGame)/Roms/PORTS/Shortcuts/Puzzle%20games/Double%20Cross%20v.2.0%20(PyGame).notfound))
+
+Please always use one of these 3 scripts as template to add your own port.
+
+**Descriptions of the scripts settings : **
+> * `GameName` : the name that will displayed in the Onion Time Tracker app
+> * `GameDir` : the name of the directory which contains your game assets `Roms/PORTS/Games/[Game folder]/`
+> * `GameExecutable` : the filename of the binary that will be launched from the GameDir directory
+> * `GameDataFile` : the file in the GameDir directory which will be used to detect the presence of the game when running `~Import ports` script from the rom list. If it is not specified then `GameExecutable` will be used for port detection.
+> * `KillAudioserver` set it to 1 if your port requires to kill audioserver (it will be restored automatically when you close your port after)
+> * `PerformanceMode` set it to 1 if you use a demanding port 
+> * `Arguments` : use this field to parameter additional args to the launch command line
+> * `touch /tmp/disable_menu_button` : use this flag only if you want to disable the monitoring of menu button pressing but Onion keymon, the you can remap the menu button in your port. (Useful in games which requires many buttons). Don't forget to insert `rm -f /tmp/disable_menu_button` at the end of your script.
+> * `running command line` : Do not modify this (it is standardized) 
+
+**Specific to retroarch script : **
+> * `Core` : then name of the core that will be used without `_libretro.so`, for example `ecwolf` for Wolfenstein
+> * `RomDir` : similar to `GameDir` : it is the path where your rom is located in `Roms/PORTS/Games/[Game folder]/`
+> * `RomFile` : it is the name of the rom that will be passed as a parameter to the retroarch core, will be also used to detect the presence of the game when running `~Import ports` script from the rom list. (the `Core` will be used for detection if not specified).
+
+
+**Notes about the `~Import ports` script :**
+
+The import script read the content of each shortcuts (.port and .notfound) files to find the field `GameDataFile`.
+GameDataFile="CP01.MAP" for example. If the file CP01.MAP exists in the `Roms/PORTS/Games/[Game folder]/` directory  then the shortcut is renamed with `.port` extension and will be displayed in the roms list otherwise it will be name with `.notfound`.
+
+
+
+
+
