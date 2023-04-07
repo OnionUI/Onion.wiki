@@ -22,7 +22,7 @@ All the necessary files (except licensed game files) are now hosted in its own r
 - Box arts are also included
 - Pre-configured config files are included - which gives you the best settings and uniform key mapping for FPS games (*credit: axcelon*)
 <details>
-<summary align="right"><i>Click to see FPS key mapping</i><sub> (By axcelon)</sub></summary> 
+<summary align="right"><i><B>Click to see FPS key mapping</B></i><sub> (By axcelon)</sub></summary> 
 <table><td>
 
 ```
