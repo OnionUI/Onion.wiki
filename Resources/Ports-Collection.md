@@ -125,7 +125,7 @@ Use inventory
 
 ### Installing a port
 
-The repository contains individual `7z` files for each port, as well as one `7z` file containing all ports.
+[The ports repository](https://github.com/OnionUI/Ports-Collection) contains individual `7z` files for each port, as well as one `7z` file containing all ports.
 
 To install these you just have to extract the contents to the root of your SD card (merging the folders).
 
