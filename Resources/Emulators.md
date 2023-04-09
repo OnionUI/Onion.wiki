@@ -439,6 +439,8 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 > - <kbd>SELECT</kbd> toggles the onscreen keyboard, <kbd>L</kbd> & <kbd>R</kbd> are mapped to the mouse buttons.
 > - This emulator will play Amiga CD32 games though some perform better than others.
 > - Setting CPU speed to -700 (negative 700) in the Retroarch menu may improve A1200/CD32 performance.
+> - Other Core Settings that might be useful for some games are frameskip set to 1, or setting off the blitter wait in Video options.
+> - Some games will have stuttering audio or behave very slow regardless of the CPU speed, frameskip etc. Many of this games will work fine if you find another format for them. .hdf (hard disk files) are the most problematic. .adf or .lha games usually work better although you might have to open RA options to switch or add floppy disks when required. If you find a game that won't run correctly no matter the options you set for it, simply try to find another version in another format.
 
 <img alt="verified" src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
 </td></table>
