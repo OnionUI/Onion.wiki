@@ -26,8 +26,6 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 
 *An app for easily updating the Miyoo Mini boot logo.*
 
-**WARNING:** Devices with new firmware (`20221216****` and `20221224****`) should not attempt this. Please hold off until we get the new devices tested.
-
 <p align="center">
 <a href="https://github.com/schmurtzm/Miyoo-Mini-easy-logotweak"><img title="Easy Logotweak By Schmurtz" width="280px" src="https://user-images.githubusercontent.com/98862735/189468731-c8ee3660-92e2-4cf4-aba6-32ff38a264c0.png" /><br/>Get it here</a>
 </p>
