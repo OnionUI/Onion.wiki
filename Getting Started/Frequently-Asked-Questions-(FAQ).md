@@ -194,6 +194,22 @@ There can be a few reasons why you may find a specific system does not launch ga
 <p>&nbsp;</p>
 </details>
 
+### I have a red frame / rectangle displayed around the edge of the screen?
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+This red frame indicate that your battery level is low. This warning avoids bad surprises on low battery during playing session. 
+
+Charge your device to make it disappear.
+> Notes:  
+> You can configure / disable this low battery warning in Tweaks app (section "User interface").
+
+<img src="https://user-images.githubusercontent.com/44569252/189995592-9d9e4702-e237-40a2-a0b7-b5e4578f0d7d.png">
+</td></table>
+<p>&nbsp;</p>
+</details>
 
 ### I have upgraded to a newer version of Onion and some <u>games are running slower or too fast</u>? 
 
@@ -227,7 +243,6 @@ If this still does not work for you, you can disable the next auto-resume by ins
 </td></table>
 <p>&nbsp;</p>
 </details>
-
 
 ### Why are my <u>favorites deleted</u> or missing thumbnails?
 
