@@ -30,10 +30,10 @@
   - [**Atari 2600** ✔](#atari-2600-)
   - [**Atari 5200** ✔](#atari-5200-)
   - [**Atari 7800** ✔](#atari-7800-)
-  - [**Atari Jaguar** ✔](#atari-jaguar-)
+  - [Atari Jaguar ⚠](#atari-jaguar-)
   - [Atari ST/STE/TT/Falcon ⚠](#atari-ststettfalcon-)
   - [**Coleco - ColecoVision** ✔](#coleco---colecovision-)
-  - [Commodore 64/VIC-20/PET ⚠](#commodore-64vic-20pet-)
+  - [**Commodore 64/VIC-20/PET** ✔](#commodore-64vic-20pet-)
   - [**Commodore - Amiga & Amiga CD32**  ✔](#commodore---amiga--amiga-cd32--)
   - [Commodore - Amiga CD32 (uae4arm) ⚠](#commodore---amiga-cd32-uae4arm-)
   - [**Fairchild Channel F** ✔](#fairchild-channel-f-)
@@ -356,7 +356,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### **Atari Jaguar** ✔
+### Atari Jaguar ⚠
 
 <table><td><br/>
 
@@ -409,7 +409,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 </td></table>
 
 
-### Commodore 64/VIC-20/PET ⚠
+### **Commodore 64/VIC-20/PET** ✔
 
 <table><td><br/>
 
