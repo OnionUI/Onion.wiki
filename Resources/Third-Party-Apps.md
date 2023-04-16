@@ -132,19 +132,3 @@ Then<br/>
 Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
 
 <p>&nbsp;</p>
-
-## Additional ports and standalones
-
-[Cannonball (OutRun).zip](https://github.com/jimgraygit/Onion/files/8837790/Cannonball.OutRun.zip)  
-[dinothawr.zip](https://github.com/jimgraygit/Onion/files/8837791/dinothawr.zip)  
-[Duke Nukem 3D.zip](https://github.com/jimgraygit/Onion/files/8837792/Duke.Nukem.3D.zip)  
-[ECWolf (Wolfenstein).zip](https://github.com/jimgraygit/Onion/files/8837793/ECWolf.Wolfenstein.zip)  
-[MRBoom (Bomberman).zip](https://github.com/jimgraygit/Onion/files/8837794/MRBoom.Bomberman.zip)  
-[Powder118 (Full Game).zip](https://github.com/jimgraygit/Onion/files/8837795/Powder118.Full.Game.zip)  
-[PRBoom (Doom).zip](https://github.com/jimgraygit/Onion/files/8837796/PRBoom.Doom.zip)  
-[Reminiscence (Flashback).zip](https://github.com/jimgraygit/Onion/files/8837797/Reminiscence.Flashback.zip)  
-[TyrQuake (Quake).zip](https://github.com/jimgraygit/Onion/files/8837798/TyrQuake.Quake.zip)  
-[vvvvvv_miyoomini.zip](https://github.com/jimgraygit/Onion/files/8837799/vvvvvv_miyoomini.zip)  
-[xRick (Rick Dangerous).zip](https://github.com/jimgraygit/Onion/files/8837800/xRick.Rick.Dangerous.zip)  
-
-<p>&nbsp;</p>
