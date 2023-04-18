@@ -35,6 +35,7 @@ upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://us
   > *The SD card included with the Miyoo Mini is known to be slow, and will likely ruin your experience and/or data.*
 - Format your SD card as `FAT32`
   > **Note:** This is not the same format as `exFAT`.
+  > FAT32 is known as `MS-DOS (FAT)` on Mac.
   > If your SD card is larger than 32 GB, we recommended using a tool like [rufus](https://rufus.ie/) or guiformat.
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
