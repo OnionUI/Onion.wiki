@@ -167,7 +167,7 @@ For the game engines (ports without licensed game files) you need to supply the 
 3. Enable "Ports Collection" in Package Manager app
 4. Get the "the full Ports-Collection" from [the official repository](https://github.com/OnionUI/Ports-Collection) (first link in the description).
 5. Decompress the archive on your SD card
-6. Then just fill each folder in `Roms/PORTS/Games` with your old assets.
+6. Then just fill each folder in `Roms/PORTS/Games/[Game folder]/` with your old assets.
 7. We have pre-configured many things, so during your copy past of assets do not override the existing files.
 8. Then run the `~import ports` script from the ports games list : it will refresh the list of ports which are present.
 
