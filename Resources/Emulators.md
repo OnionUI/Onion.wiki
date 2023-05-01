@@ -1255,7 +1255,7 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 <table><td><br/>
 
 - Emulator: OpenBOR Standalone
-- Rom Folder: `RApp/OpenBOR/paks`
+- Rom Folder: `OPENBOR`
 - Extensions: `.pak`
 - Bios: None
 
