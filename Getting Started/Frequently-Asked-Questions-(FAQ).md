@@ -272,6 +272,10 @@ Onion does include a Tweaks tool which can repair the corruption. This tool is l
 If a RetroArch core fails abruptly or has memory leak issues, it can sometimes cause a game to freeze.  
 Exiting the game with the <kbd>MENU</kbd> button during this failure, may on rare occasions, corrupt the play activity database.
 
+FIX 1 (Mainly for 4.2 beta users)  
+If you have a `playActivityTMP.db` file in `/mnt/SDCARD/Saves/CurrentProfile/saves/`, just rename it to `playActivity.db`
+
+FIX 2  
 Onion keeps versioned backups of your play activity in case of such corruption:
 
 - Versioned backups are created and stored in `/mnt/SDCARD/Saves/CurrentProfile/saves/PlayActivityBackup/`.
