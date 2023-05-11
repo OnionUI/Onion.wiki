@@ -860,8 +860,8 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Bios: `PSXONPSP660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
 
 > **Important:**  
-> Roms in `.bin` format _must_ have accompanying `.cue` files or they will not be displayed. 
-> Onion can generate `.cue` files automatically  `Apps` > `Tweaks` > `Tools` > `Generate Cue Files for PSX Games`).
+> Roms in `.bin` format _must_ have accompanying `.cue` files or they will not be displayed.  
+> Onion can generate `.cue` files automatically (`Apps` > `Tweaks` > `Tools` > `Generate Cue Files for PSX Games`).  
 > Alternatively, you can create `.cue` files using a free online tool such as [cue-maker](https://www.duckstation.org/cue-maker/).  
 
 > All Bios files are 512kb in size and are case sensitive, they must be named _exactly_ as shown above.  
