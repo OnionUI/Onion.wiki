@@ -856,13 +856,17 @@ For more detailed information and tips on Arcade emulation, checkout the awesome
 - Emulator: **lr-pcsx-rearmed**
 - Recommended Romset: `"files for CHD-PSX-USA"`
 - Rom Folder: `PS`
-- Extensions: `.bin` `.chd` `.img` `.mdf` `.pbp` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
+- Extensions: `.chd` `.pbp` `.bin/.cue` `.img` `.mdf` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
 - Bios: `PSXONPSP660.bin`, `scph101.bin`, `scph7001.bin`, `scph5501.bin`, `scph1001.bin`
 
 > **Important:**  
+> Roms in `.bin` format _must_ have accompanying `.cue` files or they will not be displayed. 
+> Onion can generate `.cue` files automatically  `Apps` > `Tweaks` > `Tools` > `Generate Cue Files for PSX Games`).
+> Alternatively, you can create `.cue` files using a free online tool such as [cue-maker](https://www.duckstation.org/cue-maker/).  
+
 > All Bios files are 512kb in size and are case sensitive, they must be named _exactly_ as shown above.  
-> Using ` PSXONPSP660.bin` bios is recommended for best performance. Adding other bios may increase compatibility.  
-> If you experience issues loading games, you can use [md5 checker](http://getmd5checker.com/) to verify your bios files against the md5sum provided in the [official core documentation](https://docs.libretro.com/library/pcsx_rearmed/).  
+> Using the `PSXONPSP660.bin` bios is recommended for best compatibility.  
+> If you experience issues loading games, you can use [md5 checker](http://getmd5checker.com/) to verify your bios files against the md5sum provided in the [official core documentation](https://docs.libretro.com/library/pcsx_rearmed/).
 
 > **Notes**  
 > Rewind and Fast Forward capability should be disabled while playing PSX as performance may suffer greatly. 
