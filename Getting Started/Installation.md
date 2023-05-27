@@ -16,7 +16,7 @@
 </td><td>
 
 We can't take responsibility if your device is bricked in the process of  
-upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png).
+upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png) - beware that the guide contains an outdated link to lemiyoo.cn, we provide an alternative download link above.
 
 </td></tr></table>
 
