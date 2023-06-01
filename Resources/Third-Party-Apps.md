@@ -2,16 +2,6 @@
 
 Here you will find a selection of third party applications and tools compatible with Onion.
 
-## IconThemer
-
-<sup>by Dawning Anchors</sup>
-
-*A little thingamajig for applying icons provided by themes.*
-
-This is a temporary tool for applying icon packs from themes like CyberOnion and TRON. A more permanent solution will get added to Onion soon.
-
-Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/IconThemer_v1.3.zip) (place the contents of the zip file at the root of your SD card)
-
 ## Easy Logotweak
 
 <sup>by Schmurtz</sup>
@@ -24,6 +14,16 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 
 Many built in logos to choose from and the ability to add your own.  
 This utility will modify your firmware, there is a (very low) risk of bricking your device if you do something wrong so please take the time to read and follow the instructions carefully. 
+
+## IconThemer
+
+<sup>by Dawning Anchors</sup>
+
+*A little thingamajig for applying icons provided by themes.*
+
+This is a temporary tool for applying icon packs from themes like CyberOnion and TRON. A more permanent solution will get added to Onion soon.
+
+Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/IconThemer_v1.3.zip) (place the contents of the zip file at the root of your SD card)
 
 ## Video Player (ffplay)
 
