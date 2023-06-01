@@ -29,7 +29,7 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 
 <sup>by XK9274</sup>
 
-[Link](https://github.com/XK9274/screencap-toolkit-miyoo_
+[Link](https://github.com/XK9274/screencap-toolkit-miyoo)
 
 ## Video Player (ffplay)
 
