@@ -1,10 +1,6 @@
 ![Apps](https://user-images.githubusercontent.com/98862735/178884500-8188e34c-b140-4c8e-83d1-44ec4c3b5112.png)
 
-<p>&nbsp;</p>
-
 Here you will find a selection of third party applications and tools compatible with Onion.
-
-<p>&nbsp;</p>
 
 ## IconThemer
 
@@ -15,10 +11,6 @@ Here you will find a selection of third party applications and tools compatible 
 This is a temporary tool for applying icon packs from themes like CyberOnion and TRON. A more permanent solution will get added to Onion soon.
 
 Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/IconThemer_v1.3.zip) (place the contents of the zip file at the root of your SD card)
-
-
-
-<p>&nbsp;</p>
 
 ## Easy Logotweak
 
@@ -33,9 +25,8 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 Many built in logos to choose from and the ability to add your own.  
 This utility will modify your firmware, there is a (very low) risk of bricking your device if you do something wrong so please take the time to read and follow the instructions carefully. 
 
-<p>&nbsp;</p>
-
 ## Video Player (ffplay)
+
 <sup>by BoboTraX</sup>
 
 *A fully featured video player for Onion.*
@@ -46,11 +37,15 @@ This utility will modify your firmware, there is a (very low) risk of bricking y
 
 Improving on the [Steward-fu release](https://steward-fu.github.io/website/handheld/miyoo-mini/parasyte_build_ffplay.htm), the dependency on Parasyte is now removed with necessary libraries included.  
 Many formats are supported, after a few tests a little everything below 1080p is supported. The easiest way is to test!
+
 ### Installation
+
 - Download the [latest version of ffplay](https://github.com/bobotrax/ffplay_Miyoo/releases) from the release page.
 - Extract the contents of the archive to the root of the SD card.
 - Place your videos in the `Videos` folder (Media/Videos), you can create Subfolders can be used inside your Videos folders but ONLY one level deep (i.e. Media/Videos/DragonBall).
+
 ### Usage
+
 A new `Videos` item is now available in `Games` your videos will be accessible there.<br/>
 You can delete a video with the <kbd>SELECT</kbd> key and click on `Delete`.<br/>
 If you don't see your videos think to refresh the list with the key <kbd>SELECT</kbd> on the `Videos` item as for the `ROMS`.
@@ -127,8 +122,7 @@ If you don't see your videos think to refresh the list with the key <kbd>SELECT<
 </table>
 
 ### How to force 16:9 startup
+
 Rename the file `Emu/ffplay/bin/ffplay` to `Emu/ffplay/bin/ffplay_4_3`<br/>
 Then<br/>
 Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
-
-<p>&nbsp;</p>
