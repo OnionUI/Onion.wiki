@@ -25,6 +25,12 @@ This is a temporary tool for applying icon packs from themes like CyberOnion and
 
 Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/IconThemer_v1.3.zip) (place the contents of the zip file at the root of your SD card)
 
+## Screen Capture Toolkit
+
+<sup>by XK9274</sup>
+
+[Link](https://github.com/XK9274/screencap-toolkit-miyoo_
+
 ## Video Player (ffplay)
 
 <sup>by BoboTraX</sup>
