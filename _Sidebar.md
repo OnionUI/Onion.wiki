@@ -6,10 +6,10 @@
 - [[Installation]]
 - [[Features]]
   - [[Global shortcuts]]
-  - [[Telnet]]
+  - [[HTTP filebrowser]] 
   - [[SSH]]
   - [[FTP]]
-  - [[HTTP filebrowser]]
+  - [[Telnet]]
   - [[Hotspot]]
 - [[Frequently Asked Questions (FAQ)]]
 
