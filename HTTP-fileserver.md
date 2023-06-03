@@ -48,7 +48,8 @@ The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is call
    - Connect your SD to your PC and edit the file
    - Use FTP/SFTP
    - Use the built in text editor on HTTP fileserver
-Once
+
+Once your password is changed, restart the fileserver for it to take effect.
 
 # Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It may not be advisable to use the fileserver on Public/Open WIFI!
