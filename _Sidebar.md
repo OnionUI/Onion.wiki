@@ -6,7 +6,7 @@
 - [[Installation]]
 - [[Features]]
   - [[Global shortcuts]]
-  - [[HTTP filebrowser]] 
+  - [[HTTP fileserver]] 
   - [[SSH]]
   - [[FTP]]
   - [[Telnet]]
