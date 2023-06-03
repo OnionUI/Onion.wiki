@@ -43,6 +43,7 @@ When logging in, click the Create an account button and fill the required detail
 
 # Changing the default password
 The default `admin` account no longer uses the password `admin`. By default it will become `onionos`
+
 The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is called .auth.txt. There's various ways to edit this:
    - Connect your SD to your PC and edit the file
    - Use FTP/SFTP
@@ -54,7 +55,3 @@ Although we've taken every precaution to offer as much security as possible, rem
 
 # How to restart filebrowser
 If filebrowser needs restarting for some reason, you'll need to disable the toggle, exit tweaks, then re-enable the toggles.
-
-# FAQ
-Q: I changed my password but it hasn't saved?
-A: Restart the filebrowser through tweaks
