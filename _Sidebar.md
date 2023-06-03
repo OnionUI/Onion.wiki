@@ -6,6 +6,11 @@
 - [[Installation]]
 - [[Features]]
   - [[Global shortcuts]]
+  - [[Telnet]]
+  - [[SSH]]
+  - [[FTP]]
+  - [[HTTP filebrowser]]
+  - [[Hotspot]]
 - [[Frequently Asked Questions (FAQ)]]
 
 # Resources
