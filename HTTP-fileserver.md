@@ -1,6 +1,6 @@
 
+![HTTPBanner](https://github.com/OnionUI/Onion/assets/47260768/936a361f-025e-4f71-bcbc-5c45f24d4777)
 
-![HTTPBanner](https://github.com/OnionUI/Onion/assets/47260768/fc305451-5d01-4c7c-9793-e33b10bf67a5)
 
 
 
@@ -19,7 +19,7 @@ It will allow you to manage your files through a web browser on your phone, a PC
 - User creation
 
 # Activating
-The feature will now appear as default in OnionOS. You'll find it in Tweaks -> Network -> HTTP fileserver
+You'll find it in Tweaks -> Network -> HTTP fileserver
 - You'll get 3 options here:
    - Enable - Activate the fileserver
    - Enable authentication - Activate authentication (username/password)
