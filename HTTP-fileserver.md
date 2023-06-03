@@ -34,10 +34,23 @@ If you're not sure what the IP address is, head over to settings, you'll see you
 Open up your favourite web browser and browse to the IP address!
 You'll be met with the below, at which point you can login with the default username of `admin` and password of `onionos`
 
+# Disabling authentication
+Although this is not recommended on other peoples WIFI, when you're at home on your own WIFI this is absolutely fine (or any other secure WIFI!)
+
+Head over to Tweaks -> Network -> HTTP fileserver and enable:
+
+![image](https://github.com/OnionUI/Onion/assets/47260768/1dc8fba5-c931-4d07-a177-32b70056769d)
+
+Now restart the fileserver, there will no longer be a login screen
+
 # Creating a user
-Provided you have enabled the "Enable user signup" option, you'll be able to create your own account.
+Provided you have enabled the "Enable user signup" option, you'll be able to create your own accounts.
+
+Head over to Tweaks -> Network -> HTTP fileserver and enable:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/25c3c5e8-3c6d-4bcb-b181-dddd5d06cb05)
+
+Now restart the fileserver, you'll have the ability to create new users.
 
 When logging in, click the Create an account button and fill the required details.
 
