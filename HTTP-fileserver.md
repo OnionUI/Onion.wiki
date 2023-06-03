@@ -21,9 +21,11 @@ It will allow you to manage your files through a web browser on your phone, a PC
 # Activating
 You'll find it in Tweaks -> Network -> HTTP fileserver
 - You'll get 3 options here:
-   - Enable - Activate the fileserver
-   - Enable authentication - Activate authentication (username/password)
-   - Enable new user signup - Create your own account! 
+   > Enable - Activate the fileserver
+
+   > Enable authentication - Activate authentication (username/password)
+
+   > Enable new user signup - Create your own account! 
 
 ![HTTPFSTweaks](https://github.com/OnionUI/Onion/assets/47260768/5ce53a6c-ff19-43c6-8500-9df74c55dff0)
 
