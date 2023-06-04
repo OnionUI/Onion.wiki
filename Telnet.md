@@ -1,1 +1,1 @@
-![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/dc0b4309-62b4-49b5-83af-38766e3187e1)
+![TelnetBanner](https://github.com/OnionUI/Onion/assets/47260768/c9bf6d8b-5f51-4976-aa5d-711cdebc2a39)
