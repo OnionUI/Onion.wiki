@@ -7,9 +7,7 @@
 
 
 # Overview
-The HTTP filebrowser is now available through Tweaks! 
-
-It will allow you to manage your files through a web browser on your phone, a PC or a tablet. 
+The built-in HTTP fileserver will allow you to manage your files through a web browser on your phone, a PC or a tablet. Think of it as a website, hosted by your Miyoo Mini+. 
 
 # Features
 ![image](https://github.com/OnionUI/Onion/assets/47260768/580fd259-6db2-4b0b-8fff-cb197724c469)
