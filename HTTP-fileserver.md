@@ -66,9 +66,11 @@ When logging in, click the Create an account button and fill the required detail
 The default `admin` account no longer uses the password `admin`. By default it will become `onionos`
 
 The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is called .auth.txt. There's various ways to edit this:
-   - Connect your SD to your PC and edit the file
-   - Use FTP/SFTP
-   - Use the built in text editor on HTTP fileserver
+   > Connect your SD to your PC and edit the file
+
+   > Use FTP/SFTP
+
+   > Use the built in text editor on HTTP fileserver
 
 ![pwd](https://github.com/OnionUI/Onion/assets/47260768/9d162355-79bf-4cbb-a368-ce3ea9f0e8ce)
 
