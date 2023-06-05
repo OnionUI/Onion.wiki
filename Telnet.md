@@ -17,8 +17,8 @@ Telnet provides an unencrypted command line method to communicate with your Miyo
   > Debugging and troubleshooting
 
 # Activating
-You'll find it in Tweaks -> Network -> Telnet
-- You'll get 2 options here:
+You'll find it in Tweaks -> Network -> Telnet and you'll get 2 options:
+
    > Enable - Activate Telnet access
 
    > Enable authentication - Activate authentication (username/password)
