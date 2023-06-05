@@ -72,7 +72,7 @@ The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is call
 
    > Use the built in text editor on HTTP fileserver
 
-![pwd](https://github.com/OnionUI/Onion/assets/47260768/9d162355-79bf-4cbb-a368-ce3ea9f0e8ce)
+![pwd](https://github.com/OnionUI/Onion/assets/47260768/c1493124-c526-47fc-9122-75c69985270f)
 
 Once your password is changed, restart the fileserver for it to take effect.
 
