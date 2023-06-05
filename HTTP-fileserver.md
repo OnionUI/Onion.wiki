@@ -11,16 +11,20 @@ The built-in HTTP fileserver will allow you to manage your files through a web b
 
 # Features
 ![image](https://github.com/OnionUI/Onion/assets/47260768/580fd259-6db2-4b0b-8fff-cb197724c469)
-- Download anything, anywhere.
-- Upload anything, anywhere.
-- Built in text editor.
-- Built in terminal.
-- Authentication (or none!)
-- User creation
+> Download anything, anywhere.
+
+> Upload anything, anywhere.
+
+> Built in text editor.
+
+> Built in terminal.
+
+> Authentication (or none!)
+
+> User creation
 
 # Activating
-You'll find it in Tweaks -> Network -> HTTP fileserver
-- You'll get 3 options here:
+You'll find it in Tweaks -> Network -> HTTP fileserver and you'll have 3 options:
    > Enable - Activate the fileserver
 
    > Enable authentication - Activate authentication (username/password)
