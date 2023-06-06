@@ -7,7 +7,7 @@
 - [[Features]]
   - [[Global shortcuts]]
   - [[HTTP fileserver]] 
-  - [[SSH]]
+  - [[SSH SFTP]]
   - [[FTP]]
   - [[Telnet]]
   - [[Hotspot]]
