@@ -26,7 +26,10 @@ You'll find it in Tweaks -> Network -> SSH and you'll get 2 options:
 
    > Enable authentication - Activate authentication (username/password)
 
-![SSHgradient](https://github.com/OnionUI/Onion/assets/47260768/889d1121-bbce-4444-86bd-ca993a6e5700)
+![SSHgradient](https://github.com/OnionUI/Onion/assets/47260768/ff946553-7e79-4fda-812b-40a6433026f6)
+
+
+
 
 
 # Logging in
