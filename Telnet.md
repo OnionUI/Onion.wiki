@@ -23,8 +23,7 @@ You'll find it in Tweaks -> Network -> Telnet and you'll get 2 options:
 
    > Enable authentication - Activate authentication (username/password)
 
-![Telnetgradient](https://github.com/OnionUI/Onion/assets/47260768/83c49319-44ea-41ab-b74b-78370a5e500c)
-
+![Telnetgradient](https://github.com/OnionUI/Onion/assets/47260768/882f0bae-7458-46f4-9fd7-39b6262b367e)
 
 # Logging in
 Once you've activated your telnet server in Tweaks (and exited tweaks!) you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm.
