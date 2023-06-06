@@ -59,4 +59,4 @@ The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is call
 Once your password is changed, restart telnet for it to take effect.
 
 # Security
-Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use telnet on an insecure WIFI network that is open or public as traffic is unencrypted and transported in plain text, for this reason we strongly recommend you toggle telnet off when you're out and about!
+Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use telnet on an insecure WIFI network that is open or public as traffic is unencrypted and transported in plain text, for this reason we strongly recommend you toggle telnet off when you're on the move!
