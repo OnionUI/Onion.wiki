@@ -52,6 +52,8 @@ Now restart the SSH server, there will no longer be a login screen.
 
 # Changing the default password
 
+![pwd](https://github.com/OnionUI/Onion/assets/47260768/417a1abf-5ca0-4f92-8fd1-0eca94e6c350)
+
   > The default username will be `root` (we cannot change this currently)
 
   > The default password will be `onionos` 
@@ -62,8 +64,6 @@ The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is call
   > Use FTP/SFTP
 
   > Use the built in text editor on HTTP fileserver
-
-![pwd](https://github.com/OnionUI/Onion/assets/47260768/417a1abf-5ca0-4f92-8fd1-0eca94e6c350)
 
 Once your password is changed, restart SSH for it to take effect.
 
