@@ -10,7 +10,8 @@
 The built-in HTTP fileserver will allow you to manage your files through a web browser on your phone, a PC or a tablet. Think of it as a website, hosted by your Miyoo Mini+. 
 
 # Features
-![image](https://github.com/OnionUI/Onion/assets/47260768/580fd259-6db2-4b0b-8fff-cb197724c469)
+![httpicons](https://github.com/OnionUI/Onion/assets/47260768/04c1fcd7-94ee-440d-9fdc-ea281de44ee1)
+
 > Download anything, anywhere.
 
 > Upload anything, anywhere.
