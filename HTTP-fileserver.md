@@ -63,6 +63,9 @@ Now restart the fileserver, you'll have the ability to create new users.
 When logging in, click the Create an account button and fill the required details.
 
 # Changing the default password
+
+![pwd](https://github.com/OnionUI/Onion/assets/47260768/417a1abf-5ca0-4f92-8fd1-0eca94e6c350)
+
 The default `admin` account no longer uses the password `admin`. By default it will become `onionos`
 
 The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is called .auth.txt. There's various ways to edit this:
@@ -71,8 +74,6 @@ The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is call
    > Use FTP/SFTP
 
    > Use the built in text editor on HTTP fileserver
-
-![pwd](https://github.com/OnionUI/Onion/assets/47260768/417a1abf-5ca0-4f92-8fd1-0eca94e6c350)
 
 Once your password is changed, restart the fileserver for it to take effect.
 
