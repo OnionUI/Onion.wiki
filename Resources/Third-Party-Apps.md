@@ -31,6 +31,12 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 
 [Link](https://github.com/XK9274/screencap-toolkit-miyoo)
 
+## Speed Test for MMP
+
+<sup>by josegonzalez</sup>
+
+[Link](https://github.com/josegonzalez/miyoo-speedtest)
+
 ## Spotify Client for MMP
 
 <sup>by XK9274</sup>
