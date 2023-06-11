@@ -16,7 +16,7 @@
         | <= 8 TB | 32768 |
         | <= 16 TB | 65536 |
     - Volume label  
-        `MMP`
+        `MiyooMini`
     - Quick Format:  
         :heavy_check_mark: *Yes* 
 3. Press Start and wait for the process to finish.  
