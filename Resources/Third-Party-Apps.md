@@ -174,3 +174,9 @@ Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
 <sup>by XK9274</sup>
 
 [Link](https://github.com/XK9274/vncserver-miyoo)
+
+## WIFI Password Saver for MMP
+
+<sup>by funkykovalski</sup>
+
+[Link](https://github.com/funkykovalski/WIFI)
