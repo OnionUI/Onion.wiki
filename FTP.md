@@ -1,4 +1,4 @@
-![FTPBanner](https://github.com/OnionUI/Onion/assets/47260768/4b8331c0-15cd-40eb-9748-281433823684)
+
 
 # Overview
 Much like the HTTP server, FTP provides a method of transferring files between your Miyoo Mini+ and other devices such as a PC/Phone/Tablet. You'll need an FTP client installed on the second device.
