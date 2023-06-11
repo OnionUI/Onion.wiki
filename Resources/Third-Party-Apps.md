@@ -27,6 +27,12 @@ Here you will find a selection of third party applications and tools compatible 
 Many built in logos to choose from and the ability to add your own.  
 This utility will modify your firmware, there is a (very low) risk of bricking your device if you do something wrong so please take the time to read and follow the instructions carefully. 
 
+## File Browser for MMP
+
+<sup>by sa3eedDev</sup>
+
+[Link](https://github.com/sa3eedDev/FileBrowserMMP)
+
 ## IconThemer
 
 <sup>by Dawning Anchors</sup>
@@ -168,9 +174,3 @@ Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
 <sup>by XK9274</sup>
 
 [Link](https://github.com/XK9274/vncserver-miyoo)
-
-## File Browser for MMP
-
-<sup>by sa3eedDev</sup>
-
-[Link](https://github.com/sa3eedDev/FileBrowserMMP)
