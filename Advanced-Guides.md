@@ -19,3 +19,9 @@
 [Read here](Combining-different-systems-or-cores)
 
 <p>&nbsp;</p>
+
+## Converting CD games to CHD
+
+[Read here](chdman)
+
+<p>&nbsp;</p>
