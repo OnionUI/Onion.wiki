@@ -2,6 +2,18 @@
 
 Here you will find a selection of third party applications and tools compatible with Onion.
 
+## Better Wifi Tools for MMP
+
+<sup>by XK9274</sup>
+
+[Link](https://github.com/XK9274/better-wifi-miyoo)
+
+## Cloud Saves for MMP
+
+<sup>by hotcereal</sup>
+
+[Link](https://github.com/hotcereal/cloud-saves-miyoo-mini-plus)
+
 ## Easy Logotweak
 
 <sup>by Schmurtz</sup>
@@ -42,6 +54,12 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 <sup>by XK9274</sup>
 
 [Link](https://github.com/XK9274/ncspotcli-compile-miyoo)
+
+## Time Quick Fix for MMP
+
+<sup>by hotcereal</sup>
+
+[Link](https://github.com/hotcereal/time-quick-fix)
 
 ## Video Player (ffplay)
 
@@ -144,3 +162,15 @@ If you don't see your videos think to refresh the list with the key <kbd>SELECT<
 Rename the file `Emu/ffplay/bin/ffplay` to `Emu/ffplay/bin/ffplay_4_3`<br/>
 Then<br/>
 Rename the file `Emu/ffplay/bin/ffplay_16_9` to `Emu/ffplay/bin/ffplay`<br/>
+
+## VNC Server for MMP
+
+<sup>by XK9274</sup>
+
+[Link](https://github.com/XK9274/vncserver-miyoo)
+
+## File Browser for MMP
+
+<sup>by sa3eedDev</sup>
+
+[Link](https://github.com/sa3eedDev/FileBrowserMMP)
