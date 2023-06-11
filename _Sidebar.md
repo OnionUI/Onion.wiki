@@ -30,6 +30,7 @@
   - [[AdvanceMENU]]
   - [[Scraping artwork for games]]
   - [[Combining different systems or cores]]
+  - [Converting CD games to CHD](chdman)
 
 # For Developers
 - [[Setup]]
