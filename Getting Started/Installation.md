@@ -42,6 +42,8 @@ upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://us
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
   > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`.  
   > Make sure that you've enabled viewing hidden folders on your operating system to correctly copy _all_ of the folders to your SD card (hit <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> on Mac).
+- Safely finalize the SD card before pulling it out of the reader to avoid corruption.
+  > Windows: Go to "My Computer", right-click on your SD card and choose "Eject"
 - The installation will begin when you insert your SD Card and boot up your Miyoo Mini.
 - When the installation is done, press the <kbd>A</kbd> button (or wait 10s) and the device will turn off.
 
