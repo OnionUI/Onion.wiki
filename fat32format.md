@@ -20,4 +20,4 @@
     - Quick Format:  
         :heavy_check_mark: *Yes* 
 3. Press Start and wait for the process to finish.  
-It can take a couple of minutes depending on the size and speed of the card.
+It can take a couple of minutes depending on the size and speed of the card and the reader.
