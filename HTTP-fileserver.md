@@ -41,7 +41,7 @@ If you're not sure what the IP address is, head over to settings, you'll see you
 ![IP](https://github.com/OnionUI/Onion/assets/47260768/066deb88-14f8-4cb5-99bd-862e09aacc38)
 
 Open up your favourite web browser and browse to the IP address!
-You'll be met with the below, at which point you can login with the default username of `admin` and password of `onionos`
+You'll be met with the below, at which point you can login with the default username of `admin` and password of `admin`
 
 # Disabling authentication
 Although this is not recommended on other peoples WIFI, when you're at home on your own WIFI this is absolutely fine (or any other secure WIFI!)
