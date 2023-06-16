@@ -115,6 +115,11 @@
 <td><em>Always</em></td>
 </tr>
 <tr>
+<td><kbd>VOL+</kbd> + <kbd>VOL-</kbd></td>
+<td>Toggle mute</td>
+<td><em>Always</em></td>
+</tr>
+<tr>
 <td><kbd>POWER</kbd></td>
 <td>Sleep mode</td>
 <td><em>Always</em></td>
