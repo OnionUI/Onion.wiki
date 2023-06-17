@@ -14,7 +14,7 @@
         | <= 16 GB | 8192 |
         | <= 32 GB | 16384 |
         | <= 64 TB | 32768 |
-        | >= 64 TB | 65536 |
+        | > 64 TB | 65536 |
     - Volume label  
         `MiyooMini`
     - Quick Format:  
