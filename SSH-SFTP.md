@@ -33,6 +33,16 @@ You'll find it in Tweaks -> Network -> SSH and you'll get 2 options:
 # Logging in
 Once you've activated your SSH server in Tweaks (and exited tweaks!) you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm. You'll also be able to use an SFTP client to transfer files securely
 
+If you connect using the integrated ssh client in Windows or Linux, you might get this error:
+
+`Unable to negotiate with 10.0.0.32 port 22: no matching key exchange method found.`
+
+To fix this, you need to specify the **key exchange** and **host key algorithm** by adding the correct arguments:
+
+`ssh root@IPADDRESS -oKexAlgorithms=+diffie-hellman-group1-sha1 -oHostKeyAlgorithms=+ssh-rsa`
+
+Replace 'IPADDRESS' accordingly.
+
 You'll need the IP of the device, found below.
 
 ![IP](https://github.com/OnionUI/Onion/assets/47260768/066deb88-14f8-4cb5-99bd-862e09aacc38)
