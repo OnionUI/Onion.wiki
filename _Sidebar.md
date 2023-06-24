@@ -8,6 +8,7 @@
   - [[SSH SFTP]]
   - [[FTP]]
   - [[Telnet]]
+  - [[NTP]]
   - [[Hotspot]]
   - [[RetroArch quick play]]
 - [[Frequently Asked Questions (FAQ)]]
