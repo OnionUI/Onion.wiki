@@ -9,6 +9,7 @@
   - [[FTP]]
   - [[Telnet]]
   - [[Hotspot]]
+  - [[RetroArch quick play]]
 - [[Frequently Asked Questions (FAQ)]]
 
 # Resources
