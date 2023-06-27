@@ -30,7 +30,8 @@ You'll find it in Tweaks -> Network -> HTTP fileserver and you'll have 3 options
 
    > Enable authentication - Activate authentication (username/password)
 
-![HTTPFSTweaks](https://github.com/OnionUI/Onion/assets/47260768/5ce53a6c-ff19-43c6-8500-9df74c55dff0)
+![http](https://github.com/OnionUI/Onion/assets/47260768/b6d3c2c4-526f-41de-8647-bcf13ad93262)
+
 
 # Logging in
 Once you've activated your fileserver in Tweaks (and exited tweaks!) you'll now be able to browse to the IP address of your device.
