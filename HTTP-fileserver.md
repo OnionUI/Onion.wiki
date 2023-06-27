@@ -30,8 +30,6 @@ You'll find it in Tweaks -> Network -> HTTP fileserver and you'll have 3 options
 
    > Enable authentication - Activate authentication (username/password)
 
-   > Enable new user signup - Create your own account! 
-
 ![HTTPFSTweaks](https://github.com/OnionUI/Onion/assets/47260768/5ce53a6c-ff19-43c6-8500-9df74c55dff0)
 
 # Logging in
