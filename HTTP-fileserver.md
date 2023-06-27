@@ -30,7 +30,7 @@ You'll find it in Tweaks -> Network -> HTTP fileserver and you'll have 3 options
 
    > Enable authentication - Activate authentication (username/password)
 
-![http](https://github.com/OnionUI/Onion/assets/47260768/b6d3c2c4-526f-41de-8647-bcf13ad93262)
+![http](https://github.com/OnionUI/Onion/assets/47260768/80df16bf-800e-4618-8d4a-1e61a5764bf7)
 
 
 # Logging in
