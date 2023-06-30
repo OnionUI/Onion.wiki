@@ -370,7 +370,7 @@ In order to troubleshoot a particular game or emulator failure or issue, you may
 <summary align="right"><i>Click to see answer</i></summary>
 <table><td>
 
-There's currently in an issue on MainUI that prevents WiFi from associating when it contains special characters.
+There's currently an issue in MainUI that prevents WiFi from associating when it contains special characters.
 
 Currently, there's no fix due to MainUI being closed source however there are various workarounds:
 
