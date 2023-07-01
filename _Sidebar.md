@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Features]]
   - [[Global shortcuts]]
+  - [[Samba filesharing]]
   - [[HTTP fileserver]] 
   - [[SSH SFTP]]
   - [[FTP]]
