@@ -64,7 +64,7 @@ The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is call
 Once your password is changed, restart FTP for it to take effect.
 
 # Notes
-On some FTP clients you may need to alter settings or bin files will become truncated when they're transferred, filezilla for example may need to the below setting changing `(Transfer -> Transfer type -> Binary)`
+On some FTP clients you may need to alter settings or bin files will become damaged when they're transferred, filezilla for example may need to the below setting changing `(Transfer -> Transfer type -> Binary)`
 
 ![FZTT](https://github.com/OnionUI/Onion/assets/47260768/62d13812-883c-466d-954a-5ce00b8306f4)
 
