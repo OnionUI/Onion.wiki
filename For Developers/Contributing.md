@@ -13,4 +13,24 @@ When you've joined the server, you will find a _Miyoo Mini_ [specific channel](h
 
 <p>&nbsp;</p>
 
+## General guidelines
 
+### Contributing workflow
+* Choose issue/feature to work on
+* Create a branch and start work
+* Commit to branch until work is done
+* Create a PR and ask for review
+* In review: PR can need changes or be approved
+* Complete any changes
+* Merge with main (triggering a new pre-release)
+* Done
+
+### PR name prefix
+* `feat`: A new feature
+* `fix`: A bug fix
+* `docs`: Documentation only changes
+* `style`: Formatting, missing semi-colons, white-space, etc
+* `refactor`: A code change that neither fixes a bug nor adds a feature
+* `perf`: A code change that improves performance
+* `test`: Adding missing tests
+* `chore`: Maintain. Changes to the build process or auxiliary tools/libraries/documentation
