@@ -34,4 +34,4 @@ When you've joined the server, you will find a _Miyoo Mini_ [specific channel](h
 * `PERF`: A code change that improves performance
 * `TEST`: Adding missing tests
 * `CHORE`: Maintain. Changes to the build process or auxiliary tools/libraries/documentation
-* `LANG`: Language/Translation related PRs
+* `I18N`: Internationalization
