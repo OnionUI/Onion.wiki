@@ -26,11 +26,12 @@ When you've joined the server, you will find a _Miyoo Mini_ [specific channel](h
 * Done
 
 ### PR name prefix
-* `feat`: A new feature
-* `fix`: A bug fix
-* `docs`: Documentation only changes
-* `style`: Formatting, missing semi-colons, white-space, etc
-* `refactor`: A code change that neither fixes a bug nor adds a feature
-* `perf`: A code change that improves performance
-* `test`: Adding missing tests
-* `chore`: Maintain. Changes to the build process or auxiliary tools/libraries/documentation
+* `FEAT`: A new feature
+* `FIX`: A bug fix
+* `DOCS`: Documentation only changes
+* `STYLE`: Formatting, missing semi-colons, white-space, etc
+* `REFACTOR`: A code change that neither fixes a bug nor adds a feature
+* `PERF`: A code change that improves performance
+* `TEST`: Adding missing tests
+* `CHORE`: Maintain. Changes to the build process or auxiliary tools/libraries/documentation
+* `LANG`: Language/Translation related PRs
