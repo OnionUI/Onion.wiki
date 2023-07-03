@@ -11,7 +11,7 @@
   - [[Telnet]]
   - [[NTP]]
   - [[Hotspot]]
-  - [[RetroArch quick play]]
+  - [[Easy Netplay]]
 - [[Frequently Asked Questions (FAQ)]]
 
 # Resources
