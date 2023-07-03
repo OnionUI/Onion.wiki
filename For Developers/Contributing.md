@@ -17,9 +17,9 @@ When you've joined the server, you will find a _Miyoo Mini_ [specific channel](h
 
 
 ### The static directory works like this:
-* static/build: everything we want to overwrite on update - everything is packed in onion.pak
+* static/build: everything that will be overwriten on update - everything is packed in onion.pak
 * static/configs: not overwritten, also saved in a configs.pak for reset functionality
-* static/dist: anything we want to include in the install zip
+* static/dist: anything that will be included in install zip
 * static/packages: same as static/build, separated for easier access (will end up in: build/App/PackageManager/data)
 
 ### Contributing workflow
