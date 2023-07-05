@@ -1,4 +1,6 @@
 
+![Untitled-1](https://github.com/OnionUI/Onion/assets/47260768/170a1e36-2b90-4e58-8344-898f4858cbb5)
+
 ![retroarchbanner](https://github.com/OnionUI/Onion/assets/47260768/64c0b244-a477-4d13-b473-2d171e59bb94)
 
 # Overview
