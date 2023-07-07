@@ -1,6 +1,7 @@
 
-![easynetplay](https://github.com/OnionUI/Onion/assets/47260768/0b731265-1ac2-49fd-a0e3-b948fbc058d8)
+![easynetplay](https://github.com/OnionUI/Onion/assets/47260768/031e60fa-e6dd-4059-9982-3ec397a3d0cd)
 
+Fight against your friends or fight alongside them, the easy way!
 
 # Overview
 RetroArch Quick Play: a feature for convenience that streamlines multiplayer gaming. This tool effortlessly sets up a hotspot, launches RetroArch, and enables netplay on the host side. On the client side, it joins the hotspot, synchronizes core and ROM checksums, and connects to the RetroArch session, ensuring a seamless and enjoyable multiplayer experience.
