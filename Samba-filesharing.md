@@ -41,7 +41,15 @@ To browse to your shared folders within windows:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/eb7d7e04-bc83-4cba-b01a-21a4099dc79f)
 
-> The subfolders can be mounted as network shares 
+> If you have Network File Sharing enabled on Windows, you'll also be able to pin the location to your `quick access` by finding it in the left pane of your explorer window, and clicking `Pin to Quick access`
+
+![image](https://github.com/OnionUI/Onion/assets/47260768/377e0788-a9f4-4326-ac3e-22b0e151d582)
+
+> The shares will now appear in your quick access pane:
+
+![image](https://github.com/OnionUI/Onion/assets/47260768/64bd75ef-3f65-4c38-b97b-379665cff7d5)
+
+> The subfolders can also be mapped as network shares by right clicking on "This PC" or "My Computer" and clicking "Map network drive" - Bare in mind you will have the map to a share directory instead of the root; for example: `\\192.168.1.215\screenshots` - Give it a drive letter and it's ready!
 
 # Adding more shares (or removing them!)
 It's your Onion.. So let's get you setup with more (or less!) shares. We'll need to edit a file called smb.conf which is found in `/mnt/SDCARD/.tmp_update/config/smb.conf`. 
@@ -62,9 +70,9 @@ To add a share folder, just make a copy of and existing entry and modify the pat
 
 # Security
 
-* Samba currently doesn't offer an auth, the environment doesn't allow it as we don't have access to /etc/passwd. We're working in the background to add more layers of security but in the meantime make sure to disable Samba (and other services you're not activley using!) while you're on unsecure/public networks. 
+> Samba currently doesn't offer an auth, the environment doesn't allow it as we don't have access to /etc/passwd. We're working in the background to add more layers of security but in the meantime make sure to disable Samba (and other services you're not activley using!) while you're on unsecure/public networks. 
 
-* You'll see there's a share in `smb.conf` called "__sdcard"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
+> You'll see there's a share in `smb.conf` called "__sdcard"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
 
 
 
