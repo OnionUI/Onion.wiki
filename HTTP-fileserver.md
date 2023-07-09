@@ -49,8 +49,6 @@ Head over to Tweaks -> Network -> HTTP fileserver and enable:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/1dc8fba5-c931-4d07-a177-32b70056769d)
 
-Now restart the fileserver, there will no longer be a login screen
-
 # Changing the default password
 
 HTTP filebrowser has built in user management. By default your username will be u:`admin` p:`admin`. It's recommended you change this when you first login by heading over to:
@@ -61,10 +59,5 @@ And then opening up user management:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/021dae7e-9a8a-42a4-a470-06229b0a3328)
 
-
-
 # Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It may not be advisable to use the fileserver on Public/Open WIFI!
-
-# How to restart filebrowser
-If filebrowser needs restarting for some reason, you'll need to disable the toggle, exit tweaks, then re-enable the toggles.
