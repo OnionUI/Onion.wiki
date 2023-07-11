@@ -4,7 +4,7 @@
 Fight against your friends or fight alongside them, the easy way!
 
 # Overview
-RetroArch Quick Play: a feature for convenience that streamlines multiplayer gaming. This tool effortlessly sets up a hotspot, launches RetroArch, and enables netplay on the host side. On the client side, it joins the hotspot, synchronizes core and ROM checksums, and connects to the RetroArch session, ensuring a seamless and enjoyable multiplayer experience.
+RetroArch Quick Play: a feature for convenience that streamlines multiplayer gaming. This tool effortlessly sets up a hotspot, launches RetroArch, and enables Netplay on the host side. On the client side, it joins the hotspot, synchronizes core and ROM checksums, and connects to the RetroArch session, ensuring a seamless and enjoyable multiplayer experience.
 
 When you've finished playing, provided you exit RetroArch through the menu (and don't power down!) the script will continue to work, re-connecting you to the original WiFi network. 
 
@@ -26,7 +26,7 @@ To host a rom you'll first need to make sure you're using a core that can suppor
 
  > Press Y to open GLO
 
- > Find "Netplay - Host game on hotspot"
+ > Find "Easy Netplay: Join a game"
  
 Onion should now take over and setup a session on the built in personal hotspot.
 
@@ -37,7 +37,7 @@ To join the host it's a little easier. Currently you'll start the hotspot client
 
  > Press Y to open GLO
 
- > Find "Netplay - Join local host"
+ > Find "Easy Netplay: Host a game"
  
 Onion will now take over and join the hotspot, pull the information from the host and connect! 
 
