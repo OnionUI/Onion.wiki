@@ -46,16 +46,12 @@ You'll need the IP of the device, found below (Tweaks -> Network).
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/b7d5bc34-4032-4f38-81a4-79e069cfd2ac)
 
-Exit tweaks to apply & start the SSH server
-
 # Disabling authentication
 Although this is not recommended on other peoples WIFI, when you're at home on your own WIFI this is absolutely fine (or any other secure WIFI!)
 
 Head over to Tweaks -> Network -> SSH and toggle:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/4ccc836b-08d6-44cb-8e5d-9f795be0c85f)
-
-Now restart the SSH server, there will no longer be a login screen.
 
 # Changing the default password
 
