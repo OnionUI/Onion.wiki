@@ -30,14 +30,13 @@ You'll find it in Tweaks -> Network -> HTTP fileserver and you'll have 3 options
 
    > Enable authentication - Activate authentication (username/password)
 
-![http](https://github.com/OnionUI/Onion/assets/47260768/80df16bf-800e-4618-8d4a-1e61a5764bf7)
-
+![image](https://github.com/OnionUI/Onion/assets/47260768/4a19bd3e-52f7-4681-bd9d-8d0274fe37d3)
 
 # Logging in
 Once you've activated your fileserver in Tweaks (and exited tweaks!) you'll now be able to browse to the IP address of your device.
-If you're not sure what the IP address is, head over to settings, you'll see your IP address on the WIFI line.
+If you're not sure what the IP address is, you'll find it at the top of the "Network" page within Tweaks
 
-![IP](https://github.com/OnionUI/Onion/assets/47260768/066deb88-14f8-4cb5-99bd-862e09aacc38)
+![image](https://github.com/OnionUI/Onion/assets/47260768/2b8e3d38-7be2-43f5-ab94-d7e506bc02cb)
 
 Open up your favourite web browser and browse to the IP address!
 You'll be met with the below, at which point you can login with the default username of `admin` and password of `admin`
@@ -45,9 +44,9 @@ You'll be met with the below, at which point you can login with the default user
 # Disabling authentication
 Although this is not recommended on other peoples WIFI, when you're at home on your own WIFI this is absolutely fine (or any other secure WIFI!)
 
-Head over to Tweaks -> Network -> HTTP fileserver and enable:
+Head over to Tweaks -> Network -> HTTP fileserver and toggle:
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/1dc8fba5-c931-4d07-a177-32b70056769d)
+![image](https://github.com/OnionUI/Onion/assets/47260768/5625ca83-7ba4-49ac-8b9e-b11f6abc3c4f)
 
 # Changing the default password
 
