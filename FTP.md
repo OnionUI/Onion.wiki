@@ -15,15 +15,15 @@ You'll find it in Tweaks -> Network -> FTP and you'll get 2 options:
 
    > Enable authentication - Activate authentication (username/password)
 
-![FTPGradient](https://github.com/OnionUI/Onion/assets/47260768/920b076d-7c0f-4aad-b657-d3b4502a0e16)
+![image](https://github.com/OnionUI/Onion/assets/47260768/38aa375d-c2a1-40d5-9037-36a998858d9b)
 
 
 # Logging in
-Once you've activated your FTP server in Tweaks (and exited tweaks!) you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
+Once you've activated your FTP server in Tweaks you'll now be able to connect using software such as Filezilla, CuteFTP, WinSCP, FireFTP. You'll also be able to use an SFTP client to transfer files securely if SSH is also enabled.
 
-You'll need the IP of the device, found below.
+You'll need the IP of the device, found below (Tweaks -> Network)
 
-![IP](https://github.com/OnionUI/Onion/assets/47260768/066deb88-14f8-4cb5-99bd-862e09aacc38)
+![image](https://github.com/OnionUI/Onion/assets/47260768/23ee6dbf-48c8-4484-b98b-9a8642b8fd49)
 
 Exit tweaks to apply & start the FTP server
 
@@ -32,9 +32,7 @@ Although this is not recommended on other peoples WIFI, when you're at home on y
 
 Head over to Tweaks -> Network -> FTP:
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/1dc8fba5-c931-4d07-a177-32b70056769d)
-
-Now restart the FTP server, there will no longer be a login screen.
+![image](https://github.com/OnionUI/Onion/assets/47260768/0cf75a65-654a-4b9a-815c-7c37d6d3f649)
 
 # Changing the default password
 
