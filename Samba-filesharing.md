@@ -51,29 +51,24 @@ To browse to your shared folders within windows:
 
 > The subfolders can also be mapped as network shares by right clicking on "This PC" or "My Computer" and clicking "Map network drive" - Bare in mind you will have the map to a share directory instead of the root; for example: `\\192.168.1.215\screenshots` - Give it a drive letter and it's ready!
 
+# Share control
+
+We've made controlling shares as easy as possible; from the "Samba: Network file share..." menu item, press A. You'll now be met with a list of shares, these can be instantly toggled on or off.
+
+![image](https://github.com/OnionUI/Onion/assets/47260768/b258910f-5096-4d2e-a75d-4133767b3ac7)
+
 # Adding more shares (or removing them!)
 It's your Onion.. So let's get you setup with more (or less!) shares. We'll need to edit a file called smb.conf which is found in `/mnt/SDCARD/.tmp_update/config/smb.conf`. 
 
 As always, there's many ways to access this file. You can use [FTP](https://github.com/OnionUI/Onion/wiki/FTP)/[HTTP](https://github.com/OnionUI/Onion/wiki/HTTP-fileserver) or pull out the SD card and do it the manual way. 
 
-Once you have the file, you'll see the shares structure. Based on this structure, let's imagine we want to disable the screenshots folder. 
-
-All we need to do is add a "#" to the "path", e.g:
-
-```
-[screenshots]
-# path = /mnt/SDCARD/Screenshots
-```
-Now, copy the file back over to your SD (or save it if you're using HTTP FS) and restart Samba in tweaks, refresh your explorer window and the folder will disappear.
-
-To add a share folder, just make a copy of and existing entry and modify the path/name, restart Samba in tweaks and you're ready to go!
+To add a share folder, just make a copy of and existing entry and modify the path/name, restart Samba in tweaks and you're ready to go - it'll automatically appear in your Samba menu in tweaks and be ready to access.
 
 # Security
 
 > Samba currently doesn't offer an auth, the environment doesn't allow it as we don't have access to /etc/passwd. We're working in the background to add more layers of security but in the meantime make sure to disable Samba (and other services you're not activley using!) while you're on unsecure/public networks. 
 
-> You'll see there's a share in `smb.conf` called "__sdcard"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
-
+> You'll see there's a share in `smb.conf` called "__SDCARD"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
 
 
 
