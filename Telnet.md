@@ -23,23 +23,21 @@ You'll find it in Tweaks -> Network -> Telnet and you'll get 2 options:
 
    > Enable authentication - Activate authentication (username/password)
 
-![Telnetgradient](https://github.com/OnionUI/Onion/assets/47260768/882f0bae-7458-46f4-9fd7-39b6262b367e)
+![image](https://github.com/OnionUI/Onion/assets/47260768/9f1a3cc9-6b78-4fbd-a69d-a80346f55389)
 
 # Logging in
-Once you've activated your telnet server in Tweaks (and exited tweaks!) you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm.
+Once you've activated your telnet server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm.
 
-You'll need the IP of the device, found below.
+You'll need the IP of the device, found below (Tweaks -> Network)
 
-![IP](https://github.com/OnionUI/Onion/assets/47260768/066deb88-14f8-4cb5-99bd-862e09aacc38)
+![image](https://github.com/OnionUI/Onion/assets/47260768/94f2ab4f-f776-4bb3-9edf-fa05ef0a88ba)
 
 # Disabling authentication
 Although this is not recommended on other peoples WIFI, when you're at home on your own WIFI this is absolutely fine (or any other secure WIFI!)
 
-Head over to Tweaks -> Network -> Telnet and enable:
+Head over to Tweaks -> Network -> Telnet and toggle:
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/1dc8fba5-c931-4d07-a177-32b70056769d)
-
-Now restart the telnet server, there will no longer be a login screen.
+![image](https://github.com/OnionUI/Onion/assets/47260768/08d56f59-dacc-406e-bf37-263448d0a8ab)
 
 # Changing the default user or password
 ![pwd](https://github.com/OnionUI/Onion/assets/47260768/265fab93-ab45-4212-b498-bd8502cce039)
