@@ -26,14 +26,11 @@ You'll find it in Tweaks -> Network -> SSH and you'll get 2 options:
 
    > Enable authentication - Activate authentication (username/password)
 
-![SSHgradient](https://github.com/OnionUI/Onion/assets/47260768/ff946553-7e79-4fda-812b-40a6433026f6)
-
-
-
+![image](https://github.com/OnionUI/Onion/assets/47260768/f309e712-2027-4356-b6d2-7e43ace312f5)
 
 
 # Logging in
-Once you've activated your SSH server in Tweaks (and exited tweaks!) you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm. You'll also be able to use an SFTP client to transfer files securely
+Once you've activated your SSH server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm. You'll also be able to use an SFTP client to transfer files securely
 
 If you connect using the integrated ssh client in Windows or Linux, you might get this error:
 
@@ -45,18 +42,18 @@ To fix this, you need to specify the **key exchange** and **host key algorithm**
 
 Replace 'IPADDRESS' accordingly.
 
-You'll need the IP of the device, found below.
+You'll need the IP of the device, found below (Tweaks -> Network).
 
-![IP](https://github.com/OnionUI/Onion/assets/47260768/066deb88-14f8-4cb5-99bd-862e09aacc38)
+![image](https://github.com/OnionUI/Onion/assets/47260768/b7d5bc34-4032-4f38-81a4-79e069cfd2ac)
 
 Exit tweaks to apply & start the SSH server
 
 # Disabling authentication
 Although this is not recommended on other peoples WIFI, when you're at home on your own WIFI this is absolutely fine (or any other secure WIFI!)
 
-Head over to Tweaks -> Network -> SSH and enable:
+Head over to Tweaks -> Network -> SSH and toggle:
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/1dc8fba5-c931-4d07-a177-32b70056769d)
+![image](https://github.com/OnionUI/Onion/assets/47260768/4ccc836b-08d6-44cb-8e5d-9f795be0c85f)
 
 Now restart the SSH server, there will no longer be a login screen.
 
