@@ -26,11 +26,18 @@ If you're on Windows 10 you may have issues accessing Samba due to a certain upd
 > Customisable share folders
 
 # Activating
-You'll find it in Tweaks -> Network -> Samba
+You'll find it in Tweaks -> Network -> Samba (You can also enable this with the master toggle in the Networks menu by using your dpad left/right)
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/98ec021d-483f-420b-a8b9-fa18d9d21e0e)
+![image](https://github.com/OnionUI/Onion/assets/47260768/7ad887ee-f7bf-47c5-9830-8e326ddca1a1)
 
 Make a note of the IP address at the top here, you'll need it for the next steps!
+
+# Activating auth
+This open is in the Samba submenu and will enable authentication for Samba. 
+
+One thing to note is windows can sometimes cache the session. Auth will be instantly enabled but the client may not acknowledge this until you logout/reboot the client PC. However, any other new client connections will be met with the login screen. 
+
+> The default username and password is currently onion:onion
 
 # Usage
 Samba will provide you a streamlined method of transferring files across to your Miyoo Mini Plus. The folders you can access will be hosted by the device, and will be accessible through your file browser within Windows/Linux.
@@ -65,7 +72,7 @@ To browse to your shared folders within windows:
 
 We've made controlling shares as easy as possible; from the "Samba: Network file share..." menu item, press A. You'll now be met with a list of shares, these can be instantly toggled on or off.
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/b258910f-5096-4d2e-a75d-4133767b3ac7)
+![image](https://github.com/OnionUI/Onion/assets/47260768/1cf85fc9-1583-4c1f-bce6-b441645e1cde)
 
 # Adding more shares (or removing them!)
 It's your Onion.. So let's get you setup with more (or less!) shares. We'll need to edit a file called smb.conf which is found in `/mnt/SDCARD/.tmp_update/config/smb.conf`. 
@@ -76,9 +83,9 @@ To add a share folder, just make a copy of and existing entry and modify the pat
 
 # Security
 
-> Samba currently doesn't offer an auth, the environment doesn't allow it as we don't have access to /etc/passwd. We're working in the background to add more layers of security but in the meantime make sure to disable Samba (and other services you're not activley using!) while you're on unsecure/public networks. 
+> Samba offers auth at a unix user level. The current username and password is onion:onion
 
-> You'll see there's a share in `smb.conf` called "__SDCARD"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
+> You'll see there's a share in `smb.conf` called "__sdcard"; this should be left disabled unless you're absolutely sure you want to share the whole SD folder structure.
 
 
 
