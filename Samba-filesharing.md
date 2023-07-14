@@ -49,7 +49,7 @@ To browse to your shared folders within windows:
 
 > Press Enter. It may take a second but an explorer window will open and you'll be met with some pre-configured locations we thought would get you started! 
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/eb7d7e04-bc83-4cba-b01a-21a4099dc79f)
+![image](https://github.com/OnionUI/Onion/assets/47260768/907a8b6a-b2e4-4b95-b4f9-bb7cf3ca2642)
 
 > If you have Network File Sharing enabled on Windows, you'll also be able to pin the location to your `quick access` by finding it in the left pane of your explorer window, and clicking `Pin to Quick access`
 
