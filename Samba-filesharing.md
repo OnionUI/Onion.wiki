@@ -5,6 +5,13 @@ DRAFT
 # Overview
 The Samba is a file sharing protocol that provides integrated sharing of files and directories between your Miyoo Mini plus and your PC (Windows/Unix/Linux). It enables easy access, allowing you to share, access, and modify files as if they were stored locally on your PC. 
 
+If you're on Windows 10 you may have issues accessing Samba due to a certain update package. This can be resolved by the below process:
+
+> Open the Local Group Policy Editor (gpedit.msc) on your Windows device.
+> In the console tree, select Computer Configuration > Administrative Templates > Network > Lanman Workstation.
+> For the setting, right-click Enable insecure guest logons and select Edit.
+> Select Enabled > OK.
+
 # Features
 
 > File transfer
