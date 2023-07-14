@@ -1,4 +1,4 @@
-**Formatting an SD card**
+**Formatting an SD card (Windows)**
 
 1. Use [fat32format](https://github.com/anzz1/DotUI-X/files/11605079/fat32format.zip)
 2. Set options
