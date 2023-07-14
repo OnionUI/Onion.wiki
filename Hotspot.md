@@ -2,6 +2,8 @@
 Your Miyoo Mini Plus just got a lot more portable. SSH/Telnet, HTTP fileserver, FTP on the go, no extra devices needed. Stay connected with ease, anytime, anywhere. 
 Compatible with netplay (best paired with [Easy Netplay](https://github.com/OnionUI/Onion/wiki/Easy-Netplay))
 
+There are reports of issues with hotspot on firmware levels below 0505.
+
 # Features
 
   > Transfer files
