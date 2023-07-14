@@ -1,6 +1,6 @@
 **Formatting an SD card (Mac OS)**
 
-1. Plug om the SD card in the reader, then plug in the reader to your Mac.
+1. Plug in the SD card in the reader, then plug in the reader to your Mac.
 2. Choose "Application" > "Utilities" > "Disk Utilities"
 3. From the sidebar, click on the USB drive you want to format to FAT32.
 4. Choose "Erase" from the toolbar
