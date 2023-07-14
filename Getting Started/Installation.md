@@ -36,7 +36,6 @@ upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://us
 - Format your SD card as `FAT32`
   > **Note:** This is not the same format as `exFAT`. FAT32 is known as `MS-DOS (FAT)` on Mac.  
   > Guide: [Formatting an SD card](fat32format) (Windows)  
-  > For Linux/Mac, we recommended using a tool like [rufus](https://rufus.ie/).  
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
