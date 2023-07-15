@@ -15,6 +15,8 @@ If you're on Windows 10 you may have issues accessing Samba due to a certain upd
 
 > Select Enabled > OK.
 
+If the folder you try to access does not exist locally on the device you will get an error.
+
 # Features
 
 > File transfer
