@@ -6,7 +6,7 @@ There are reports of issues with hotspot on firmware levels below 0505.
 
 # Features
 
-  > Transfer files
+  > Transfer files on the move
 
   > Use Netplay without access to a WiFi router
 
