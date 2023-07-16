@@ -18,15 +18,7 @@ Telnet provides an unencrypted command line method to communicate with your Miyo
 
 You'll find it in Tweaks -> Network -> Telnet
 
-You can either use the master toggle to turn the Telnet server on with your Right/Left arrows, or press A to enter the submenu.
-
-In the submenu you'll get 2 options:
-
-   > Enable - Activate Telnet access
-
-   > Enable authentication - Activate authentication (username/password)
-
-![image](https://github.com/OnionUI/Onion/assets/47260768/9f1a3cc9-6b78-4fbd-a69d-a80346f55389)
+This is a master level toggle only and does not contain a submenu
 
 # Logging in
 Once you've activated your telnet server in Tweaks you'll now be able to connect using software such as PuTTY, SolarPuTTY, Hyperterm.
