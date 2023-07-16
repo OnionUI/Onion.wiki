@@ -20,7 +20,12 @@ SFTP provides a secure file transfer method
   > Encrypted
 
 # Activating
-You'll find it in Tweaks -> Network -> SSH and you'll get 2 options:
+
+You'll find it in Tweaks -> Network -> SSH 
+
+You can either use the master toggle to turn the SSH server on with your Right/Left arrows, or press A to enter the submenu.
+
+In the submenu you'll get 2 options:
 
    > Enable - Activate SSH access
 
