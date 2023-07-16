@@ -53,22 +53,13 @@ Head over to Tweaks -> Network -> SSH and toggle:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/4ccc836b-08d6-44cb-8e5d-9f795be0c85f)
 
-# Changing the default password
+# Authentication help
 
-![pwd](https://github.com/OnionUI/Onion/assets/47260768/417a1abf-5ca0-4f92-8fd1-0eca94e6c350)
+  > The default username will be `onion`
 
-  > The default username will be `root` (we cannot change this currently)
+  > The default password will be `onion` 
 
-  > The default password will be `onionos` 
-
-The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is called .auth.txt. There's various ways to edit this:
-  > Connect your SD to your PC and edit the file
-
-  > Use FTP/SFTP
-
-  > Use the built in text editor on HTTP fileserver
-
-Once your password is changed, restart SSH for it to take effect.
+  > We're using a new auth system, user defined passwords will come in a future update.
 
 # Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. SSH/SFTP is the most secure of the services Onion offers to communicate with your device but it is not advisable to leave SSH enabled while using public/open WIFI unless you're activley using it. 
