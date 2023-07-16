@@ -9,6 +9,11 @@ Much like the HTTP server, FTP provides a method of transferring files between y
   > Debugging and troubleshooting
 
 # Activating
+
+You can either use the master toggle to turn the FTP server on with your Right/Left arrows, or press A to enter the submenu.
+
+In the submenu you'll get 2 options:
+
 You'll find it in Tweaks -> Network -> FTP and you'll get 2 options:
 
    > Enable - Activate FTP access
@@ -34,32 +39,13 @@ Head over to Tweaks -> Network -> FTP:
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/0cf75a65-654a-4b9a-815c-7c37d6d3f649)
 
-# Changing the default password
+# Authentication help
 
-![FTPPWD](https://github.com/OnionUI/Onion/assets/47260768/d9c8c309-be63-4493-81c2-655cbdedd043)
+  > The default username will be `onion`
 
-There's 2 accounts you can use for FTP.
-The first will be a user account, it can access /mnt/SDCARD but no directories higher than this and can't see hidden files (often hidden files are system files/config files). This account is perfect for anyone just copying ROMS.
+  > The default password will be `onion` 
 
-The second will be an admin account that can browse back to `/` and can see/edit hidden files.
-
-  > The default user username will be `onionusr` 
-
-  > The default user password will be `onionos` 
-  
-  > The default admin username will be `onionadm` 
-
-  > The default admin password will be `!!0n10n05!!` 
-
-The file this is stored in is kept in /mnt/SDCARD/.tmp_update/config and is called .auth.txt. There's various ways to edit this:
-  > Connect your SD to your PC and edit the file
-
-  > Use FTP/SFTP
-
-  > Use the built in text editor on HTTP fileserver
-
-
-Once your password is changed, restart FTP for it to take effect.
+  > We're using a new auth system, user defined passwords will come in a future update.
 
 # Notes
 On some FTP clients you may need to alter settings or bin files will become damaged when they're transferred, filezilla for example may need to the below setting changing `(Transfer -> Transfer type -> Binary)`
