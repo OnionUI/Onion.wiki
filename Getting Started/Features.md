@@ -85,11 +85,12 @@ It also allows you to quickly change games and many other features:
 
 *Make Onion your own!*
 
-<p align="center"><img src="https://user-images.githubusercontent.com/44569252/189440370-23849320-e130-4cdf-a1d6-ca97d2696e3a.png" width="320"></p>
+<p align="center"><img src="https://github.com/OnionUI/Onion/assets/47260768/243f0b82-f52a-476a-97d3-29831f7625d2" width="320"></p>
 
 - **System settings:** Startup behavior, auto-save and exit, vibration
+- **Network settings (MMP Only):** Enable/disable network services, WIFI hotspot, WPS client
 - **Custom shortcuts:** Single/long/double press <kbd>MENU</kbd>, and launch apps or tools via <kbd>X</kbd> or <kbd>Y</kbd> in MainUI
-  - *Known limitation:* Some apps can't be launched this way (for now only Music Player / GMU is known not to support this)
+- *Known limitation:* Some apps can't be launched this way (for now only Music Player / GMU is known not to support this)
 - **User interface:** Show/hide recents/expert tabs, theme overrides
 - **Advanced:** Quick access to advanced emulator settings, plus a submenu to reset different settings
 - **Tools:** Sort favorites, fix thumbnails, remove OSX system files
