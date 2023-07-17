@@ -4,27 +4,47 @@
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189428439-d70d00ac-3b1b-416f-a8fb-b47c8c6cead2.png" width="54"></sup>Check your firmware
 
-- **INFO:** A new firmware version was found on devices bought in late December (version `20221216****` and `20221224****`)
-  - A community firmware patch is available [here](https://www.reddit.com/r/MiyooMini/comments/104qbak/community_firmware_patch_for_new_devices/), which fixes some issues present in 1216 and 1224 firmware.
-- **IMPORTANT:** The April 2022 firmware from Miyoo (version `202204******` - [get it here](https://drive.google.com/drive/folders/1VtfcBCoIcpMIBY2FIyAtjV-Dg02JUvhG)) is the minimum requirement for Onion v3.10 and above.
-- You can check your current version in `Settings` › `Device Info` › `Version`.
-  - *Most devices produced after July 2022 will already have the latest firmware.*
-  > ***Info:** The firmware is the backend part of the OS, which lives inside your device. Onion on the other hand is a frontend that will stay fresh on your SD card.*
-
 <table align="center"><tr><td>
 <img src="https://user-images.githubusercontent.com/44569252/189426364-9984efe1-08f1-4c85-94aa-d48546ca0c45.png" width="40">
 </td><td>
 
 We can't take responsibility if your device is bricked in the process of  
-upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png) - beware that the guide contains an outdated link to lemiyoo.cn, we provide an alternative download link above.
+upgrading the firmware. Take a look at the [*firmware upgrade guide*](https://user-images.githubusercontent.com/16885275/170205258-8add4be7-1a1e-4ae5-a8f2-cb13c6703e06.png)  
+Beware that the guide contains an outdated link to lemiyoo.cn, we provide alternative download links below.
 
 </td></tr></table>
+
+### Start here
+  - Check your current firmware version in `Settings` › `Device Info` › `Version`.
+___
+### **Miyoo Mini**
+  - If you have the firmware **`20220419****`**
+    - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/_new#download-the-installation-files)!
+  - If it is anything older than **`20220419****`**
+    - You need to upgrade to it. [Download it here](https://drive.google.com/drive/folders/1VtfcBCoIcpMIBY2FIyAtjV-Dg02JUvhG)
+  - If you have the firmware **`20221216****`** or **`20221224****`**
+    - A community firmware patch is available [here](https://www.reddit.com/r/MiyooMini/comments/104qbak/community_firmware_patch_for_new_devices/), which fixes some issues present in 1216 and 1224 firmware.
+___
+### **Miyoo Mini Plus**
+- If your device is on versions **`20230505****`** or **`20230609****`**
+    - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/_new#download-the-installation-files)!
+- If the firmware is older than that
+    - [Download version 0609](https://app.sugarsync.com/iris/wf/D4978471_09235444_029620) and install it.
+___
+
+
+  > ***Info:** The firmware is the backend part of the OS, which lives inside your device. Onion on the other hand is a frontend that will stay fresh on your SD card.*
+
+
 
 <p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179302769-4169e57a-860f-4c0e-8792-007e7557ba48.png" width="54"></sup>Download the installation files
 
+### If the device is a **Miyoo Mini**
 - Download the [latest version of Onion](https://github.com/OnionUI/Onion/releases/latest) from the release page.
+### If the device is a **Miyoo Mini Plus**
+- Download the [latest beta version of Onion](https://github.com/OnionUI/Onion/releases/tag/release-V4.2.0-beta-41caa40) from the release page.
 
 <p>&nbsp;</p>
 
