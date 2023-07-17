@@ -54,19 +54,19 @@ To browse to your shared folders within windows:
 
 > Now, type in the IP address of your MMP in this format: \\\x.x.x.x, e.g: 
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/574bd8e3-d7dc-4e9d-9a8f-b008125aa196)
+![image](https://github.com/OnionUI/Onion/assets/47260768/9cf02397-09fb-4517-8ede-7b6dc44ee2b4)
 
 > Press Enter. It may take a second but an explorer window will open and you'll be met with some pre-configured locations we thought would get you started! 
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/907a8b6a-b2e4-4b95-b4f9-bb7cf3ca2642)
+![image](https://github.com/OnionUI/Onion/assets/47260768/632782d4-b827-44ca-9806-7102a239200f)
 
 > If you have Network File Sharing enabled on Windows, you'll also be able to pin the location to your `quick access` by finding it in the left pane of your explorer window, and clicking `Pin to Quick access`
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/377e0788-a9f4-4326-ac3e-22b0e151d582)
+![image](https://github.com/OnionUI/Onion/assets/47260768/2d5c7366-40ad-4992-ae9d-86e1c9019fb6)
 
 > The shares will now appear in your quick access pane:
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/64bd75ef-3f65-4c38-b97b-379665cff7d5)
+![image](https://github.com/OnionUI/Onion/assets/47260768/5cbcaf2c-f4eb-4921-9fc3-17974f0ddf9e)
 
 > The subfolders can also be mapped as network shares by right clicking on "This PC" or "My Computer" and clicking "Map network drive" - Bare in mind you will have the map to a share directory instead of the root; for example: `\\192.168.1.215\screenshots` - Give it a drive letter and it's ready!
 
