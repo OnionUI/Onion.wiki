@@ -9,7 +9,6 @@
   - [[SSH SFTP]]
   - [[FTP]]
   - [[Telnet]]
-  - [[NTP]]
   - [[Hotspot]]
   - [[Easy Netplay]]
 - [[Frequently Asked Questions (FAQ)]]
