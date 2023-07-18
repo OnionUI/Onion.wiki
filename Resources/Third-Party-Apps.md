@@ -61,6 +61,12 @@ Download: [IconThemer_v1.3.zip](https://github.com/OnionUI/Onion/files/10782818/
 
 [Link](https://github.com/XK9274/ncspotcli-compile-miyoo)
 
+## syncthing for MMP
+
+<sup>by XK9274</sup>
+
+[Link](https://github.com/XK9274/syncthing-app-miyoo)
+
 ## Time Quick Fix for MMP
 
 <sup>by hotcereal</sup>
