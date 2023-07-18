@@ -41,10 +41,17 @@ ___
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/179302769-4169e57a-860f-4c0e-8792-007e7557ba48.png" width="54"></sup>Download the installation files
 
-### If the device is a **Miyoo Mini**
-- Download the [latest version of Onion](https://github.com/OnionUI/Onion/releases/latest) from the release page.
-### If the device is a **Miyoo Mini Plus**
-- Download the [latest beta version of Onion](https://github.com/OnionUI/Onion/releases/tag/release-V4.2.0-beta-41caa40) from the release page.
+Choose the correct files to download:
+___
+
+### **Miyoo Mini**
+- You have the choice between [stable version 4.1.4](https://github.com/OnionUI/Onion/releases/tag/v4.1.4)
+and [our release candidate for 4.2.0](https://github.com/OnionUI/Onion/releases/tag/latest)
+___
+
+### **Miyoo Mini Plus**
+- Download the [4.2.0 release candidate](https://github.com/OnionUI/Onion/releases/tag/release-V4.2.0-beta-41caa40)
+___
 
 <p>&nbsp;</p>
 
