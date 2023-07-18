@@ -11,7 +11,7 @@
   - [[Telnet]]
   - [[Hotspot]]
   - [[Easy Netplay]]
-  - [[Easy Netplay - Pokemon]]
+  - [[Easy Netplay ‐ Pokemon]]
 - [[Frequently Asked Questions (FAQ)]]
 
 # Resources
