@@ -100,7 +100,7 @@
 <td><em>Always</em></td>
 </tr>
 <tr>
-<td><kbd>SELECT</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd></td>
+<td><b>MM:</b> <kbd>SELECT</kbd> + <kbd>L2</kbd> / <kbd>R2</kbd><br/><b>MMP:</b> <kbd>MENU</kbd> + <kbd>VOL</kbd></td>
 <td>Adjust brightness</td>
 <td><em>Always</em></td>
 </tr>
