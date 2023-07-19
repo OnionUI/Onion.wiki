@@ -115,7 +115,7 @@
 <td><em>Always</em></td>
 </tr>
 <tr>
-<td><kbd>VOL+</kbd> + <kbd>VOL-</kbd></td>
+<td><b>MMP:</b> <kbd>VOL+</kbd> + <kbd>VOL-</kbd></td>
 <td>Toggle mute</td>
 <td><em>Always</em></td>
 </tr>
@@ -131,12 +131,12 @@
 </tr>
 <tr>
 <td><kbd>POWER</kbd> <sup>hold 5s</sup></td>
-<td>Force quit the current app</td>
+<td>Force shutdown</td>
 <td><em>Always</em></td>
 </tr>
 <tr>
-<td><kbd>POWER</kbd> <sup>hold 10s</sup></td>
-<td>Force turn off</td>
+<td><b>MMP:</b> <kbd>POWER</kbd> <sup>hold 10s</sup></td>
+<td>Cut off power (on regular MM you need to disconnect the battery)</td>
 <td><em>Always</em></td>
 </tr>
 </tbody>
