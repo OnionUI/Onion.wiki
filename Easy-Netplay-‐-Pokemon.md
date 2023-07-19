@@ -19,7 +19,7 @@ For the process goes as smooth as possible, make sure you:
 
    > Have your own save files within the TGB Dual save directory: `/mnt/SDCARD/Saves/CurrentProfile/TGB Dual/saves` - Onion will handle bringing the host and client save together so you don't have to.
 
-   > Have Roms within their respective platform locations: `GB` or `GBC`
+   > Have matching Roms within their respective platform locations: `GB` or `GBC` on each Miyoo
 
    > Use TGB Dual as your default core for solo play (Select this through GLO)
 
@@ -27,7 +27,7 @@ For the process goes as smooth as possible, make sure you:
 
    > Have a stable connection throughout the trade until completion - Don't wander too far away from each other!
 
-   > Exit retroarch gracefully - the process isn't complete until after you exit RetroArch via the menu -> quit RetroArch option
+   > Exit RetroArch gracefully - the process isn't complete until after you exit RetroArch via the menu -> quit RetroArch option
 
 If you've followed the above, you've likely just completed your first trade evolution with a friend! Nice!
 
