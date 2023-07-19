@@ -4,7 +4,7 @@
 Fight against your friends or fight alongside them, the easy way!
 
 # Overview
-Easy Netplay: a feature for convenience that streamlines multiplayer gaming. This tool effortlessly sets up a hotspot, launches RetroArch and enables Netplay on the host side. On the client side, it joins the hotspot, synchronizes core and ROM checksums, and connects to the RetroArch session, ensuring a seamless and enjoyable multiplayer experience.
+Easy Netplay: a feature for convenience that streamlines multiplayer gaming. This tool effortlessly sets up a hotspot, launches RetroArch and enables Netplay on the host side. On the client side, it joins the hotspot, checks the core and ROM checksums and connects to the RetroArch session, ensuring a seamless and enjoyable multiplayer experience.
 
 When you've finished playing, provided you exit RetroArch through the menu (and don't power down!) the script will continue to work, re-connecting you to the original WiFi network. 
 
