@@ -50,7 +50,7 @@ and [our release candidate for 4.2.0](https://github.com/OnionUI/Onion/releases/
 ___
 
 ### **Miyoo Mini Plus**
-- Download the [4.2.0 release candidate](https://github.com/OnionUI/Onion/releases/tag/release-V4.2.0-beta-41caa40)
+- Download the [4.2.0 release candidate](https://github.com/OnionUI/Onion/releases/tag/latest)
 ___
 
 <p>&nbsp;</p>
