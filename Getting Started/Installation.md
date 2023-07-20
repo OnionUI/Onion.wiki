@@ -19,7 +19,7 @@ Beware that the guide contains an outdated link to lemiyoo.cn, we provide altern
 ___
 ### **Miyoo Mini**
   - If you have the firmware **`20220419****`**
-    - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/_new#download-the-installation-files)!
+    - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/Installation#download-the-installation-files)!
   - If it is anything older than **`20220419****`**
     - You need to upgrade to it. [Download it here](https://drive.google.com/drive/folders/1VtfcBCoIcpMIBY2FIyAtjV-Dg02JUvhG)
   - If you have the firmware **`20221216****`** or **`20221224****`**
@@ -27,7 +27,7 @@ ___
 ___
 ### **Miyoo Mini Plus**
 - If your device is on versions **`20230505****`** or **`20230609****`**
-    - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/_new#download-the-installation-files)!
+    - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/Installation#download-the-installation-files)!
 - If the firmware is older than that
     - [Download version 0609](https://app.sugarsync.com/iris/wf/D4978471_09235444_029620) and install it.
 ___
