@@ -67,7 +67,7 @@ ___
 
 ### Step 2: Copy the installation files and boot up your device to begin the installation
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
-  > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`.  
+  > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`. Since V4.2, there's a 7th folder: `miyoo354`, which is included to assist the installation on MMP.
   > Make sure that you've enabled viewing hidden folders on your operating system to correctly copy _all_ of the folders to your SD card (hit <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> on Mac).
 - Safely finalize the SD card before pulling it out of the reader to avoid corruption.
   > Windows: Go to "My Computer", right-click on your SD card and choose "Eject"
@@ -100,7 +100,7 @@ delete any non-working save states after upgrading.
 
 ### Step 1: Copy the installation files
 - Extract the contents of the [`Onion-v4.x.x.zip`](https://github.com/OnionUI/Onion/releases/latest) file and copy _all_ 6 folders to the root of your SD card.
-  > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`.  
+  > The 6 folders are: `.tmp_update`, `BIOS`, `miyoo`, `Media`, `RetroArch`, and `Themes`. Since V4.2, there's a 7th folder: `miyoo354`, which is included to assist the installation on MMP.  
   > Make sure that you've enabled viewing hidden folders on your operating system to correctly copy _all_ of the folders to your SD card (hit <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> on Mac).
   - Click "Yes" when prompted to overwrite (or "Merge" if you're on Mac).
 - Safely finalize the SD card before pulling it out of the reader to avoid corruption.
