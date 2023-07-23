@@ -28,7 +28,7 @@ You'll need the IP of the device, found below (Tweaks -> Network)
 ![image](https://github.com/OnionUI/Onion/assets/47260768/94f2ab4f-f776-4bb3-9edf-fa05ef0a88ba)
 
 # Authentication
-We've made the choice to remove authentication on Telnet as it is unsecure & will transmit the password in plain text.
+We've made the choice to remove authentication on Telnet as it is unsecure & will transmit the password in plain text - Telnet is now disabled by default.
 
 # Security
 Although we've taken every precaution to offer as much security as possible, remember to keep your Onion safe. It is not recommended you use telnet on an insecure WIFI network that is open or public as traffic is unencrypted and transported in plain text, for this reason we strongly recommend you toggle telnet off when you're on the move!
