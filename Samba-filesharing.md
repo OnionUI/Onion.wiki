@@ -21,7 +21,8 @@ If the folder you try to access does not exist locally on the device you will ge
 # Activating
 You'll find it in Tweaks -> Network -> Samba 
 
-![image](https://github.com/OnionUI/Onion/assets/47260768/7ad887ee-f7bf-47c5-9830-8e326ddca1a1)
+![Tweaks_000](https://github.com/OnionUI/Onion/assets/6023076/5ddbac5b-127d-44ea-8409-d3b931c8b1ca)
+
 
 Make a note of the IP address at the top here, you'll need it for the next steps!
 
