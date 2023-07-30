@@ -5,15 +5,6 @@ DRAFT
 # Overview
 The Samba is a file sharing protocol that provides integrated sharing of files and directories between your Miyoo Mini plus and your PC (Windows/Unix/Linux). It enables easy access, allowing you to share, access, and modify files as if they were stored locally on your PC. 
 
-If you're on Windows 10 you may have issues accessing Samba due to [a certain update package](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/guest-access-in-smb2-is-disabled-by-default). This can be resolved by the below process:
-
-> Open the Local Group Policy Editor (gpedit.msc) on your Windows device.
-
-> In the console tree, select Computer Configuration > Administrative Templates > Network > Lanman Workstation.
-
-> For the setting, right-click Enable insecure guest logons and select Edit.
-
-> Select Enabled > OK.
 
 If the folder you try to access does not exist locally on the device you will get an error.
 
@@ -28,16 +19,11 @@ If the folder you try to access does not exist locally on the device you will ge
 > Customisable share folders
 
 # Activating
-You'll find it in Tweaks -> Network -> Samba (You can also enable this with the master toggle in the Networks menu by using your dpad left/right)
+You'll find it in Tweaks -> Network -> Samba 
 
 ![image](https://github.com/OnionUI/Onion/assets/47260768/7ad887ee-f7bf-47c5-9830-8e326ddca1a1)
 
 Make a note of the IP address at the top here, you'll need it for the next steps!
-
-# Activating auth
-This open is in the Samba submenu and will enable authentication for Samba. 
-
-One thing to note is windows can sometimes cache the session. Auth will be instantly enabled but the client may not acknowledge this until you logout/reboot the client PC. However, any other new client connections will be met with the login screen. 
 
 > The default username and password is currently onion:onion
 
