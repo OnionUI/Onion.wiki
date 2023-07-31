@@ -26,7 +26,7 @@ ___
     - A community firmware patch is available [here](https://www.reddit.com/r/MiyooMini/comments/104qbak/community_firmware_patch_for_new_devices/), which fixes some issues present in 1216 and 1224 firmware.
 ___
 ### **Miyoo Mini Plus**
-- If your device is on versions **`20230505****`** or **`20230609****`**
+- If your device is on versions **`20230505****`** or **`202306******`**
     - You are good to go and can skip to [Installation](https://github.com/OnionUI/Onion/wiki/Installation#download-the-installation-files)!
 - If the firmware is older than that
     - [Download version 0609](https://app.sugarsync.com/iris/wf/D4978471_09235444_029620) and install it.
