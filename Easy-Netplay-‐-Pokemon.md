@@ -77,3 +77,5 @@ If anything goes wrong quit RetroArch. Head over to: `/mnt/SDCARD/Saves/CurrentP
 
 # Notes
 If you change the hotspot password on the host then this process will fail. It should be left as `onionos+` 
+
+Useful additional information [here]( https://github.com/OnionUI/Onion/pull/1007)
