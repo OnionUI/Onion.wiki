@@ -7,13 +7,13 @@
     - Allocation unit size 
         | Card capacity | Allocation unit size |
         |---|---|
-        | <= 128 GB | 512 |
-        | <= 256 GB | 1024 |
-        | <= 512 GB | 2048 |
-        | <= 1 TB | 4096 |
-        | <= 2 TB | 8192 |
-        | <= 4 TB | 16384 |
-        | <= 8 TB | 32768 |
+        | < 128 GB | 512 |
+        | < 256 GB | 1024 |
+        | < 512 GB | 2048 |
+        | < 1 TB | 4096 |
+        | < 2 TB | 8192 |
+        | < 4 TB | 16384 |
+        | < 8 TB | 32768 |
         | <= 16 TB | 65536 |
     - Volume label  
         `MiyooMini`
