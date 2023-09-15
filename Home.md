@@ -1,5 +1,5 @@
-## ℹ️ This page has moved
+## ℹ️ The Onion wiki has found a new home!
 
-Find it here:
+Check it out here:
 
 [➜ **onionui.github.io**_/docs_](https://onionui.github.io/docs)
