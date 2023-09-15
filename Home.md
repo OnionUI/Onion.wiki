@@ -1,3 +1,5 @@
-The wiki has moved to:
+## ℹ️ This page has moved
 
-[onionui.github.io/docs](https://onionui.github.io/docs)
+Find it here:
+
+[➜ **onionui.github.io**_/docs_](https://onionui.github.io/docs)
