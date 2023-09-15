@@ -1,1 +1,1 @@
-<p align="right">[[Contact us]] &nbsp; • &nbsp; [[Acknowledgments]] &nbsp; • &nbsp; <i>Icons by <a href="https://icons8.com" target="_blank">Icons8</a></i></p>
+The wiki has moved to: [onionui.github.io/docs](https://onionui.github.io/docs)
