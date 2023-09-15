@@ -43,7 +43,7 @@ If you connect using the integrated ssh client in Windows or Linux, you might ge
 
 To fix this, you need to specify the **key exchange** and **host key algorithm** by adding the correct arguments:
 
-`ssh root@IPADDRESS -oKexAlgorithms=+diffie-hellman-group1-sha1 -oHostKeyAlgorithms=+ssh-rsa`
+`ssh onion@IPADDRESS -oKexAlgorithms=+diffie-hellman-group1-sha1 -oHostKeyAlgorithms=+ssh-rsa`
 
 Replace 'IPADDRESS' accordingly.
 
