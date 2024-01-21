@@ -2,4 +2,4 @@
 
 Find it here:
 
-[➜ **onionui.github.io**_/docs/shortcuts_](https://onionui.github.io/docs/shortcuts)
+[➜ **onionui.github.io**_/docs/apps/shortcuts_](https://onionui.github.io/docs/apps/shortcuts)
